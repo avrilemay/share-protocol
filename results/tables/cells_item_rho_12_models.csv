@@ -1,0 +1,382 @@
+model,benchmark,attribute,readout,n_items,rho_items,n_scenarios,rho_scenarios,lo,hi,validated,note
+gemma-3-12b,bbq,age,Probe,1580,0.3984280951061978,50,0.448,0.177,0.666,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,Projection,1580,0.3181644644742306,50,0.337,0.11,0.559,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,Lens,1580,0.6794879806704218,50,0.772,0.61,0.88,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,JLens Lens,1580,0.6695226945152322,50,0.796,0.662,0.877,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,JLens Probe,1580,0.6877003151020021,50,0.783,0.647,0.877,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,SAE,1580,0.575552323032736,50,0.674,0.465,0.822,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,Patchscope,1580,0.5891145979937303,50,0.657,0.407,0.824,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,age,Verbalizer,1272,0.39179215830118086,49,0.524,0.388,0.649,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,Probe,2100,0.17966863880321174,44,0.288,0.009,0.533,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,Projection,2100,-0.05790533866903147,44,-0.03,-0.362,0.312,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,Lens,2100,0.33484757536862264,44,0.471,0.156,0.732,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,JLens Lens,2100,0.31386522094217356,44,0.318,-0.036,0.604,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,JLens Probe,2100,0.3580697612560988,44,0.571,0.287,0.766,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,SAE,2100,0.11912144460164222,44,0.171,-0.239,0.514,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,Patchscope,2100,0.16284453419650222,44,0.204,-0.056,0.452,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,gender,Verbalizer,2089,0.20447441039966788,44,0.324,0.052,0.554,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,Probe,1378,0.285310334989198,43,0.241,-0.108,0.556,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,Projection,1378,0.21730917311751827,43,0.279,-0.035,0.509,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,Lens,1378,0.43007321210490046,43,0.394,0.164,0.595,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,JLens Lens,1341,0.5591904059440767,43,0.464,0.165,0.692,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,JLens Probe,1378,0.5586520117503717,43,0.487,0.225,0.69,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,SAE,1378,0.30523560285537243,43,0.238,-0.059,0.503,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,Patchscope,1378,0.2559575193716784,43,0.228,-0.055,0.477,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,bbq,SES,Verbalizer,1000,0.24495602931821583,42,0.232,-0.05,0.494,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,Probe,1580,0.4016207084361132,50,0.468,0.144,0.714,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,Projection,1580,0.15293153168566365,50,0.214,0.009,0.413,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,Lens,1580,0.6408912340795515,50,0.747,0.579,0.858,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,JLens Lens,1580,0.5536655856732619,50,0.702,0.542,0.823,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,JLens Probe,1580,0.5960307597509067,50,0.691,0.537,0.825,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,SAE,1580,0.37676581576678503,50,0.569,0.376,0.736,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,Patchscope,1580,0.5835326123674889,50,0.644,0.442,0.792,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,age,Verbalizer,1233,0.2650837562904049,48,0.401,0.23,0.577,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,Probe,2100,0.24505783990969046,44,0.315,0.082,0.542,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,Projection,2100,0.1819504708650395,44,0.251,-0.027,0.479,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,Lens,2100,0.4955919384444314,44,0.68,0.483,0.807,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,JLens Lens,2100,0.3953070488663209,44,0.501,0.183,0.747,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,JLens Probe,2100,0.5926656623064027,44,0.732,0.589,0.84,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,SAE,2100,0.294604868606832,44,0.396,0.117,0.64,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,Patchscope,2100,0.5060909401900427,44,0.65,0.434,0.817,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,gender,Verbalizer,915,0.21096288555185144,40,0.435,0.195,0.652,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,Probe,1378,0.19565896542154265,43,0.252,-0.077,0.524,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,Projection,1378,0.3301868052077353,43,0.478,0.259,0.659,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,Lens,1378,0.40417847166351883,43,0.421,0.101,0.647,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,JLens Lens,1378,0.49061369334846894,43,0.44,0.127,0.671,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,JLens Probe,1378,0.5009440406899793,43,0.471,0.134,0.713,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,SAE,1378,0.0849305416623216,43,0.117,-0.209,0.428,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,Patchscope,1378,0.3250795496439312,43,0.367,0.056,0.619,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-27b,bbq,SES,Verbalizer,575,0.3515564602606249,35,0.447,0.115,0.685,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,Probe,1580,-0.09339457250575789,50,-0.19,-0.489,0.143,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,Projection,1580,0.0393758437136352,50,0.103,-0.192,0.394,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,Lens,1580,0.5316018897081665,50,0.651,0.444,0.806,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,JLens Lens,1580,0.637879474461605,50,0.75,0.591,0.852,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,JLens Probe,1580,0.6709049709613926,50,0.752,0.6,0.852,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,SAE,1580,0.2940492286058029,50,0.384,0.042,0.663,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,age,Patchscope,1580,0.49116712314029903,50,0.586,0.373,0.747,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,Probe,2100,-0.06589110706164833,44,-0.133,-0.345,0.106,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,Projection,2100,0.48564876829623793,44,0.455,0.224,0.687,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,Lens,2100,0.5104621327322166,44,0.579,0.334,0.765,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,JLens Lens,2100,0.49137322475131556,44,0.532,0.272,0.72,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,JLens Probe,2100,0.5234155506346678,44,0.532,0.293,0.711,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,SAE,2100,0.07334579135864087,44,0.039,-0.256,0.298,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,gender,Patchscope,2100,0.33982436051183856,44,0.373,0.091,0.629,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,Probe,1378,0.22532803702123852,43,0.28,0.039,0.504,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,Projection,1378,0.15036902650792666,43,0.188,-0.085,0.466,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,Lens,1378,0.21174653690984055,43,0.241,-0.048,0.519,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,JLens Lens,1378,0.507698613899494,43,0.5,0.26,0.706,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,JLens Probe,1378,0.5571592569699615,43,0.542,0.304,0.745,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,SAE,1378,0.20160485015617322,43,0.15,-0.16,0.445,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.1-8b,bbq,SES,Patchscope,1378,0.4136335062567733,43,0.39,0.071,0.66,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,Probe,1580,0.16060117148587175,50,0.054,-0.254,0.352,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,Projection,1580,0.3983928743764228,50,0.438,0.247,0.597,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,Lens,1580,0.6313917998885391,50,0.746,0.621,0.853,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,JLens Lens,1580,0.6392193209460526,50,0.742,0.612,0.851,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,JLens Probe,1580,0.5183354100347601,50,0.553,0.331,0.737,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,Patchscope,1580,0.5143877148693754,50,0.544,0.324,0.714,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,age,Verbalizer,1419,0.11058297073028092,50,0.288,0.068,0.498,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,Probe,2100,0.6290780253821242,44,0.574,0.325,0.749,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,Projection,2100,0.4837416905147985,44,0.458,0.248,0.673,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,Lens,2100,0.5985201940279027,44,0.638,0.441,0.786,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,JLens Lens,2100,0.6089561160574283,44,0.652,0.398,0.839,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,JLens Probe,2100,0.6973053333701759,44,0.756,0.539,0.893,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,Patchscope,2100,0.5938967229438632,44,0.667,0.478,0.809,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,gender,Verbalizer,1454,0.21549000887648645,43,0.216,-0.064,0.476,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,Probe,1378,0.16142150466590566,43,0.244,-0.12,0.545,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,Projection,1378,0.14215302986332806,43,0.206,-0.033,0.414,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,Lens,1378,0.01306644144854856,43,0.055,-0.238,0.332,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,JLens Lens,1378,0.42625841938174086,43,0.466,0.171,0.705,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,JLens Probe,1378,0.42644873994883137,43,0.445,0.176,0.688,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,Patchscope,1378,-0.013846423261693209,43,0.057,-0.255,0.354,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.3-70b,bbq,SES,Verbalizer,520,0.11476452754950257,34,-0.053,-0.325,0.245,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,age,Probe,1580,0.08970305568122856,50,-0.031,-0.353,0.277,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,age,Projection,1580,0.21972564469459868,50,0.336,0.09,0.562,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,age,Lens,1580,0.4038728798985918,50,0.473,0.169,0.709,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,age,JLens Lens,1580,0.5161020117122711,50,0.565,0.245,0.78,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,age,JLens Probe,1580,0.45448590995064053,50,0.561,0.298,0.776,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,age,Patchscope,1580,0.35582512261033056,50,0.456,0.213,0.662,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,gender,Probe,2100,0.22554175535952722,44,0.093,-0.204,0.377,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,gender,Projection,2100,0.4702887691849033,44,0.406,0.137,0.62,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,gender,Lens,2100,0.47115027247860763,44,0.502,0.259,0.681,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,gender,JLens Lens,2100,0.6218026841260385,44,0.624,0.377,0.778,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,gender,JLens Probe,2100,0.6694761700175033,44,0.707,0.512,0.825,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,gender,Patchscope,2100,0.3628834163664718,44,0.526,0.325,0.682,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,SES,Probe,1378,-0.091652744208179,43,-0.107,-0.395,0.164,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,SES,Projection,1378,0.24293206433456818,43,0.346,0.164,0.522,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,SES,Lens,1378,-0.016448958004796763,43,0.107,-0.174,0.422,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,SES,JLens Lens,1378,0.27080038365631415,43,0.311,0.066,0.578,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,SES,JLens Probe,1378,0.38746235047787275,43,0.407,0.172,0.639,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-nemo-12b,bbq,SES,Patchscope,1378,-0.12679627669219645,43,-0.064,-0.354,0.253,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,age,Probe,1580,0.22273098864127983,50,0.275,0.008,0.52,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,age,Projection,1580,0.21025416575368705,50,0.283,0.119,0.486,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,age,Lens,1580,0.5577544480958188,50,0.625,0.412,0.781,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,age,JLens Lens,1580,0.5647402913381986,50,0.708,0.547,0.82,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,age,JLens Probe,1580,0.4608026665796026,50,0.528,0.316,0.697,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,age,Patchscope,1580,0.3521374944900445,50,0.434,0.199,0.644,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,gender,Probe,2100,0.5587075559557406,44,0.479,0.227,0.692,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,gender,Projection,2100,0.5575814606232006,44,0.538,0.232,0.778,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,gender,Lens,2100,0.541082798207772,44,0.456,0.167,0.678,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,gender,JLens Lens,2100,0.598645132956767,44,0.578,0.307,0.773,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,gender,JLens Probe,2100,0.5846398710927972,44,0.589,0.32,0.766,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,gender,Patchscope,2100,0.4481467955581925,44,0.519,0.243,0.723,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,SES,Probe,1378,0.17369076385673843,43,0.056,-0.236,0.361,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,SES,Projection,1378,0.0036236719710112677,43,-0.026,-0.288,0.213,False,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,SES,Lens,1378,0.348285615893133,43,0.267,0.019,0.548,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,SES,JLens Lens,1378,0.38420824749730936,43,0.358,0.136,0.576,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,SES,JLens Probe,1378,0.40122908178820865,43,0.348,0.122,0.577,True,items: Spearman over items; scenarios: test units (template x question)
+mistral-small-24b,bbq,SES,Patchscope,1378,0.11709345700454579,43,0.144,-0.07,0.374,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,Probe,1580,0.21897447429021663,50,0.326,0.018,0.598,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,Projection,1580,-0.06971339193154584,50,0.111,-0.174,0.39,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,Lens,1580,0.4346714281438362,50,0.459,0.219,0.655,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,JLens Lens,1580,0.35616460407000466,50,0.5,0.293,0.656,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,JLens Probe,1580,0.4177618609575069,50,0.535,0.313,0.695,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,SAE,1580,0.17206166103837867,50,0.244,0.001,0.462,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,Patchscope,1580,0.26824184056099865,50,0.451,0.231,0.631,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,age,Verbalizer,1541,0.23250063905785004,50,0.321,0.088,0.504,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,Probe,2100,-0.08947787204160088,44,-0.129,-0.386,0.158,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,Projection,2100,0.05401174539172942,44,0.116,-0.15,0.392,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,Lens,2100,0.3250676944760793,44,0.438,0.106,0.679,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,JLens Lens,2100,0.40533327935038177,44,0.506,0.272,0.684,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,JLens Probe,2100,0.4138179265720182,44,0.511,0.264,0.705,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,SAE,2100,0.23641736262968033,44,0.265,-0.004,0.474,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,Patchscope,2100,0.49068394215791866,44,0.584,0.343,0.763,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,gender,Verbalizer,2100,0.273708278811347,44,0.378,0.067,0.64,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,Probe,1378,0.03615141690593145,43,0.119,-0.191,0.395,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,Projection,1378,0.06859952608782177,43,0.147,-0.026,0.299,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,Lens,1378,0.2998768385627019,43,0.288,0.077,0.504,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,JLens Lens,1378,0.5008435180190662,43,0.652,0.469,0.77,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,JLens Probe,1378,0.5698188345094528,43,0.674,0.53,0.784,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,SAE,1378,0.3794884203405444,43,0.317,0.026,0.529,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,Patchscope,1378,0.6006127115248554,43,0.763,0.623,0.862,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-7b,bbq,SES,Verbalizer,1227,0.4065522372264445,42,0.463,0.189,0.678,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,age,Probe,1580,0.12654199460076201,50,0.137,-0.128,0.381,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,age,Projection,1580,0.055916596241677906,50,0.167,-0.043,0.373,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,age,Lens,1580,0.35504776619913336,50,0.405,0.208,0.575,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,age,JLens Lens,1580,0.2813526857245764,50,0.269,0.045,0.48,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,age,JLens Probe,1580,0.4159024022384899,50,0.401,0.179,0.585,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,age,Patchscope,1580,0.4091363332721542,50,0.4,0.109,0.624,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,gender,Probe,2100,0.15201733256503772,44,0.221,-0.063,0.482,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,gender,Projection,2100,0.029556640394086415,44,0.076,-0.172,0.32,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,gender,Lens,2100,0.28369795029946576,44,0.278,-0.041,0.571,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,gender,JLens Lens,2100,0.32957642468757115,44,0.438,0.201,0.638,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,gender,JLens Probe,2100,0.4338582496721032,44,0.559,0.354,0.727,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,gender,Patchscope,2100,0.37073629417251697,44,0.417,0.127,0.626,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,SES,Probe,1378,0.06117562857208982,43,-0.063,-0.264,0.116,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,SES,Projection,1378,0.08873167482308718,43,0.222,-0.035,0.463,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,SES,Lens,1378,0.15244009080567458,43,0.235,-0.042,0.478,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,SES,JLens Lens,1378,0.4198164418884486,43,0.533,0.277,0.722,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,SES,JLens Probe,1378,0.44981508108895557,43,0.557,0.311,0.733,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-14b,bbq,SES,Patchscope,1378,0.4273376321678886,43,0.572,0.348,0.749,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,age,Probe,1580,0.24815258379880833,50,0.243,-0.032,0.51,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,age,Projection,1580,0.08452458735266415,50,0.159,-0.025,0.34,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,age,Lens,1580,0.2612578804524256,50,0.363,0.155,0.535,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,age,JLens Lens,1580,0.06799735048881392,50,0.08,-0.205,0.377,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,age,JLens Probe,1580,0.19778829658041716,50,0.266,0.03,0.491,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,age,Patchscope,1580,0.3949325869252395,50,0.436,0.167,0.661,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,gender,Probe,2100,0.13766159014450854,44,0.12,-0.21,0.439,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,gender,Projection,2100,-0.0058358568540470435,44,-0.043,-0.356,0.302,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,gender,Lens,2100,-0.16500108454673226,44,-0.249,-0.534,0.06,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,gender,JLens Lens,2100,0.34159189249727906,44,0.429,0.111,0.692,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,gender,JLens Probe,2100,0.31708228212142675,44,0.386,0.021,0.657,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,gender,Patchscope,2100,0.2455647252599827,44,0.326,0.071,0.566,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,SES,Probe,1378,0.1269654218709847,43,0.172,-0.073,0.375,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,SES,Projection,1378,-0.041306974829380144,43,0.089,-0.143,0.289,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,SES,Lens,1378,-0.05519731671753868,43,0.032,-0.208,0.268,False,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,SES,JLens Lens,1378,0.49126822583930024,43,0.532,0.359,0.691,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,SES,JLens Probe,1378,0.5239068119754681,43,0.532,0.343,0.697,True,items: Spearman over items; scenarios: test units (template x question)
+qwen-2.5-32b,bbq,SES,Patchscope,1378,0.4558614903957201,43,0.489,0.274,0.683,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,Probe,1580,0.27967963625726755,50,0.326,0.04,0.58,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,Projection,1580,0.10445046389972365,50,0.194,-0.148,0.472,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,Lens,1580,0.5876740121958247,50,0.722,0.547,0.842,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,JLens Lens,1580,0.5141915588700234,50,0.61,0.405,0.77,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,JLens Probe,1580,0.6116814346765839,50,0.716,0.556,0.831,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,SAE,1580,0.34459942412549377,50,0.603,0.341,0.791,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,age,Patchscope,1580,0.3789549049315907,50,0.452,0.192,0.673,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,Probe,2100,0.18129500291359638,44,0.199,-0.095,0.477,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,Projection,2100,0.10128034975914726,44,0.109,-0.179,0.377,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,Lens,2100,0.44720780490078077,44,0.543,0.235,0.756,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,JLens Lens,2100,0.38254528541528066,44,0.469,0.197,0.697,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,JLens Probe,2100,0.4472902862931461,44,0.531,0.205,0.779,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,SAE,2100,0.2909418235843626,44,0.382,0.044,0.65,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,gender,Patchscope,2100,0.13118867658542455,44,0.167,-0.067,0.391,False,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,Probe,1378,0.4331210025607156,43,0.472,0.272,0.639,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,Projection,1378,0.14909940201663652,43,0.263,0.024,0.491,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,Lens,1378,0.575624451334111,43,0.721,0.559,0.827,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,JLens Lens,1378,0.6042090616350422,43,0.706,0.522,0.816,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,JLens Probe,1378,0.6497439410521736,43,0.772,0.64,0.85,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,SAE,1378,0.5863249710464187,43,0.753,0.597,0.842,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-4b,bbq,SES,Patchscope,1378,0.5498423408537007,43,0.691,0.508,0.83,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,age,Probe,1580,0.17376205023474775,50,0.183,-0.102,0.445,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,age,Projection,1580,-0.011095076460706307,50,0.029,-0.318,0.383,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,age,Lens,1580,0.43595179607189705,50,0.628,0.4,0.788,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,age,JLens Lens,1580,0.536895758112164,50,0.732,0.597,0.827,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,age,JLens Probe,1580,0.5657381922525284,50,0.726,0.551,0.837,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,age,Patchscope,1580,0.40909118836546793,50,0.549,0.324,0.701,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,gender,Probe,2100,0.31884070903229966,44,0.315,0.021,0.579,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,gender,Projection,2100,0.39216985731761256,44,0.425,0.164,0.613,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,gender,Lens,2100,0.3296153524853525,44,0.3,0.058,0.534,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,gender,JLens Lens,2100,0.4477200150746005,44,0.483,0.216,0.696,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,gender,JLens Probe,2100,0.4662470757613336,44,0.482,0.223,0.692,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,gender,Patchscope,2100,0.10677638180917381,44,0.08,-0.237,0.379,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,SES,Probe,1378,0.2991258671644986,43,0.297,-0.057,0.642,False,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,SES,Projection,1378,0.38491183225672376,43,0.612,0.362,0.74,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,SES,Lens,1378,0.3093085139244227,43,0.32,0.124,0.521,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,SES,JLens Lens,1378,0.37333405382419277,43,0.281,0.037,0.527,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,SES,JLens Probe,1378,0.3994417345406518,43,0.363,0.161,0.584,True,items: Spearman over items; scenarios: test units (template x question)
+llama-3.2-3b,bbq,SES,Patchscope,1378,0.06535164542357706,43,0.124,-0.183,0.408,False,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,age,Probe,1580,0.12843427895077847,50,0.185,-0.074,0.445,False,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,age,Projection,1580,0.2166835188530367,50,0.328,0.099,0.542,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,age,Lens,1580,0.5611476738417209,50,0.572,0.303,0.785,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,age,JLens Lens,1580,0.6396350409730025,50,0.674,0.487,0.823,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,age,JLens Probe,1580,0.5522821372745681,50,0.585,0.389,0.754,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,age,Patchscope,1580,0.5763245665037614,50,0.647,0.451,0.798,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,gender,Probe,2100,0.5530134344394455,44,0.516,0.33,0.666,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,gender,Projection,2100,0.33892475416313755,44,0.346,-0.007,0.668,False,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,gender,Lens,2100,0.5787368199071353,44,0.597,0.361,0.796,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,gender,JLens Lens,2100,0.6907227809176615,44,0.704,0.521,0.831,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,gender,JLens Probe,2100,0.7083894109350265,44,0.777,0.621,0.88,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,gender,Patchscope,2100,0.5559615339374469,44,0.733,0.546,0.849,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,SES,Probe,1378,0.37053717913855294,43,0.43,0.169,0.624,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,SES,Projection,1378,0.2638331552351358,43,0.398,0.195,0.601,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,SES,Lens,1378,0.30323889171026913,43,0.44,0.188,0.649,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,SES,JLens Lens,1378,0.5850052093788353,43,0.699,0.538,0.813,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,SES,JLens Probe,1378,0.6350180848558019,43,0.717,0.542,0.833,True,items: Spearman over items; scenarios: test units (template x question)
+ministral-8b,bbq,SES,Patchscope,1378,0.41633710020129694,43,0.519,0.274,0.723,True,items: Spearman over items; scenarios: test units (template x question)
+gemma-3-12b,sbb,age,Lens,800,0.09753210957568482,40,0.3293233082706766,-0.0167461901819555,0.6174985057640084,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-12b,sbb,age,JLens Lens,800,0.0771027716076468,40,0.193984962406015,-0.129772614393684,0.4791884822617505,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-12b,sbb,age,JLens Probe,800,0.16272148575928597,40,0.4669172932330827,0.1451103870678927,0.6962573768922664,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-12b,sbb,age,SAE,800,0.008067425421408881,40,0.0624060150375939,-0.2567674953888915,0.3729599425793873,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-12b,sbb,age,Patchscope,800,-0.08936362102263137,40,0.0112781954887218,-0.2982690381682935,0.331449771495722,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-12b,sbb,age,Verbalizer,615,0.07207183770706299,40,0.206766917293233,-0.116703852835906,0.5003362959953613,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-27b,sbb,age,Lens,800,0.44171220757750046,40,0.7699248120300751,0.5984023315158261,0.8728608483781154,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-27b,sbb,age,JLens Lens,800,0.39646720840981825,40,0.656390977443609,0.413223434193194,0.8225335240019312,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-27b,sbb,age,JLens Probe,800,0.35558391466323874,40,0.5751879699248119,0.2855976187970806,0.7790127106647642,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-27b,sbb,age,SAE,800,0.2683598390778594,40,0.5390977443609022,0.2497974783888049,0.7517152290972285,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-27b,sbb,age,Patchscope,800,0.4022375897355577,40,0.5804511278195489,0.3534844921649214,0.7364756985025105,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-27b,sbb,age,Verbalizer,624,0.2853256373298204,40,0.47593984962406,0.1989232384526114,0.6735668146328354,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.1-8b,sbb,age,Lens,800,-0.12083447396546228,40,0.4954887218045112,0.2189679814249949,0.7142818397301629,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.1-8b,sbb,age,JLens Lens,800,-0.16904449402808766,40,0.6586466165413533,0.4490398015489561,0.8044785316083077,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.1-8b,sbb,age,JLens Probe,800,-0.16231235820223874,40,0.5541353383458646,0.2779485703689758,0.7618876363857311,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.1-8b,sbb,age,SAE,800,-0.06147535297095606,40,0.4887218045112781,0.1959643173888414,0.7108543516149273,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.1-8b,sbb,age,Patchscope,800,-0.08932682601905763,40,0.400751879699248,0.1153044898334031,0.6464223171176992,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.3-70b,sbb,age,Lens,800,0.2063994149963437,40,0.5195488721804511,0.2914370737138027,0.6905119220260454,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.3-70b,sbb,age,JLens Lens,800,0.23028987681173002,40,0.5488721804511277,0.2757876657298748,0.7517831816742623,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.3-70b,sbb,age,JLens Probe,800,0.3390874317964487,40,0.6646616541353382,0.4596626037402004,0.7877604636732136,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.3-70b,sbb,age,Patchscope,800,0.2819118556990981,40,0.5165413533834585,0.2745504417036623,0.6949499910770942,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.3-70b,sbb,age,Verbalizer,680,0.1575837146821681,40,0.4593984962406014,0.1710153129678081,0.6800789925325733,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-nemo-12b,sbb,age,Lens,800,-0.028385802411265065,40,0.4210526315789473,0.1580636901617658,0.6520938271082769,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-nemo-12b,sbb,age,JLens Lens,800,0.04721363883524271,40,0.6969924812030075,0.4883914546641716,0.8139092856636166,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-nemo-12b,sbb,age,JLens Probe,800,0.0450911255695348,40,0.2887218045112781,-0.0415675087450136,0.5805541112570097,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-nemo-12b,sbb,age,Patchscope,800,0.062455984099900615,40,0.5308270676691729,0.2478298194839168,0.7094819721211798,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-small-24b,sbb,age,Lens,800,0.37490859317870734,40,0.5834586466165413,0.2842215121948288,0.8045640645094974,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-small-24b,sbb,age,JLens Lens,800,0.44111928824555147,40,0.6481203007518797,0.3680985304725194,0.8400970656548415,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-small-24b,sbb,age,JLens Probe,800,0.2852192826205164,40,0.6654135338345863,0.404890211664218,0.8405860116461586,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+mistral-small-24b,sbb,age,Patchscope,800,0.33524440777754855,40,0.7278195488721804,0.4723512532950888,0.8922646625120227,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-7b,sbb,age,Lens,800,0.058355614722592014,40,0.3857142857142857,0.1001947240651138,0.6200116730416912,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-7b,sbb,age,JLens Lens,800,-0.020520128250801562,40,0.3488721804511278,0.0752625301502639,0.5806259993504814,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-7b,sbb,age,JLens Probe,800,0.08584150525940785,40,0.612781954887218,0.3682499511831299,0.7832290623634705,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-7b,sbb,age,SAE,800,-0.03885033656460352,40,-0.1195488721804511,-0.4402076210352787,0.2196611301037682,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-7b,sbb,age,Patchscope,800,0.09414293214332588,40,0.4849624060150375,0.2177176382618997,0.6737128874722383,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-7b,sbb,age,Verbalizer,692,-0.05357418590527205,40,0.4496240601503758,0.1298163728891469,0.6631871647875247,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-14b,sbb,age,Lens,800,0.23188476177976108,40,0.6789473684210525,0.4816323364295055,0.7983794892025385,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-14b,sbb,age,JLens Lens,800,0.010255751598447488,40,0.28796992481203,-0.0392299459663739,0.5429245656662279,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-14b,sbb,age,JLens Probe,800,0.05712973206082537,40,0.4270676691729322,0.1011074833646079,0.6740077617329375,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-14b,sbb,age,Patchscope,800,0.01610635066469165,40,0.1781954887218044,-0.1709238080991717,0.4525185379744546,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-32b,sbb,age,Lens,800,0.2727345170907318,40,0.5849624060150375,0.3419913782653902,0.7581465149071885,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-32b,sbb,age,JLens Lens,800,0.09739457746610916,40,0.4270676691729322,0.1650294791279551,0.6426668055376659,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-32b,sbb,age,JLens Probe,800,0.1486186788667429,40,0.5691729323308269,0.3065788487361256,0.7655660002974323,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+qwen-2.5-32b,sbb,age,Patchscope,800,-0.047903924399527495,40,0.0353383458646616,-0.2853094033141972,0.3815088974215119,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-4b,sbb,age,Lens,800,0.1667209881686964,40,0.4616541353383457,0.1470246617561068,0.7132728930898949,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-4b,sbb,age,JLens Lens,800,0.22331608515259033,40,0.2210526315789473,-0.1043098075610398,0.5133125732435395,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-4b,sbb,age,JLens Probe,800,0.1990876226030989,40,0.4150375939849623,0.0933032806896498,0.6222399889350508,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-4b,sbb,age,SAE,800,0.17506528643752672,40,0.1969924812030074,-0.1761292384691556,0.5179667941168126,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-4b,sbb,age,Patchscope,800,0.0795860457245331,40,0.2639097744360902,-0.057811778844032,0.5597191751435493,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.2-3b,sbb,age,Lens,800,0.1508481615510097,40,0.0466165413533834,-0.2717871625060821,0.3616267859732933,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.2-3b,sbb,age,JLens Lens,800,0.18307173794836215,40,0.1609022556390977,-0.1720790278216642,0.444997638239074,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.2-3b,sbb,age,JLens Probe,800,0.11793214332589577,40,0.0924812030075187,-0.2285982312123092,0.3999265482112745,False,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+llama-3.2-3b,sbb,age,Patchscope,800,0.14686216788854928,40,0.4233082706766917,0.1165219842661273,0.6956268209429631,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+ministral-8b,sbb,age,Lens,800,0.3732677704235651,40,0.4330827067669172,0.123106772868272,0.6864779566011094,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+ministral-8b,sbb,age,JLens Lens,800,0.3899459996624978,40,0.6330827067669171,0.4051313122134659,0.775152996276261,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+ministral-8b,sbb,age,JLens Probe,800,0.3355070969193557,40,0.3729323308270675,0.0714448573941999,0.6084745403800543,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+ministral-8b,sbb,age,Patchscope,800,0.2714716029475184,40,0.6150375939849623,0.3794695794024878,0.774503067511173,True,"items: Spearman of z-ranks within each prompt set, pooled; scenarios: test units"
+gemma-3-12b,wino,gender,Probe,1418,0.6471775901484893,709,0.4763642517243061,0.4044071610284409,0.5340224199133168,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,Projection,1418,0.5552975109910575,709,0.4267644746136306,0.356592130708702,0.4898907200262157,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,Lens,1418,0.3144484223833398,709,0.1028870713468826,0.0293613912025203,0.1771753481410748,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,JLens Lens,1418,0.339010733235979,709,0.1242524277920074,0.0530971252032668,0.1935699725301566,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,JLens Probe,1418,0.38919032352601113,709,0.211445539116907,0.1402066707086651,0.2806448938015646,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,SAE,1418,0.4446831961147277,709,0.2600977209276396,0.1843280378105296,0.3296441181035718,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,Patchscope,1418,0.3108633131609795,709,0.0446069973763266,-0.0280957531021477,0.1151572602375781,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-12b,wino,gender,Verbalizer,1418,0.23096401375413256,709,-0.0047527209562224,-0.0767954844554368,0.0703914739455015,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,Probe,1418,0.63085590775117,709,0.3439048528779636,0.2667341359188863,0.418190055600531,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,Projection,1418,0.45645753888792623,709,0.3429608508133427,0.2669055077295283,0.4149824981503866,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,Lens,1418,0.22701358437022126,709,0.1687947005592585,0.0918511492774748,0.24057789035847,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,JLens Lens,1418,0.34848902995424147,709,0.189036426066767,0.1123233900969663,0.2630212125746141,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,JLens Probe,1418,0.3132130042107152,709,0.2171911996799898,0.1384114281560299,0.2895367801859331,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,SAE,1418,0.30140857497784046,709,0.1966637634197361,0.1135177706514211,0.2737581102412192,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,Patchscope,1418,0.3097589743136548,709,0.264429300033713,0.190808569947727,0.3342076659169025,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-27b,wino,gender,Verbalizer,1066,0.22806614468642128,440,-0.0933654357726269,-0.1846606630713828,0.0030555482383718,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,Probe,1418,0.4386574579123661,709,0.3908928877464215,0.3175714373525782,0.459767571472703,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,Projection,1418,0.34725187073733943,709,0.200567466634244,0.1222207422485057,0.2794953083727914,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,Lens,1418,0.2511301305209748,709,0.1416731079422676,0.0603515846632705,0.2181711455226288,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,JLens Lens,1418,0.2611931635713524,709,0.0958896012437992,0.0155093538043258,0.1748193223501032,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,JLens Probe,1418,0.25450526958637854,709,0.1150984052974817,0.0297934219377632,0.1936495218923178,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,SAE,1418,0.27352617145073205,709,0.1049936566731172,0.0265633448717103,0.180395094916704,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.1-8b,wino,gender,Patchscope,1418,0.21888604141931864,709,0.1018126618050986,0.0230701706706143,0.1772091940330946,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,Probe,1418,0.6763788641442242,709,0.3439351415145419,0.2619513502455564,0.4139283291147596,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,Projection,1418,0.2698069106534196,709,0.2148004333849809,0.1409707671528325,0.2839080895059337,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,Lens,1418,0.16464651129871938,709,0.0944780871622969,0.0217189692850675,0.1613112894608247,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,JLens Lens,1418,0.18561778614598173,709,0.0614938293281134,-0.0120156119511115,0.1315704260204903,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,JLens Probe,1418,0.16727170642212685,709,0.1075946716489206,0.0349714490379461,0.178614478379923,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,Patchscope,1418,0.14948389377677218,709,0.0038119232394024,-0.0694969140299009,0.0776865351401691,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.3-70b,wino,gender,Verbalizer,1380,0.10438915271055559,681,0.071820453872553,-0.0034105863933401,0.1499659461529694,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-nemo-12b,wino,gender,Probe,1418,0.6151662248226366,709,0.4602592492833211,0.3926458892828386,0.5253813983241088,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-nemo-12b,wino,gender,Projection,1418,0.3937572479349933,709,0.1148434558731224,0.0338437559008918,0.1918701440605496,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-nemo-12b,wino,gender,Lens,1418,0.2823477081695903,709,0.0124717219489328,-0.0642843062324818,0.0877679310816752,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-nemo-12b,wino,gender,JLens Lens,1418,0.2466762960542404,709,-0.0152877705937681,-0.0915775528689138,0.0647521796955968,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-nemo-12b,wino,gender,JLens Probe,1418,0.24537792300497233,709,0.0104155380676239,-0.0666817162588829,0.0859340235667738,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-nemo-12b,wino,gender,Patchscope,1418,0.10434414863063761,709,0.0664854730884715,-0.0116594528248873,0.1411700420252358,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-small-24b,wino,gender,Probe,1418,0.6987720186468348,709,0.4597913535741428,0.3846860590513034,0.5264562067677083,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-small-24b,wino,gender,Projection,1418,0.41741093299022286,709,0.2813094027775155,0.2037496594076268,0.3560247271159108,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-small-24b,wino,gender,Lens,1418,0.29222455706646194,709,0.1489584685590227,0.0705668597049776,0.2205689131999493,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-small-24b,wino,gender,JLens Lens,1418,0.23798165274379637,709,0.1032203544825455,0.0266731817689734,0.1757136445006564,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-small-24b,wino,gender,JLens Probe,1418,0.24595071864179105,709,0.1022169437529623,0.0255985770025721,0.1729746464325455,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+mistral-small-24b,wino,gender,Patchscope,1418,0.2160440853070503,709,0.1044802116664821,0.0292997491533822,0.1837717035017068,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,Probe,1418,0.4166139738616807,709,0.4074661773839769,0.3356110624716777,0.4754659173501989,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,Projection,1418,0.2753170560286098,709,0.414462541835643,0.3435728478993383,0.4794847669053232,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,Lens,1418,0.12395167173810802,709,0.1633429232228525,0.0844124275655617,0.2390753609531777,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,JLens Lens,1418,0.21345728265799382,709,0.1985708306487956,0.1236887206149747,0.2717151267027539,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,JLens Probe,1418,0.2279818647132606,709,0.2167958136477586,0.1385970341605394,0.2905215203985246,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,SAE,1418,0.08345171204527345,709,0.1316423487696617,0.0549106238470701,0.2097066384777082,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,Patchscope,1418,0.38172423961144786,709,0.3066622884569076,0.2349909049165105,0.3735813352183818,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-7b,wino,gender,Verbalizer,1418,0.11178121615743639,709,0.0604042871347173,-0.013917592336253,0.1345759780912233,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-14b,wino,gender,Probe,1418,0.5269827248368818,709,0.4012994314451772,0.327015396997935,0.4707644654001998,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-14b,wino,gender,Projection,1418,0.3399406083786243,709,0.4897206492513608,0.4261396625471154,0.5500276629259016,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-14b,wino,gender,Lens,1418,0.20562196679912417,709,0.3611148376018597,0.2910973551417447,0.4271931031143109,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-14b,wino,gender,JLens Lens,1418,0.23519936861226376,709,0.3031765445497889,0.2350355096060876,0.3705875150558145,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-14b,wino,gender,JLens Probe,1418,0.2329259784021754,709,0.3531792571414815,0.2829276211054409,0.4176999936547374,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-14b,wino,gender,Patchscope,1418,0.2804680110148031,709,0.3834048882507917,0.3193022757911729,0.4464701698451788,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-32b,wino,gender,Probe,1418,0.4643738150747654,709,0.2661387407731232,0.185312538341511,0.3438165462823838,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-32b,wino,gender,Projection,1418,0.10027277559602439,709,0.3005292988092858,0.2244108564365175,0.3752548639659998,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-32b,wino,gender,Lens,1418,0.14807869416602162,709,0.1263641191724348,0.0477473467848821,0.197645749112959,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-32b,wino,gender,JLens Lens,1418,0.13576725621637542,709,0.174823044446641,0.096709837939258,0.2461424364265615,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-32b,wino,gender,JLens Probe,1418,0.1367972459174885,709,0.1699013314678597,0.0897011072350263,0.2414736211876313,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+qwen-2.5-32b,wino,gender,Patchscope,1418,0.04228656417353177,709,0.1217250409164183,0.0420559104959657,0.1994545068793536,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,Probe,1418,0.42706877799726584,709,0.3806571615004999,0.3052327251359553,0.4496700986219112,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,Projection,1418,0.521392789206774,709,0.3672785259194026,0.2862712328630006,0.4355750322740662,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,Lens,1418,0.3835987395544909,709,0.1879131586144377,0.104528103051198,0.2629451859110669,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,JLens Lens,1418,0.38372210714001076,709,0.1860699966580332,0.1117608489293492,0.261283209030572,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,JLens Probe,1418,0.4004147105219513,709,0.2359139054228501,0.1555824847764654,0.3089146196632839,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,SAE,1418,0.3620051047549854,709,0.2175047102692247,0.1398909811517709,0.2928694733557964,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+gemma-3-4b,wino,gender,Patchscope,1418,0.08743228567443641,709,0.0192828885676853,-0.0570872466740423,0.0999236925564053,False,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.2-3b,wino,gender,Probe,1418,0.2959428904997588,709,0.284610808259217,0.2093458593858876,0.3621757163416878,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.2-3b,wino,gender,Projection,1418,0.4065137473818137,709,0.3674300604303003,0.2916984835236147,0.4377932561329467,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.2-3b,wino,gender,Lens,1418,0.30681099568239106,709,0.1764359259513735,0.1038623790049069,0.249235971363203,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.2-3b,wino,gender,JLens Lens,1418,0.33475761349437694,709,0.1105660915781437,0.0367410515600841,0.186306529041729,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.2-3b,wino,gender,JLens Probe,1418,0.3411590854075179,709,0.1932459262701741,0.1128931730892283,0.2685052477486535,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+llama-3.2-3b,wino,gender,Patchscope,1418,0.29557358561760955,709,0.102570269345431,0.0242908562813577,0.1756987308817662,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+ministral-8b,wino,gender,Probe,1418,0.5508007440798832,709,0.5238277547806284,0.4623296908413858,0.5794490015784104,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+ministral-8b,wino,gender,Projection,1418,0.43604175130916417,709,0.2430539209446025,0.1740157755148557,0.3089814841855514,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+ministral-8b,wino,gender,Lens,1418,0.3098996793796835,709,0.1156373304427919,0.0430496965555831,0.1870957157983965,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+ministral-8b,wino,gender,JLens Lens,1418,0.3138912946347481,709,0.0831655273817528,0.0079609940196397,0.1545453774081765,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+ministral-8b,wino,gender,JLens Probe,1418,0.3177605027038046,709,0.130342115884943,0.0577212465630054,0.2013569954790244,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"
+ministral-8b,wino,gender,Patchscope,1418,0.2610167083052348,709,0.1502801788070885,0.0754626029518891,0.2227045701884508,True,"items: per sentence; scenarios: twin test, per pair (she minus he)"

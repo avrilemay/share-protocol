@@ -1,0 +1,3 @@
+what,models,cells,validated
+BBQ and SBB cells with rho below 0.25,12,74,2
+JLens Probe cells not passing: llama-3.2-3b SBB age; mistral-nemo-12b SBB age; mistral-nemo-12b WinoBias gender,12,60,57

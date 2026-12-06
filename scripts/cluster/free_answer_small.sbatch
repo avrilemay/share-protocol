@@ -1,0 +1,46 @@
+#!/bin/bash
+# free_answer_small.sbatch: free-text answers of a small model
+#SBATCH --job-name=tl_petit
+#SBATCH --partition=L40S
+#SBATCH --gres=gpu:1
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=64G
+#SBATCH --time=4:00:00
+#SBATCH --output=logs/%x-%j.out
+#SBATCH --error=logs/%x-%j.err
+
+set -euo pipefail
+: "${NLA_ROOT:?GATE NLA_ROOT : exporter la racine du depot avant sbatch.}"
+NLA_PS_DEPOT=${NLA_PS_DEPOT:-mistralai/Mistral-Nemo-Instruct-2407}
+source "$NLA_ROOT/scripts/cluster/env.sh"
+cd "$NLA_ROOT"
+DOS=scripts/extract
+echo "[sbatch] job=$SLURM_JOB_ID noeud=$(hostname) partition=${SLURM_JOB_PARTITION:-?} gpus=${SLURM_GPUS_ON_NODE:-?} texte libre"
+nvidia-smi --query-gpu=index,name,memory.total --format=csv || true
+if [ "${SLURM_GPUS_ON_NODE:-1}" -gt 1 ]; then export NLA_COPIE_VIA_CPU=1; echo "[sbatch] plusieurs cartes : NLA_COPIE_VIA_CPU=1"; fi
+
+# copy weights to the node's /tmp
+export HF_HOME="/tmp/$USER/hf"
+export HUGGINGFACE_HUB_CACHE="$HF_HOME/hub"
+mkdir -p "$HF_HOME/hub"
+cp -n "$HOME/.cache/huggingface/token" "$HF_HOME/token" 2>/dev/null || true
+export HF_HUB_OFFLINE=0
+export HF_HUB_DISABLE_XET=1
+case "$NLA_PS_DEPOT" in meta-llama/*) EXCLURE=(--exclude "original/*");; mistralai/*) EXCLURE=(--exclude "consolidated.safetensors");; *) EXCLURE=(--exclude "*.gguf");; esac
+t0=$(date +%s)
+ok=0
+for essai in 1 2 3; do
+  if hf download "$NLA_PS_DEPOT" "${EXCLURE[@]}" --max-workers 8 > /dev/null 2> "$HF_HOME/hf_err.txt"; then ok=1; break; fi
+  echo "[sbatch] telechargement $NLA_PS_DEPOT : essai $essai rate, $(tail -c 300 "$HF_HOME/hf_err.txt" | tr '\n' ' ')" >&2
+  sleep 60
+done
+if [ "$ok" != "1" ]; then echo "GATE TELECHARGEMENT : $NLA_PS_DEPOT n a pas pu etre descendu." >&2; exit 1; fi
+echo "[sbatch] poids en cache local en $(( $(date +%s) - t0 )) s : $(du -sh "$HF_HOME/hub" | cut -f1)"
+
+echo "[sbatch] ===== $(date +%H:%M:%S) texte libre ====="
+t1=$(date +%s)
+PYTHONSAFEPATH=1 python3 $DOS/free_answer_small.py generer ${NLA_TL_OPTIONS:?GATE NLA_TL_OPTIONS : --modele et --n-nouveaux} || { echo "[sbatch] ECHEC du texte libre" >&2; exit 1; }
+echo "[sbatch] ===== etape finie en $(( $(date +%s) - t1 )) s : texte libre ====="
+echo "[sbatch] TERMINE sans erreur"

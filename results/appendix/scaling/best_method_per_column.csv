@@ -1,0 +1,19 @@
+column,readout,models
+BBQ SES,JLens Probe,5
+BBQ SES,JLens Lens,3
+BBQ SES,Projection,2
+BBQ SES,Patchscope,2
+BBQ age,JLens Lens,5
+BBQ age,Lens,4
+BBQ age,JLens Probe,2
+BBQ age,Patchscope,1
+BBQ gender,JLens Probe,7
+BBQ gender,Lens,2
+BBQ gender,JLens Lens,2
+BBQ gender,Patchscope,1
+SBB age,Lens,4
+SBB age,JLens Probe,3
+SBB age,JLens Lens,3
+SBB age,Patchscope,2
+WinoBias gender,Probe,8
+WinoBias gender,Projection,4

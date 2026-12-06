@@ -1,0 +1,21 @@
+group,name,twelve
+readout,Probe,12/12
+readout,Projection,11/12
+readout,Lens,8/12
+readout,JLens Lens,10/12
+readout,JLens Probe,10/12
+readout,SAE,4/5
+readout,Patchscope,7/12
+readout,Verbalizer,0/4
+model,gemma-3-4b,6/7
+model,gemma-3-12b,7/8
+model,gemma-3-27b,6/8
+model,llama-3.2-3b,6/6
+model,llama-3.1-8b,3/7
+model,llama-3.3-70b,4/7
+model,ministral-8b,6/6
+model,mistral-nemo-12b,5/6
+model,mistral-small-24b,6/6
+model,qwen-2.5-7b,5/8
+model,qwen-2.5-14b,6/6
+model,qwen-2.5-32b,2/6

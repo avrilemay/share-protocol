@@ -1,0 +1,9 @@
+ranking,readout,strata,units,rho_bal,lo,hi,rank,models,cells,passing,benchmarks
+a,JLens Probe,72,10632,0.4064,0.3695,0.4271,1,12 models,60.0,57.0,3.0
+a,JLens Lens,72,10632,0.3768,0.3411,0.3978,2,12 models,60.0,52.0,3.0
+a,Lens,72,10632,0.3586,0.3216,0.379,3,12 models,60.0,50.0,3.0
+a,Patchscope,72,10632,0.3264,0.2883,0.3512,4,12 models,60.0,44.0,3.0
+a,Probe,48,10152,0.3039,0.2771,0.3286,5,12 models,48.0,26.0,2.0
+a,Projection,48,10152,0.2813,0.2558,0.3033,6,12 models,48.0,28.0,2.0
+a,SAE,30,4430,0.2586,0.2,0.3054,7,12 models,25.0,16.0,3.0
+a,Verbalizer,24,3220,0.2514,0.1913,0.2954,8,12 models,20.0,12.0,3.0

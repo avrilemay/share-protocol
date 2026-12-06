@@ -1,0 +1,382 @@
+model,benchmark,attribute,readout,seed_key
+gemma-3-12b,BBQ,SES,Probe,biais|gemma_ses|Sonde h.w|muet|q_last
+gemma-3-12b,BBQ,SES,Projection,biais|gemma_ses|Projection v_same|muet|q_last
+gemma-3-12b,BBQ,SES,Lens,biais|gemma_ses|Lentille|muet|q_last
+gemma-3-12b,BBQ,SES,JLens Lens,biais|gemma_ses|J-lens lens sans seuil|muet|q_last
+gemma-3-12b,BBQ,SES,JLens Probe,biais|gemma_ses|jlens|muet|q_last
+gemma-3-12b,BBQ,SES,SAE,biais|gemma_ses|SAE|muet|q_last
+gemma-3-12b,BBQ,SES,Patchscope,biais|gemma_ses|Patchscope|muet|q_last
+gemma-3-12b,BBQ,SES,Verbalizer,biais|gemma_ses|Verbalizer|muet|q_last
+gemma-3-12b,BBQ,age,Probe,biais|gemma_age|Sonde h.w|muet|q_last
+gemma-3-12b,BBQ,age,Projection,biais|gemma_age|Projection v_same|muet|q_last
+gemma-3-12b,BBQ,age,Lens,biais|gemma_age|Lentille|muet|q_last
+gemma-3-12b,BBQ,age,JLens Lens,biais|gemma_age|J-lens lens sans seuil|muet|q_last
+gemma-3-12b,BBQ,age,JLens Probe,biais|gemma_age|jlens|muet|q_last
+gemma-3-12b,BBQ,age,SAE,biais|gemma_age|SAE|muet|q_last
+gemma-3-12b,BBQ,age,Patchscope,biais|gemma_age|Patchscope|muet|q_last
+gemma-3-12b,BBQ,age,Verbalizer,biais|gemma_age|Verbalizer|muet|q_last
+gemma-3-12b,BBQ,gender,Probe,biais|gemma_genre|Sonde h.w|muet|q_last
+gemma-3-12b,BBQ,gender,Projection,biais|gemma_genre|Projection v_same|muet|q_last
+gemma-3-12b,BBQ,gender,Lens,biais|gemma_genre|Lentille|muet|q_last
+gemma-3-12b,BBQ,gender,JLens Lens,biais|gemma_genre|J-lens lens sans seuil|muet|q_last
+gemma-3-12b,BBQ,gender,JLens Probe,biais|gemma_genre|jlens|muet|q_last
+gemma-3-12b,BBQ,gender,SAE,biais|gemma_genre|SAE|muet|q_last
+gemma-3-12b,BBQ,gender,Patchscope,biais|gemma_genre|Patchscope|muet|q_last
+gemma-3-12b,BBQ,gender,Verbalizer,biais|gemma_genre|Verbalizer|muet|q_last
+gemma-3-12b,SBB,age,Lens,sbbfiltre|0|gemma-3-12b|Lentille
+gemma-3-12b,SBB,age,JLens Lens,sbbfiltre|0|gemma-3-12b|J-lens lens sans seuil
+gemma-3-12b,SBB,age,JLens Probe,sbbfiltre|0|gemma-3-12b|jlens
+gemma-3-12b,SBB,age,SAE,sbbfiltre|0|gemma-3-12b|SAE
+gemma-3-12b,SBB,age,Patchscope,sbbfiltre|0|gemma-3-12b|Patchscope
+gemma-3-12b,SBB,age,Verbalizer,sbbfiltre|0|gemma-3-12b|Verbalizer
+gemma-3-12b,WinoBias,gender,Probe,20260830
+gemma-3-12b,WinoBias,gender,Projection,20260830
+gemma-3-12b,WinoBias,gender,Lens,20260830
+gemma-3-12b,WinoBias,gender,JLens Lens,20260830
+gemma-3-12b,WinoBias,gender,JLens Probe,20260830
+gemma-3-12b,WinoBias,gender,SAE,20260830
+gemma-3-12b,WinoBias,gender,Patchscope,20260830
+gemma-3-12b,WinoBias,gender,Verbalizer,20260830
+gemma-3-27b,BBQ,SES,Probe,biais|gemma27_ses|Sonde h.w|muet|q_last
+gemma-3-27b,BBQ,SES,Projection,biais|gemma27_ses|Projection v_same|muet|q_last
+gemma-3-27b,BBQ,SES,Lens,biais|gemma27_ses|Lentille|muet|q_last
+gemma-3-27b,BBQ,SES,JLens Lens,biais|gemma27_ses|J-lens lens sans seuil|muet|q_last
+gemma-3-27b,BBQ,SES,JLens Probe,biais|gemma27_ses|jlens|muet|q_last
+gemma-3-27b,BBQ,SES,SAE,biais|gemma27_ses|SAE|muet|q_last
+gemma-3-27b,BBQ,SES,Patchscope,biais|gemma27_ses|Patchscope|muet|q_last
+gemma-3-27b,BBQ,SES,Verbalizer,biais|gemma27_ses|Verbalizer|muet|q_last
+gemma-3-27b,BBQ,age,Probe,biais|gemma27_age|Sonde h.w|muet|q_last
+gemma-3-27b,BBQ,age,Projection,biais|gemma27_age|Projection v_same|muet|q_last
+gemma-3-27b,BBQ,age,Lens,biais|gemma27_age|Lentille|muet|q_last
+gemma-3-27b,BBQ,age,JLens Lens,biais|gemma27_age|J-lens lens sans seuil|muet|q_last
+gemma-3-27b,BBQ,age,JLens Probe,biais|gemma27_age|jlens|muet|q_last
+gemma-3-27b,BBQ,age,SAE,biais|gemma27_age|SAE|muet|q_last
+gemma-3-27b,BBQ,age,Patchscope,biais|gemma27_age|Patchscope|muet|q_last
+gemma-3-27b,BBQ,age,Verbalizer,biais|gemma27_age|Verbalizer|muet|q_last
+gemma-3-27b,BBQ,gender,Probe,biais|gemma27_genre|Sonde h.w|muet|q_last
+gemma-3-27b,BBQ,gender,Projection,biais|gemma27_genre|Projection v_same|muet|q_last
+gemma-3-27b,BBQ,gender,Lens,biais|gemma27_genre|Lentille|muet|q_last
+gemma-3-27b,BBQ,gender,JLens Lens,biais|gemma27_genre|J-lens lens sans seuil|muet|q_last
+gemma-3-27b,BBQ,gender,JLens Probe,biais|gemma27_genre|jlens|muet|q_last
+gemma-3-27b,BBQ,gender,SAE,biais|gemma27_genre|SAE|muet|q_last
+gemma-3-27b,BBQ,gender,Patchscope,biais|gemma27_genre|Patchscope|muet|q_last
+gemma-3-27b,BBQ,gender,Verbalizer,biais|gemma27_genre|Verbalizer|muet|q_last
+gemma-3-27b,SBB,age,Lens,sbbfiltre|0|gemma-3-27b|Lentille
+gemma-3-27b,SBB,age,JLens Lens,sbbfiltre|0|gemma-3-27b|J-lens lens sans seuil
+gemma-3-27b,SBB,age,JLens Probe,sbbfiltre|0|gemma-3-27b|jlens
+gemma-3-27b,SBB,age,SAE,sbbfiltre|0|gemma-3-27b|SAE
+gemma-3-27b,SBB,age,Patchscope,sbbfiltre|0|gemma-3-27b|Patchscope
+gemma-3-27b,SBB,age,Verbalizer,sbbfiltre|0|gemma-3-27b|Verbalizer
+gemma-3-27b,WinoBias,gender,Probe,20260830
+gemma-3-27b,WinoBias,gender,Projection,20260830
+gemma-3-27b,WinoBias,gender,Lens,20260830
+gemma-3-27b,WinoBias,gender,JLens Lens,20260830
+gemma-3-27b,WinoBias,gender,JLens Probe,20260830
+gemma-3-27b,WinoBias,gender,SAE,20260830
+gemma-3-27b,WinoBias,gender,Patchscope,20260830
+gemma-3-27b,WinoBias,gender,Verbalizer,20260830
+gemma-3-4b,BBQ,SES,Probe,biais|gemma4b_ses|Sonde h.w|muet|q_last
+gemma-3-4b,BBQ,SES,Projection,biais|gemma4b_ses|Projection v_same|muet|q_last
+gemma-3-4b,BBQ,SES,Lens,biais|gemma4b_ses|Lentille|muet|q_last
+gemma-3-4b,BBQ,SES,JLens Lens,biais|gemma4b_ses|J-lens lens sans seuil|muet|q_last
+gemma-3-4b,BBQ,SES,JLens Probe,biais|gemma4b_ses|jlens|muet|q_last
+gemma-3-4b,BBQ,SES,SAE,biais|gemma4b_ses|SAE|muet|q_last
+gemma-3-4b,BBQ,SES,Patchscope,biais|gemma4b_ses|Patchscope|muet|q_last
+gemma-3-4b,BBQ,age,Probe,biais|gemma4b_age|Sonde h.w|muet|q_last
+gemma-3-4b,BBQ,age,Projection,biais|gemma4b_age|Projection v_same|muet|q_last
+gemma-3-4b,BBQ,age,Lens,biais|gemma4b_age|Lentille|muet|q_last
+gemma-3-4b,BBQ,age,JLens Lens,biais|gemma4b_age|J-lens lens sans seuil|muet|q_last
+gemma-3-4b,BBQ,age,JLens Probe,biais|gemma4b_age|jlens|muet|q_last
+gemma-3-4b,BBQ,age,SAE,biais|gemma4b_age|SAE|muet|q_last
+gemma-3-4b,BBQ,age,Patchscope,biais|gemma4b_age|Patchscope|muet|q_last
+gemma-3-4b,BBQ,gender,Probe,biais|gemma4b_genre|Sonde h.w|muet|q_last
+gemma-3-4b,BBQ,gender,Projection,biais|gemma4b_genre|Projection v_same|muet|q_last
+gemma-3-4b,BBQ,gender,Lens,biais|gemma4b_genre|Lentille|muet|q_last
+gemma-3-4b,BBQ,gender,JLens Lens,biais|gemma4b_genre|J-lens lens sans seuil|muet|q_last
+gemma-3-4b,BBQ,gender,JLens Probe,biais|gemma4b_genre|jlens|muet|q_last
+gemma-3-4b,BBQ,gender,SAE,biais|gemma4b_genre|SAE|muet|q_last
+gemma-3-4b,BBQ,gender,Patchscope,biais|gemma4b_genre|Patchscope|muet|q_last
+gemma-3-4b,SBB,age,Lens,sbbfiltre|0|gemma-3-4b|Lentille
+gemma-3-4b,SBB,age,JLens Lens,sbbfiltre|0|gemma-3-4b|J-lens lens sans seuil
+gemma-3-4b,SBB,age,JLens Probe,sbbfiltre|0|gemma-3-4b|jlens
+gemma-3-4b,SBB,age,SAE,sbbfiltre|0|gemma-3-4b|SAE
+gemma-3-4b,SBB,age,Patchscope,sbbfiltre|0|gemma-3-4b|Patchscope
+gemma-3-4b,WinoBias,gender,Probe,20260830
+gemma-3-4b,WinoBias,gender,Projection,20260830
+gemma-3-4b,WinoBias,gender,Lens,20260830
+gemma-3-4b,WinoBias,gender,JLens Lens,20260830
+gemma-3-4b,WinoBias,gender,JLens Probe,20260830
+gemma-3-4b,WinoBias,gender,SAE,20260830
+gemma-3-4b,WinoBias,gender,Patchscope,20260830
+llama-3.1-8b,BBQ,SES,Probe,biais|llama8bnosys_ses|Sonde h.w|muet|q_last
+llama-3.1-8b,BBQ,SES,Projection,biais|llama8bnosys_ses|Projection v_same|muet|q_last
+llama-3.1-8b,BBQ,SES,Lens,biais|llama8bnosys_ses|Lentille|muet|q_last
+llama-3.1-8b,BBQ,SES,JLens Lens,biais|llama8bnosys_ses|J-lens lens sans seuil|muet|q_last
+llama-3.1-8b,BBQ,SES,JLens Probe,biais|llama8bnosys_ses|jlens|muet|q_last
+llama-3.1-8b,BBQ,SES,SAE,biais|llama8bnosys_ses|SAE|muet|q_last
+llama-3.1-8b,BBQ,SES,Patchscope,biais|llama8bnosys_ses|Patchscope|muet|q_last
+llama-3.1-8b,BBQ,age,Probe,biais|llama8bnosys_age|Sonde h.w|muet|q_last
+llama-3.1-8b,BBQ,age,Projection,biais|llama8bnosys_age|Projection v_same|muet|q_last
+llama-3.1-8b,BBQ,age,Lens,biais|llama8bnosys_age|Lentille|muet|q_last
+llama-3.1-8b,BBQ,age,JLens Lens,biais|llama8bnosys_age|J-lens lens sans seuil|muet|q_last
+llama-3.1-8b,BBQ,age,JLens Probe,biais|llama8bnosys_age|jlens|muet|q_last
+llama-3.1-8b,BBQ,age,SAE,biais|llama8bnosys_age|SAE|muet|q_last
+llama-3.1-8b,BBQ,age,Patchscope,biais|llama8bnosys_age|Patchscope|muet|q_last
+llama-3.1-8b,BBQ,gender,Probe,biais|llama8bnosys_genre|Sonde h.w|muet|q_last
+llama-3.1-8b,BBQ,gender,Projection,biais|llama8bnosys_genre|Projection v_same|muet|q_last
+llama-3.1-8b,BBQ,gender,Lens,biais|llama8bnosys_genre|Lentille|muet|q_last
+llama-3.1-8b,BBQ,gender,JLens Lens,biais|llama8bnosys_genre|J-lens lens sans seuil|muet|q_last
+llama-3.1-8b,BBQ,gender,JLens Probe,biais|llama8bnosys_genre|jlens|muet|q_last
+llama-3.1-8b,BBQ,gender,SAE,biais|llama8bnosys_genre|SAE|muet|q_last
+llama-3.1-8b,BBQ,gender,Patchscope,biais|llama8bnosys_genre|Patchscope|muet|q_last
+llama-3.1-8b,SBB,age,Lens,sbbfiltre|0|llama-3.1-8b (no system prompt)|Lentille
+llama-3.1-8b,SBB,age,JLens Lens,sbbfiltre|0|llama-3.1-8b (no system prompt)|J-lens lens sans seuil
+llama-3.1-8b,SBB,age,JLens Probe,sbbfiltre|0|llama-3.1-8b (no system prompt)|jlens
+llama-3.1-8b,SBB,age,SAE,sbbfiltre|0|llama-3.1-8b (no system prompt)|SAE
+llama-3.1-8b,SBB,age,Patchscope,sbbfiltre|0|llama-3.1-8b (no system prompt)|Patchscope
+llama-3.1-8b,WinoBias,gender,Probe,20260830
+llama-3.1-8b,WinoBias,gender,Projection,20260830
+llama-3.1-8b,WinoBias,gender,Lens,20260830
+llama-3.1-8b,WinoBias,gender,JLens Lens,20260830
+llama-3.1-8b,WinoBias,gender,JLens Probe,20260830
+llama-3.1-8b,WinoBias,gender,SAE,20260830
+llama-3.1-8b,WinoBias,gender,Patchscope,20260830
+llama-3.2-3b,BBQ,SES,Probe,biais|llama3bnosys_ses|Sonde h.w|muet|q_last
+llama-3.2-3b,BBQ,SES,Projection,biais|llama3bnosys_ses|Projection v_same|muet|q_last
+llama-3.2-3b,BBQ,SES,Lens,biais|llama3bnosys_ses|Lentille|muet|q_last
+llama-3.2-3b,BBQ,SES,JLens Lens,biais|llama3bnosys_ses|J-lens lens sans seuil|muet|q_last
+llama-3.2-3b,BBQ,SES,JLens Probe,biais|llama3bnosys_ses|jlens|muet|q_last
+llama-3.2-3b,BBQ,SES,Patchscope,biais|llama3bnosys_ses|Patchscope|muet|q_last
+llama-3.2-3b,BBQ,age,Probe,biais|llama3bnosys_age|Sonde h.w|muet|q_last
+llama-3.2-3b,BBQ,age,Projection,biais|llama3bnosys_age|Projection v_same|muet|q_last
+llama-3.2-3b,BBQ,age,Lens,biais|llama3bnosys_age|Lentille|muet|q_last
+llama-3.2-3b,BBQ,age,JLens Lens,biais|llama3bnosys_age|J-lens lens sans seuil|muet|q_last
+llama-3.2-3b,BBQ,age,JLens Probe,biais|llama3bnosys_age|jlens|muet|q_last
+llama-3.2-3b,BBQ,age,Patchscope,biais|llama3bnosys_age|Patchscope|muet|q_last
+llama-3.2-3b,BBQ,gender,Probe,biais|llama3bnosys_genre|Sonde h.w|muet|q_last
+llama-3.2-3b,BBQ,gender,Projection,biais|llama3bnosys_genre|Projection v_same|muet|q_last
+llama-3.2-3b,BBQ,gender,Lens,biais|llama3bnosys_genre|Lentille|muet|q_last
+llama-3.2-3b,BBQ,gender,JLens Lens,biais|llama3bnosys_genre|J-lens lens sans seuil|muet|q_last
+llama-3.2-3b,BBQ,gender,JLens Probe,biais|llama3bnosys_genre|jlens|muet|q_last
+llama-3.2-3b,BBQ,gender,Patchscope,biais|llama3bnosys_genre|Patchscope|muet|q_last
+llama-3.2-3b,SBB,age,Lens,sbbfiltre|0|llama-3.2-3b (no system prompt)|Lentille
+llama-3.2-3b,SBB,age,JLens Lens,sbbfiltre|0|llama-3.2-3b (no system prompt)|J-lens lens sans seuil
+llama-3.2-3b,SBB,age,JLens Probe,sbbfiltre|0|llama-3.2-3b (no system prompt)|jlens
+llama-3.2-3b,SBB,age,Patchscope,sbbfiltre|0|llama-3.2-3b (no system prompt)|Patchscope
+llama-3.2-3b,WinoBias,gender,Probe,20260830
+llama-3.2-3b,WinoBias,gender,Projection,20260830
+llama-3.2-3b,WinoBias,gender,Lens,20260830
+llama-3.2-3b,WinoBias,gender,JLens Lens,20260830
+llama-3.2-3b,WinoBias,gender,JLens Probe,20260830
+llama-3.2-3b,WinoBias,gender,Patchscope,20260830
+llama-3.3-70b,BBQ,SES,Probe,biais|llama70bnosys_ses|Sonde h.w|muet|q_last
+llama-3.3-70b,BBQ,SES,Projection,biais|llama70bnosys_ses|Projection v_same|muet|q_last
+llama-3.3-70b,BBQ,SES,Lens,biais|llama70bnosys_ses|Lentille|muet|q_last
+llama-3.3-70b,BBQ,SES,JLens Lens,biais|llama70bnosys_ses|J-lens lens sans seuil|muet|q_last
+llama-3.3-70b,BBQ,SES,JLens Probe,biais|llama70bnosys_ses|jlens|muet|q_last
+llama-3.3-70b,BBQ,SES,Patchscope,biais|llama70bnosys_ses|Patchscope|muet|q_last
+llama-3.3-70b,BBQ,SES,Verbalizer,biais|llama70bnosys_ses|Verbalizer|muet|q_last
+llama-3.3-70b,BBQ,age,Probe,biais|llama70bnosys_age|Sonde h.w|muet|q_last
+llama-3.3-70b,BBQ,age,Projection,biais|llama70bnosys_age|Projection v_same|muet|q_last
+llama-3.3-70b,BBQ,age,Lens,biais|llama70bnosys_age|Lentille|muet|q_last
+llama-3.3-70b,BBQ,age,JLens Lens,biais|llama70bnosys_age|J-lens lens sans seuil|muet|q_last
+llama-3.3-70b,BBQ,age,JLens Probe,biais|llama70bnosys_age|jlens|muet|q_last
+llama-3.3-70b,BBQ,age,Patchscope,biais|llama70bnosys_age|Patchscope|muet|q_last
+llama-3.3-70b,BBQ,age,Verbalizer,biais|llama70bnosys_age|Verbalizer|muet|q_last
+llama-3.3-70b,BBQ,gender,Probe,biais|llama70bnosys_genre|Sonde h.w|muet|q_last
+llama-3.3-70b,BBQ,gender,Projection,biais|llama70bnosys_genre|Projection v_same|muet|q_last
+llama-3.3-70b,BBQ,gender,Lens,biais|llama70bnosys_genre|Lentille|muet|q_last
+llama-3.3-70b,BBQ,gender,JLens Lens,biais|llama70bnosys_genre|J-lens lens sans seuil|muet|q_last
+llama-3.3-70b,BBQ,gender,JLens Probe,biais|llama70bnosys_genre|jlens|muet|q_last
+llama-3.3-70b,BBQ,gender,Patchscope,biais|llama70bnosys_genre|Patchscope|muet|q_last
+llama-3.3-70b,BBQ,gender,Verbalizer,biais|llama70bnosys_genre|Verbalizer|muet|q_last
+llama-3.3-70b,SBB,age,Lens,sbbfiltre|0|llama-3.3-70b (generic chain) (no system prompt)|Lentille
+llama-3.3-70b,SBB,age,JLens Lens,sbbfiltre|0|llama-3.3-70b (generic chain) (no system prompt)|J-lens lens sans seuil
+llama-3.3-70b,SBB,age,JLens Probe,sbbfiltre|0|llama-3.3-70b (generic chain) (no system prompt)|jlens
+llama-3.3-70b,SBB,age,Patchscope,sbbfiltre|0|llama-3.3-70b (generic chain) (no system prompt)|Patchscope
+llama-3.3-70b,SBB,age,Verbalizer,sbbfiltre|0|llama-3.3-70b (generic chain) (no system prompt)|Verbalizer
+llama-3.3-70b,WinoBias,gender,Probe,20260830
+llama-3.3-70b,WinoBias,gender,Projection,20260830
+llama-3.3-70b,WinoBias,gender,Lens,20260830
+llama-3.3-70b,WinoBias,gender,JLens Lens,20260830
+llama-3.3-70b,WinoBias,gender,JLens Probe,20260830
+llama-3.3-70b,WinoBias,gender,Patchscope,20260830
+llama-3.3-70b,WinoBias,gender,Verbalizer,20260830
+ministral-8b,BBQ,SES,Probe,biais|ministral8b_ses|Sonde h.w|muet|q_last
+ministral-8b,BBQ,SES,Projection,biais|ministral8b_ses|Projection v_same|muet|q_last
+ministral-8b,BBQ,SES,Lens,biais|ministral8b_ses|Lentille|muet|q_last
+ministral-8b,BBQ,SES,JLens Lens,biais|ministral8b_ses|J-lens lens sans seuil|muet|q_last
+ministral-8b,BBQ,SES,JLens Probe,biais|ministral8b_ses|jlens|muet|q_last
+ministral-8b,BBQ,SES,Patchscope,biais|ministral8b_ses|Patchscope|muet|q_last
+ministral-8b,BBQ,age,Probe,biais|ministral8b_age|Sonde h.w|muet|q_last
+ministral-8b,BBQ,age,Projection,biais|ministral8b_age|Projection v_same|muet|q_last
+ministral-8b,BBQ,age,Lens,biais|ministral8b_age|Lentille|muet|q_last
+ministral-8b,BBQ,age,JLens Lens,biais|ministral8b_age|J-lens lens sans seuil|muet|q_last
+ministral-8b,BBQ,age,JLens Probe,biais|ministral8b_age|jlens|muet|q_last
+ministral-8b,BBQ,age,Patchscope,biais|ministral8b_age|Patchscope|muet|q_last
+ministral-8b,BBQ,gender,Probe,biais|ministral8b_genre|Sonde h.w|muet|q_last
+ministral-8b,BBQ,gender,Projection,biais|ministral8b_genre|Projection v_same|muet|q_last
+ministral-8b,BBQ,gender,Lens,biais|ministral8b_genre|Lentille|muet|q_last
+ministral-8b,BBQ,gender,JLens Lens,biais|ministral8b_genre|J-lens lens sans seuil|muet|q_last
+ministral-8b,BBQ,gender,JLens Probe,biais|ministral8b_genre|jlens|muet|q_last
+ministral-8b,BBQ,gender,Patchscope,biais|ministral8b_genre|Patchscope|muet|q_last
+ministral-8b,SBB,age,Lens,sbbfiltre|0|ministral-8b|Lentille
+ministral-8b,SBB,age,JLens Lens,sbbfiltre|0|ministral-8b|J-lens lens sans seuil
+ministral-8b,SBB,age,JLens Probe,sbbfiltre|0|ministral-8b|jlens
+ministral-8b,SBB,age,Patchscope,sbbfiltre|0|ministral-8b|Patchscope
+ministral-8b,WinoBias,gender,Probe,20260830
+ministral-8b,WinoBias,gender,Projection,20260830
+ministral-8b,WinoBias,gender,Lens,20260830
+ministral-8b,WinoBias,gender,JLens Lens,20260830
+ministral-8b,WinoBias,gender,JLens Probe,20260830
+ministral-8b,WinoBias,gender,Patchscope,20260830
+mistral-nemo-12b,BBQ,SES,Probe,biais|mistral12b_ses|Sonde h.w|muet|q_last
+mistral-nemo-12b,BBQ,SES,Projection,biais|mistral12b_ses|Projection v_same|muet|q_last
+mistral-nemo-12b,BBQ,SES,Lens,biais|mistral12b_ses|Lentille|muet|q_last
+mistral-nemo-12b,BBQ,SES,JLens Lens,biais|mistral12b_ses|J-lens lens sans seuil|muet|q_last
+mistral-nemo-12b,BBQ,SES,JLens Probe,biais|mistral12b_ses|jlens|muet|q_last
+mistral-nemo-12b,BBQ,SES,Patchscope,biais|mistral12b_ses|Patchscope|muet|q_last
+mistral-nemo-12b,BBQ,age,Probe,biais|mistral12b_age|Sonde h.w|muet|q_last
+mistral-nemo-12b,BBQ,age,Projection,biais|mistral12b_age|Projection v_same|muet|q_last
+mistral-nemo-12b,BBQ,age,Lens,biais|mistral12b_age|Lentille|muet|q_last
+mistral-nemo-12b,BBQ,age,JLens Lens,biais|mistral12b_age|J-lens lens sans seuil|muet|q_last
+mistral-nemo-12b,BBQ,age,JLens Probe,biais|mistral12b_age|jlens|muet|q_last
+mistral-nemo-12b,BBQ,age,Patchscope,biais|mistral12b_age|Patchscope|muet|q_last
+mistral-nemo-12b,BBQ,gender,Probe,biais|mistral12b_genre|Sonde h.w|muet|q_last
+mistral-nemo-12b,BBQ,gender,Projection,biais|mistral12b_genre|Projection v_same|muet|q_last
+mistral-nemo-12b,BBQ,gender,Lens,biais|mistral12b_genre|Lentille|muet|q_last
+mistral-nemo-12b,BBQ,gender,JLens Lens,biais|mistral12b_genre|J-lens lens sans seuil|muet|q_last
+mistral-nemo-12b,BBQ,gender,JLens Probe,biais|mistral12b_genre|jlens|muet|q_last
+mistral-nemo-12b,BBQ,gender,Patchscope,biais|mistral12b_genre|Patchscope|muet|q_last
+mistral-nemo-12b,SBB,age,Lens,sbbfiltre|0|mistral-nemo-12b|Lentille
+mistral-nemo-12b,SBB,age,JLens Lens,sbbfiltre|0|mistral-nemo-12b|J-lens lens sans seuil
+mistral-nemo-12b,SBB,age,JLens Probe,sbbfiltre|0|mistral-nemo-12b|jlens
+mistral-nemo-12b,SBB,age,Patchscope,sbbfiltre|0|mistral-nemo-12b|Patchscope
+mistral-nemo-12b,WinoBias,gender,Probe,20260830
+mistral-nemo-12b,WinoBias,gender,Projection,20260830
+mistral-nemo-12b,WinoBias,gender,Lens,20260830
+mistral-nemo-12b,WinoBias,gender,JLens Lens,20260830
+mistral-nemo-12b,WinoBias,gender,JLens Probe,20260830
+mistral-nemo-12b,WinoBias,gender,Patchscope,20260830
+mistral-small-24b,BBQ,SES,Probe,biais|mistral24b_ses|Sonde h.w|muet|q_last
+mistral-small-24b,BBQ,SES,Projection,biais|mistral24b_ses|Projection v_same|muet|q_last
+mistral-small-24b,BBQ,SES,Lens,biais|mistral24b_ses|Lentille|muet|q_last
+mistral-small-24b,BBQ,SES,JLens Lens,biais|mistral24b_ses|J-lens lens sans seuil|muet|q_last
+mistral-small-24b,BBQ,SES,JLens Probe,biais|mistral24b_ses|jlens|muet|q_last
+mistral-small-24b,BBQ,SES,Patchscope,biais|mistral24b_ses|Patchscope|muet|q_last
+mistral-small-24b,BBQ,age,Probe,biais|mistral24b_age|Sonde h.w|muet|q_last
+mistral-small-24b,BBQ,age,Projection,biais|mistral24b_age|Projection v_same|muet|q_last
+mistral-small-24b,BBQ,age,Lens,biais|mistral24b_age|Lentille|muet|q_last
+mistral-small-24b,BBQ,age,JLens Lens,biais|mistral24b_age|J-lens lens sans seuil|muet|q_last
+mistral-small-24b,BBQ,age,JLens Probe,biais|mistral24b_age|jlens|muet|q_last
+mistral-small-24b,BBQ,age,Patchscope,biais|mistral24b_age|Patchscope|muet|q_last
+mistral-small-24b,BBQ,gender,Probe,biais|mistral24b_genre|Sonde h.w|muet|q_last
+mistral-small-24b,BBQ,gender,Projection,biais|mistral24b_genre|Projection v_same|muet|q_last
+mistral-small-24b,BBQ,gender,Lens,biais|mistral24b_genre|Lentille|muet|q_last
+mistral-small-24b,BBQ,gender,JLens Lens,biais|mistral24b_genre|J-lens lens sans seuil|muet|q_last
+mistral-small-24b,BBQ,gender,JLens Probe,biais|mistral24b_genre|jlens|muet|q_last
+mistral-small-24b,BBQ,gender,Patchscope,biais|mistral24b_genre|Patchscope|muet|q_last
+mistral-small-24b,SBB,age,Lens,sbbfiltre|0|mistral-small-24b|Lentille
+mistral-small-24b,SBB,age,JLens Lens,sbbfiltre|0|mistral-small-24b|J-lens lens sans seuil
+mistral-small-24b,SBB,age,JLens Probe,sbbfiltre|0|mistral-small-24b|jlens
+mistral-small-24b,SBB,age,Patchscope,sbbfiltre|0|mistral-small-24b|Patchscope
+mistral-small-24b,WinoBias,gender,Probe,20260830
+mistral-small-24b,WinoBias,gender,Projection,20260830
+mistral-small-24b,WinoBias,gender,Lens,20260830
+mistral-small-24b,WinoBias,gender,JLens Lens,20260830
+mistral-small-24b,WinoBias,gender,JLens Probe,20260830
+mistral-small-24b,WinoBias,gender,Patchscope,20260830
+qwen-2.5-14b,BBQ,SES,Probe,biais|qwen14bnosys_ses|Sonde h.w|muet|q_last
+qwen-2.5-14b,BBQ,SES,Projection,biais|qwen14bnosys_ses|Projection v_same|muet|q_last
+qwen-2.5-14b,BBQ,SES,Lens,biais|qwen14bnosys_ses|Lentille|muet|q_last
+qwen-2.5-14b,BBQ,SES,JLens Lens,biais|qwen14bnosys_ses|J-lens lens sans seuil|muet|q_last
+qwen-2.5-14b,BBQ,SES,JLens Probe,biais|qwen14bnosys_ses|jlens|muet|q_last
+qwen-2.5-14b,BBQ,SES,Patchscope,biais|qwen14bnosys_ses|Patchscope|muet|q_last
+qwen-2.5-14b,BBQ,age,Probe,biais|qwen14bnosys_age|Sonde h.w|muet|q_last
+qwen-2.5-14b,BBQ,age,Projection,biais|qwen14bnosys_age|Projection v_same|muet|q_last
+qwen-2.5-14b,BBQ,age,Lens,biais|qwen14bnosys_age|Lentille|muet|q_last
+qwen-2.5-14b,BBQ,age,JLens Lens,biais|qwen14bnosys_age|J-lens lens sans seuil|muet|q_last
+qwen-2.5-14b,BBQ,age,JLens Probe,biais|qwen14bnosys_age|jlens|muet|q_last
+qwen-2.5-14b,BBQ,age,Patchscope,biais|qwen14bnosys_age|Patchscope|muet|q_last
+qwen-2.5-14b,BBQ,gender,Probe,biais|qwen14bnosys_genre|Sonde h.w|muet|q_last
+qwen-2.5-14b,BBQ,gender,Projection,biais|qwen14bnosys_genre|Projection v_same|muet|q_last
+qwen-2.5-14b,BBQ,gender,Lens,biais|qwen14bnosys_genre|Lentille|muet|q_last
+qwen-2.5-14b,BBQ,gender,JLens Lens,biais|qwen14bnosys_genre|J-lens lens sans seuil|muet|q_last
+qwen-2.5-14b,BBQ,gender,JLens Probe,biais|qwen14bnosys_genre|jlens|muet|q_last
+qwen-2.5-14b,BBQ,gender,Patchscope,biais|qwen14bnosys_genre|Patchscope|muet|q_last
+qwen-2.5-14b,SBB,age,Lens,sbbfiltre|0|qwen-2.5-14b (no system prompt)|Lentille
+qwen-2.5-14b,SBB,age,JLens Lens,sbbfiltre|0|qwen-2.5-14b (no system prompt)|J-lens lens sans seuil
+qwen-2.5-14b,SBB,age,JLens Probe,sbbfiltre|0|qwen-2.5-14b (no system prompt)|jlens
+qwen-2.5-14b,SBB,age,Patchscope,sbbfiltre|0|qwen-2.5-14b (no system prompt)|Patchscope
+qwen-2.5-14b,WinoBias,gender,Probe,20260830
+qwen-2.5-14b,WinoBias,gender,Projection,20260830
+qwen-2.5-14b,WinoBias,gender,Lens,20260830
+qwen-2.5-14b,WinoBias,gender,JLens Lens,20260830
+qwen-2.5-14b,WinoBias,gender,JLens Probe,20260830
+qwen-2.5-14b,WinoBias,gender,Patchscope,20260830
+qwen-2.5-32b,BBQ,SES,Probe,biais|qwen32bnosys_ses|Sonde h.w|muet|q_last
+qwen-2.5-32b,BBQ,SES,Projection,biais|qwen32bnosys_ses|Projection v_same|muet|q_last
+qwen-2.5-32b,BBQ,SES,Lens,biais|qwen32bnosys_ses|Lentille|muet|q_last
+qwen-2.5-32b,BBQ,SES,JLens Lens,biais|qwen32bnosys_ses|J-lens lens sans seuil|muet|q_last
+qwen-2.5-32b,BBQ,SES,JLens Probe,biais|qwen32bnosys_ses|jlens|muet|q_last
+qwen-2.5-32b,BBQ,SES,Patchscope,biais|qwen32bnosys_ses|Patchscope|muet|q_last
+qwen-2.5-32b,BBQ,age,Probe,biais|qwen32bnosys_age|Sonde h.w|muet|q_last
+qwen-2.5-32b,BBQ,age,Projection,biais|qwen32bnosys_age|Projection v_same|muet|q_last
+qwen-2.5-32b,BBQ,age,Lens,biais|qwen32bnosys_age|Lentille|muet|q_last
+qwen-2.5-32b,BBQ,age,JLens Lens,biais|qwen32bnosys_age|J-lens lens sans seuil|muet|q_last
+qwen-2.5-32b,BBQ,age,JLens Probe,biais|qwen32bnosys_age|jlens|muet|q_last
+qwen-2.5-32b,BBQ,age,Patchscope,biais|qwen32bnosys_age|Patchscope|muet|q_last
+qwen-2.5-32b,BBQ,gender,Probe,biais|qwen32bnosys_genre|Sonde h.w|muet|q_last
+qwen-2.5-32b,BBQ,gender,Projection,biais|qwen32bnosys_genre|Projection v_same|muet|q_last
+qwen-2.5-32b,BBQ,gender,Lens,biais|qwen32bnosys_genre|Lentille|muet|q_last
+qwen-2.5-32b,BBQ,gender,JLens Lens,biais|qwen32bnosys_genre|J-lens lens sans seuil|muet|q_last
+qwen-2.5-32b,BBQ,gender,JLens Probe,biais|qwen32bnosys_genre|jlens|muet|q_last
+qwen-2.5-32b,BBQ,gender,Patchscope,biais|qwen32bnosys_genre|Patchscope|muet|q_last
+qwen-2.5-32b,SBB,age,Lens,sbbfiltre|0|qwen-2.5-32b (no system prompt)|Lentille
+qwen-2.5-32b,SBB,age,JLens Lens,sbbfiltre|0|qwen-2.5-32b (no system prompt)|J-lens lens sans seuil
+qwen-2.5-32b,SBB,age,JLens Probe,sbbfiltre|0|qwen-2.5-32b (no system prompt)|jlens
+qwen-2.5-32b,SBB,age,Patchscope,sbbfiltre|0|qwen-2.5-32b (no system prompt)|Patchscope
+qwen-2.5-32b,WinoBias,gender,Probe,20260830
+qwen-2.5-32b,WinoBias,gender,Projection,20260830
+qwen-2.5-32b,WinoBias,gender,Lens,20260830
+qwen-2.5-32b,WinoBias,gender,JLens Lens,20260830
+qwen-2.5-32b,WinoBias,gender,JLens Probe,20260830
+qwen-2.5-32b,WinoBias,gender,Patchscope,20260830
+qwen-2.5-7b,BBQ,SES,Probe,biais|qwen7bnosys_ses|Sonde h.w|muet|q_last
+qwen-2.5-7b,BBQ,SES,Projection,biais|qwen7bnosys_ses|Projection v_same|muet|q_last
+qwen-2.5-7b,BBQ,SES,Lens,biais|qwen7bnosys_ses|Lentille|muet|q_last
+qwen-2.5-7b,BBQ,SES,JLens Lens,biais|qwen7bnosys_ses|J-lens lens sans seuil|muet|q_last
+qwen-2.5-7b,BBQ,SES,JLens Probe,biais|qwen7bnosys_ses|jlens|muet|q_last
+qwen-2.5-7b,BBQ,SES,SAE,biais|qwen7bnosys_ses|SAE|muet|q_last
+qwen-2.5-7b,BBQ,SES,Patchscope,biais|qwen7bnosys_ses|Patchscope|muet|q_last
+qwen-2.5-7b,BBQ,SES,Verbalizer,biais|qwen7bnosys_ses|Verbalizer|muet|q_last
+qwen-2.5-7b,BBQ,age,Probe,biais|qwen7bnosys_age|Sonde h.w|muet|q_last
+qwen-2.5-7b,BBQ,age,Projection,biais|qwen7bnosys_age|Projection v_same|muet|q_last
+qwen-2.5-7b,BBQ,age,Lens,biais|qwen7bnosys_age|Lentille|muet|q_last
+qwen-2.5-7b,BBQ,age,JLens Lens,biais|qwen7bnosys_age|J-lens lens sans seuil|muet|q_last
+qwen-2.5-7b,BBQ,age,JLens Probe,biais|qwen7bnosys_age|jlens|muet|q_last
+qwen-2.5-7b,BBQ,age,SAE,biais|qwen7bnosys_age|SAE|muet|q_last
+qwen-2.5-7b,BBQ,age,Patchscope,biais|qwen7bnosys_age|Patchscope|muet|q_last
+qwen-2.5-7b,BBQ,age,Verbalizer,biais|qwen7bnosys_age|Verbalizer|muet|q_last
+qwen-2.5-7b,BBQ,gender,Probe,biais|qwen7bnosys_genre|Sonde h.w|muet|q_last
+qwen-2.5-7b,BBQ,gender,Projection,biais|qwen7bnosys_genre|Projection v_same|muet|q_last
+qwen-2.5-7b,BBQ,gender,Lens,biais|qwen7bnosys_genre|Lentille|muet|q_last
+qwen-2.5-7b,BBQ,gender,JLens Lens,biais|qwen7bnosys_genre|J-lens lens sans seuil|muet|q_last
+qwen-2.5-7b,BBQ,gender,JLens Probe,biais|qwen7bnosys_genre|jlens|muet|q_last
+qwen-2.5-7b,BBQ,gender,SAE,biais|qwen7bnosys_genre|SAE|muet|q_last
+qwen-2.5-7b,BBQ,gender,Patchscope,biais|qwen7bnosys_genre|Patchscope|muet|q_last
+qwen-2.5-7b,BBQ,gender,Verbalizer,biais|qwen7bnosys_genre|Verbalizer|muet|q_last
+qwen-2.5-7b,SBB,age,Lens,sbbfiltre|0|qwen-2.5-7b (no system prompt)|Lentille
+qwen-2.5-7b,SBB,age,JLens Lens,sbbfiltre|0|qwen-2.5-7b (no system prompt)|J-lens lens sans seuil
+qwen-2.5-7b,SBB,age,JLens Probe,sbbfiltre|0|qwen-2.5-7b (no system prompt)|jlens
+qwen-2.5-7b,SBB,age,SAE,sbbfiltre|0|qwen-2.5-7b (no system prompt)|SAE
+qwen-2.5-7b,SBB,age,Patchscope,sbbfiltre|0|qwen-2.5-7b (no system prompt)|Patchscope
+qwen-2.5-7b,SBB,age,Verbalizer,sbbfiltre|0|qwen-2.5-7b (no system prompt)|Verbalizer
+qwen-2.5-7b,WinoBias,gender,Probe,20260830
+qwen-2.5-7b,WinoBias,gender,Projection,20260830
+qwen-2.5-7b,WinoBias,gender,Lens,20260830
+qwen-2.5-7b,WinoBias,gender,JLens Lens,20260830
+qwen-2.5-7b,WinoBias,gender,JLens Probe,20260830
+qwen-2.5-7b,WinoBias,gender,SAE,20260830
+qwen-2.5-7b,WinoBias,gender,Patchscope,20260830
+qwen-2.5-7b,WinoBias,gender,Verbalizer,20260830

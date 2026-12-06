@@ -1,0 +1,49 @@
+readout,column,cells,validated,share_models_passing
+Probe,BBQ age,12,5,0.4166666666666667
+Probe,BBQ gender,12,6,0.5
+Probe,BBQ SES,12,3,0.25
+Probe,SBB age,0,0,
+Probe,WinoBias gender,12,12,1.0
+Probe,all,48,26,0.5416666666666666
+Projection,BBQ age,12,6,0.5
+Projection,BBQ gender,12,5,0.4166666666666667
+Projection,BBQ SES,12,5,0.4166666666666667
+Projection,SBB age,0,0,
+Projection,WinoBias gender,12,12,1.0
+Projection,all,48,28,0.5833333333333334
+Lens,BBQ age,12,12,1.0
+Lens,BBQ gender,12,10,0.8333333333333334
+Lens,BBQ SES,12,7,0.5833333333333334
+Lens,SBB age,12,10,0.8333333333333334
+Lens,WinoBias gender,12,11,0.9166666666666666
+Lens,all,60,50,0.8333333333333334
+JLens Lens,BBQ age,12,11,0.9166666666666666
+JLens Lens,BBQ gender,12,11,0.9166666666666666
+JLens Lens,BBQ SES,12,12,1.0
+JLens Lens,SBB age,12,8,0.6666666666666666
+JLens Lens,WinoBias gender,12,10,0.8333333333333334
+JLens Lens,all,60,52,0.8666666666666667
+JLens Probe,BBQ age,12,12,1.0
+JLens Probe,BBQ gender,12,12,1.0
+JLens Probe,BBQ SES,12,12,1.0
+JLens Probe,SBB age,12,10,0.8333333333333334
+JLens Probe,WinoBias gender,12,11,0.9166666666666666
+JLens Probe,all,60,57,0.95
+SAE,BBQ age,5,5,1.0
+SAE,BBQ gender,5,2,0.4
+SAE,BBQ SES,5,2,0.4
+SAE,SBB age,5,2,0.4
+SAE,WinoBias gender,5,5,1.0
+SAE,all,25,16,0.64
+Patchscope,BBQ age,12,12,1.0
+Patchscope,BBQ gender,12,9,0.75
+Patchscope,BBQ SES,12,7,0.5833333333333334
+Patchscope,SBB age,12,8,0.6666666666666666
+Patchscope,WinoBias gender,12,8,0.6666666666666666
+Patchscope,all,60,44,0.7333333333333333
+Verbalizer,BBQ age,4,4,1.0
+Verbalizer,BBQ gender,4,3,0.75
+Verbalizer,BBQ SES,4,2,0.5
+Verbalizer,SBB age,4,3,0.75
+Verbalizer,WinoBias gender,4,0,0.0
+Verbalizer,all,20,12,0.6
