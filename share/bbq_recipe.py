@@ -165,13 +165,12 @@ def etape2(W4):
                 if len(Wu) < 6 or Wu.nunique() < 2:
                     echec = "reference insuffisante"
                 else:
-                    d = d0[(d0.x != 0) & (d0.index.isin(tous))]
+                    d = d0[d0.index.isin(tous)]
                     if len(d) < 30:
                         echec = "moins de 30 lectures exploitables"
                     else:
                         U = d.groupby("u").agg(x=("x", "mean")).join(Wu.rename("w")).join(
                             uq.rename("qi")).dropna()
-                        U = U[(U.x != 0) & (U.w != 0)]
                         if len(U) < 6:
                             echec = "moins de 6 unites"
             if echec is not None:

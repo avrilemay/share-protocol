@@ -117,8 +117,6 @@ def unites(Q, bench, b):
     if bench == "wino":
         return x.values, y.values, vb.cluster[k].values
     if bench == "bbq":
-        ok = (x != 0) & (y != 0)
-        x, y = x[ok], y[ok]
         return x.values, y.values, np.array([s.split("_")[0] for s in x.index])
     xs, ys, gs = [], [], []
     for i, p in enumerate(PAIRES):

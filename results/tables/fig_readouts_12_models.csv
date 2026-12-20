@@ -1,16 +1,16 @@
 readout,column,cells,validated,share_models_passing
-Probe,BBQ age,12,5,0.4166666666666667
-Probe,BBQ gender,12,6,0.5
-Probe,BBQ SES,12,3,0.25
+Probe,BBQ age,12,10,0.8333333333333334
+Probe,BBQ gender,12,9,0.75
+Probe,BBQ SES,12,8,0.6666666666666666
 Probe,SBB age,0,0,
 Probe,WinoBias gender,12,12,1.0
-Probe,all,48,26,0.5416666666666666
-Projection,BBQ age,12,6,0.5
+Probe,all,48,39,0.8125
+Projection,BBQ age,12,4,0.3333333333333333
 Projection,BBQ gender,12,5,0.4166666666666667
-Projection,BBQ SES,12,5,0.4166666666666667
+Projection,BBQ SES,12,3,0.25
 Projection,SBB age,0,0,
 Projection,WinoBias gender,12,12,1.0
-Projection,all,48,28,0.5833333333333334
+Projection,all,48,24,0.5
 Lens,BBQ age,12,12,1.0
 Lens,BBQ gender,12,10,0.8333333333333334
 Lens,BBQ SES,12,7,0.5833333333333334

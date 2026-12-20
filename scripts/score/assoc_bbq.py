@@ -156,7 +156,7 @@ def chemins_jlens(cfg, cell, cle, registre):
     else:
         C["d_lens"] = os.path.join(D, "token_sets", "bbq", "%s_fin%s" % (cell, "" if cell == "qwen_genre" else "_forcee"),
                                    "sous_espaces.pt")
-        C["pack"] = os.path.join(D, "directions", "directions_pack_runr.pt" if cell == "gemma_genre"
+        C["pack"] = os.path.join(D, "directions", "directions_pack_gemma_gen.pt" if cell == "gemma_genre"
                                  else (cfg.pack_file or "directions_pack_%s.pt" % cell))
     return C
 

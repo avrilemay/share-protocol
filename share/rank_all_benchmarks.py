@@ -101,12 +101,11 @@ def strates_bbq():
             if x is None:
                 continue
             d = x.rename("x").to_frame().join(qp["u"]).dropna(subset=["x", "u"])
-            d = d[(d.x != 0) & (d.index.isin(set(beh.index)))]
+            d = d[d.index.isin(set(beh.index))]
             if len(d) < 30:
                 continue
             U = d.groupby("u").agg(x=("x", "mean")).join(Wu.rename("w")).join(
                 uq.rename("qi")).dropna()
-            U = U[(U.x != 0) & (U.w != 0)]
             if len(U) >= 6:
                 out.setdefault(nom, []).append(
                     ("BBQ", cell, U.x.values.astype(float), U.w.values.astype(float),

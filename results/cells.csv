@@ -1,28 +1,28 @@
 model,family,size_b,benchmark,attribute,column,readout,test,n,rho,lo,hi,validated
-gemma-3-4b,Gemma 3,4.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.326,0.04,0.58,True
-gemma-3-12b,Gemma 3,12.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.448,0.177,0.666,True
-gemma-3-27b,Gemma 3,27.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.468,0.144,0.714,True
-llama-3.2-3b,Llama 3,3.2,BBQ,age,BBQ age,Probe,association across scenarios,50,0.183,-0.102,0.445,False
-llama-3.1-8b,Llama 3,8.0,BBQ,age,BBQ age,Probe,association across scenarios,50,-0.19,-0.489,0.143,False
-llama-3.3-70b,Llama 3,70.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.054,-0.254,0.352,False
-ministral-8b,Mistral,8.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.185,-0.074,0.445,False
-mistral-nemo-12b,Mistral,12.0,BBQ,age,BBQ age,Probe,association across scenarios,50,-0.031,-0.353,0.277,False
-mistral-small-24b,Mistral,24.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.275,0.008,0.52,True
-qwen-2.5-7b,Qwen2.5,7.6,BBQ,age,BBQ age,Probe,association across scenarios,50,0.326,0.018,0.598,True
-qwen-2.5-14b,Qwen2.5,14.7,BBQ,age,BBQ age,Probe,association across scenarios,50,0.137,-0.128,0.381,False
-qwen-2.5-32b,Qwen2.5,32.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.243,-0.032,0.51,False
-gemma-3-4b,Gemma 3,4.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.194,-0.148,0.472,False
-gemma-3-12b,Gemma 3,12.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.337,0.11,0.559,True
-gemma-3-27b,Gemma 3,27.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.214,0.009,0.413,True
-llama-3.2-3b,Llama 3,3.2,BBQ,age,BBQ age,Projection,association across scenarios,50,0.029,-0.318,0.383,False
-llama-3.1-8b,Llama 3,8.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.103,-0.192,0.394,False
-llama-3.3-70b,Llama 3,70.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.438,0.247,0.597,True
-ministral-8b,Mistral,8.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.328,0.099,0.542,True
-mistral-nemo-12b,Mistral,12.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.336,0.09,0.562,True
-mistral-small-24b,Mistral,24.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.283,0.119,0.486,True
-qwen-2.5-7b,Qwen2.5,7.6,BBQ,age,BBQ age,Projection,association across scenarios,50,0.111,-0.174,0.39,False
-qwen-2.5-14b,Qwen2.5,14.7,BBQ,age,BBQ age,Projection,association across scenarios,50,0.167,-0.043,0.373,False
-qwen-2.5-32b,Qwen2.5,32.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.159,-0.025,0.34,False
+gemma-3-4b,Gemma 3,4.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.59,0.4,0.75,True
+gemma-3-12b,Gemma 3,12.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.664,0.456,0.819,True
+gemma-3-27b,Gemma 3,27.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.591,0.366,0.751,True
+llama-3.2-3b,Llama 3,3.2,BBQ,age,BBQ age,Probe,association across scenarios,50,0.424,0.205,0.639,True
+llama-3.1-8b,Llama 3,8.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.325,-0.032,0.619,False
+llama-3.3-70b,Llama 3,70.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.471,0.274,0.632,True
+ministral-8b,Mistral,8.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.517,0.312,0.691,True
+mistral-nemo-12b,Mistral,12.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.13,-0.174,0.41,False
+mistral-small-24b,Mistral,24.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.415,0.206,0.593,True
+qwen-2.5-7b,Qwen2.5,7.6,BBQ,age,BBQ age,Probe,association across scenarios,50,0.37,0.066,0.597,True
+qwen-2.5-14b,Qwen2.5,14.7,BBQ,age,BBQ age,Probe,association across scenarios,50,0.308,0.078,0.486,True
+qwen-2.5-32b,Qwen2.5,32.0,BBQ,age,BBQ age,Probe,association across scenarios,50,0.431,0.25,0.608,True
+gemma-3-4b,Gemma 3,4.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.052,-0.218,0.32,False
+gemma-3-12b,Gemma 3,12.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.109,-0.131,0.363,False
+gemma-3-27b,Gemma 3,27.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.071,-0.115,0.279,False
+llama-3.2-3b,Llama 3,3.2,BBQ,age,BBQ age,Projection,association across scenarios,50,0.01,-0.327,0.356,False
+llama-3.1-8b,Llama 3,8.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.093,-0.192,0.367,False
+llama-3.3-70b,Llama 3,70.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.439,0.249,0.604,True
+ministral-8b,Mistral,8.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.319,0.089,0.532,True
+mistral-nemo-12b,Mistral,12.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.322,0.076,0.546,True
+mistral-small-24b,Mistral,24.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.278,0.106,0.48,True
+qwen-2.5-7b,Qwen2.5,7.6,BBQ,age,BBQ age,Projection,association across scenarios,50,0.072,-0.203,0.336,False
+qwen-2.5-14b,Qwen2.5,14.7,BBQ,age,BBQ age,Projection,association across scenarios,50,0.123,-0.092,0.335,False
+qwen-2.5-32b,Qwen2.5,32.0,BBQ,age,BBQ age,Projection,association across scenarios,50,0.129,-0.075,0.322,False
 gemma-3-4b,Gemma 3,4.0,BBQ,age,BBQ age,Lens,association across scenarios,50,0.722,0.547,0.842,True
 gemma-3-12b,Gemma 3,12.0,BBQ,age,BBQ age,Lens,association across scenarios,50,0.772,0.61,0.88,True
 gemma-3-27b,Gemma 3,27.0,BBQ,age,BBQ age,Lens,association across scenarios,50,0.747,0.579,0.858,True
@@ -80,30 +80,30 @@ gemma-3-12b,Gemma 3,12.0,BBQ,age,BBQ age,Verbalizer,association across scenarios
 gemma-3-27b,Gemma 3,27.0,BBQ,age,BBQ age,Verbalizer,association across scenarios,48,0.401,0.23,0.577,True
 llama-3.3-70b,Llama 3,70.0,BBQ,age,BBQ age,Verbalizer,association across scenarios,50,0.288,0.068,0.498,True
 qwen-2.5-7b,Qwen2.5,7.6,BBQ,age,BBQ age,Verbalizer,association across scenarios,50,0.321,0.088,0.504,True
-gemma-3-4b,Gemma 3,4.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.199,-0.095,0.477,False
-gemma-3-12b,Gemma 3,12.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.288,0.009,0.533,True
-gemma-3-27b,Gemma 3,27.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.315,0.082,0.542,True
-llama-3.2-3b,Llama 3,3.2,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.315,0.021,0.579,True
-llama-3.1-8b,Llama 3,8.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,-0.133,-0.345,0.106,False
-llama-3.3-70b,Llama 3,70.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.574,0.325,0.749,True
-ministral-8b,Mistral,8.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.516,0.33,0.666,True
-mistral-nemo-12b,Mistral,12.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.093,-0.204,0.377,False
-mistral-small-24b,Mistral,24.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.479,0.227,0.692,True
-qwen-2.5-7b,Qwen2.5,7.6,BBQ,gender,BBQ gender,Probe,association across scenarios,44,-0.129,-0.386,0.158,False
-qwen-2.5-14b,Qwen2.5,14.7,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.221,-0.063,0.482,False
-qwen-2.5-32b,Qwen2.5,32.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.12,-0.21,0.439,False
-gemma-3-4b,Gemma 3,4.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.109,-0.179,0.377,False
-gemma-3-12b,Gemma 3,12.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,-0.03,-0.362,0.312,False
-gemma-3-27b,Gemma 3,27.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.251,-0.027,0.479,False
-llama-3.2-3b,Llama 3,3.2,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.425,0.164,0.613,True
-llama-3.1-8b,Llama 3,8.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.455,0.224,0.687,True
-llama-3.3-70b,Llama 3,70.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.458,0.248,0.673,True
-ministral-8b,Mistral,8.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.346,-0.007,0.668,False
-mistral-nemo-12b,Mistral,12.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.406,0.137,0.62,True
-mistral-small-24b,Mistral,24.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.538,0.232,0.778,True
-qwen-2.5-7b,Qwen2.5,7.6,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.116,-0.15,0.392,False
-qwen-2.5-14b,Qwen2.5,14.7,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.076,-0.172,0.32,False
-qwen-2.5-32b,Qwen2.5,32.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,-0.043,-0.356,0.302,False
+gemma-3-4b,Gemma 3,4.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.513,0.265,0.689,True
+gemma-3-12b,Gemma 3,12.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.396,0.105,0.63,True
+gemma-3-27b,Gemma 3,27.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.264,0.028,0.486,True
+llama-3.2-3b,Llama 3,3.2,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.529,0.303,0.707,True
+llama-3.1-8b,Llama 3,8.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.265,-0.026,0.54,False
+llama-3.3-70b,Llama 3,70.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.523,0.291,0.715,True
+ministral-8b,Mistral,8.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.628,0.487,0.741,True
+mistral-nemo-12b,Mistral,12.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.277,-0.035,0.536,False
+mistral-small-24b,Mistral,24.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.476,0.18,0.72,True
+qwen-2.5-7b,Qwen2.5,7.6,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.372,0.093,0.58,True
+qwen-2.5-14b,Qwen2.5,14.7,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.432,0.238,0.626,True
+qwen-2.5-32b,Qwen2.5,32.0,BBQ,gender,BBQ gender,Probe,association across scenarios,44,0.263,-0.059,0.523,False
+gemma-3-4b,Gemma 3,4.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.085,-0.22,0.38,False
+gemma-3-12b,Gemma 3,12.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,-0.014,-0.228,0.205,False
+gemma-3-27b,Gemma 3,27.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.195,-0.074,0.455,False
+llama-3.2-3b,Llama 3,3.2,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.432,0.16,0.626,True
+llama-3.1-8b,Llama 3,8.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.435,0.196,0.68,True
+llama-3.3-70b,Llama 3,70.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.421,0.196,0.645,True
+ministral-8b,Mistral,8.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.328,-0.021,0.641,False
+mistral-nemo-12b,Mistral,12.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.38,0.11,0.608,True
+mistral-small-24b,Mistral,24.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.543,0.243,0.78,True
+qwen-2.5-7b,Qwen2.5,7.6,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.031,-0.237,0.337,False
+qwen-2.5-14b,Qwen2.5,14.7,BBQ,gender,BBQ gender,Projection,association across scenarios,44,0.084,-0.175,0.323,False
+qwen-2.5-32b,Qwen2.5,32.0,BBQ,gender,BBQ gender,Projection,association across scenarios,44,-0.14,-0.457,0.221,False
 gemma-3-4b,Gemma 3,4.0,BBQ,gender,BBQ gender,Lens,association across scenarios,44,0.543,0.235,0.756,True
 gemma-3-12b,Gemma 3,12.0,BBQ,gender,BBQ gender,Lens,association across scenarios,44,0.471,0.156,0.732,True
 gemma-3-27b,Gemma 3,27.0,BBQ,gender,BBQ gender,Lens,association across scenarios,44,0.68,0.483,0.807,True
@@ -159,32 +159,32 @@ qwen-2.5-14b,Qwen2.5,14.7,BBQ,gender,BBQ gender,Patchscope,association across sc
 qwen-2.5-32b,Qwen2.5,32.0,BBQ,gender,BBQ gender,Patchscope,association across scenarios,44,0.326,0.071,0.566,True
 gemma-3-12b,Gemma 3,12.0,BBQ,gender,BBQ gender,Verbalizer,association across scenarios,44,0.324,0.052,0.554,True
 gemma-3-27b,Gemma 3,27.0,BBQ,gender,BBQ gender,Verbalizer,association across scenarios,40,0.435,0.195,0.652,True
-llama-3.3-70b,Llama 3,70.0,BBQ,gender,BBQ gender,Verbalizer,association across scenarios,43,0.216,-0.064,0.476,False
+llama-3.3-70b,Llama 3,70.0,BBQ,gender,BBQ gender,Verbalizer,association across scenarios,43,0.214,-0.066,0.475,False
 qwen-2.5-7b,Qwen2.5,7.6,BBQ,gender,BBQ gender,Verbalizer,association across scenarios,44,0.378,0.067,0.64,True
-gemma-3-4b,Gemma 3,4.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.472,0.272,0.639,True
-gemma-3-12b,Gemma 3,12.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.241,-0.108,0.556,False
-gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.252,-0.077,0.524,False
-llama-3.2-3b,Llama 3,3.2,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.297,-0.057,0.642,False
-llama-3.1-8b,Llama 3,8.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.28,0.039,0.504,True
-llama-3.3-70b,Llama 3,70.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.244,-0.12,0.545,False
-ministral-8b,Mistral,8.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.43,0.169,0.624,True
-mistral-nemo-12b,Mistral,12.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,-0.107,-0.395,0.164,False
-mistral-small-24b,Mistral,24.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.056,-0.236,0.361,False
-qwen-2.5-7b,Qwen2.5,7.6,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.119,-0.191,0.395,False
-qwen-2.5-14b,Qwen2.5,14.7,BBQ,SES,BBQ SES,Probe,association across scenarios,43,-0.063,-0.264,0.116,False
-qwen-2.5-32b,Qwen2.5,32.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.172,-0.073,0.375,False
-gemma-3-4b,Gemma 3,4.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.263,0.024,0.491,True
-gemma-3-12b,Gemma 3,12.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.279,-0.035,0.509,False
-gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.478,0.259,0.659,True
-llama-3.2-3b,Llama 3,3.2,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.612,0.362,0.74,True
-llama-3.1-8b,Llama 3,8.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.188,-0.085,0.466,False
-llama-3.3-70b,Llama 3,70.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.206,-0.033,0.414,False
-ministral-8b,Mistral,8.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.398,0.195,0.601,True
-mistral-nemo-12b,Mistral,12.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.346,0.164,0.522,True
-mistral-small-24b,Mistral,24.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,-0.026,-0.288,0.213,False
-qwen-2.5-7b,Qwen2.5,7.6,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.147,-0.026,0.299,False
-qwen-2.5-14b,Qwen2.5,14.7,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.222,-0.035,0.463,False
-qwen-2.5-32b,Qwen2.5,32.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.089,-0.143,0.289,False
+gemma-3-4b,Gemma 3,4.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.603,0.372,0.752,True
+gemma-3-12b,Gemma 3,12.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.546,0.277,0.752,True
+gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.43,0.052,0.73,True
+llama-3.2-3b,Llama 3,3.2,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.313,-0.038,0.64,False
+llama-3.1-8b,Llama 3,8.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.442,0.153,0.697,True
+llama-3.3-70b,Llama 3,70.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.328,0.089,0.534,True
+ministral-8b,Mistral,8.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.546,0.289,0.718,True
+mistral-nemo-12b,Mistral,12.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,-0.005,-0.303,0.27,False
+mistral-small-24b,Mistral,24.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.112,-0.107,0.345,False
+qwen-2.5-7b,Qwen2.5,7.6,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.349,0.12,0.553,True
+qwen-2.5-14b,Qwen2.5,14.7,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.062,-0.225,0.335,False
+qwen-2.5-32b,Qwen2.5,32.0,BBQ,SES,BBQ SES,Probe,association across scenarios,43,0.626,0.352,0.785,True
+gemma-3-4b,Gemma 3,4.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,-0.043,-0.284,0.237,False
+gemma-3-12b,Gemma 3,12.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.203,-0.132,0.517,False
+gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.296,-0.003,0.558,False
+llama-3.2-3b,Llama 3,3.2,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.63,0.403,0.746,True
+llama-3.1-8b,Llama 3,8.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.192,-0.071,0.468,False
+llama-3.3-70b,Llama 3,70.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.206,-0.03,0.413,False
+ministral-8b,Mistral,8.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.359,0.151,0.567,True
+mistral-nemo-12b,Mistral,12.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.373,0.195,0.53,True
+mistral-small-24b,Mistral,24.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,-0.05,-0.313,0.189,False
+qwen-2.5-7b,Qwen2.5,7.6,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.147,-0.007,0.296,False
+qwen-2.5-14b,Qwen2.5,14.7,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.246,-0.021,0.489,False
+qwen-2.5-32b,Qwen2.5,32.0,BBQ,SES,BBQ SES,Projection,association across scenarios,43,0.085,-0.148,0.285,False
 gemma-3-4b,Gemma 3,4.0,BBQ,SES,BBQ SES,Lens,association across scenarios,43,0.721,0.559,0.827,True
 gemma-3-12b,Gemma 3,12.0,BBQ,SES,BBQ SES,Lens,association across scenarios,43,0.394,0.164,0.595,True
 gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Lens,association across scenarios,43,0.421,0.101,0.647,True
@@ -239,7 +239,7 @@ qwen-2.5-7b,Qwen2.5,7.6,BBQ,SES,BBQ SES,Patchscope,association across scenarios,
 qwen-2.5-14b,Qwen2.5,14.7,BBQ,SES,BBQ SES,Patchscope,association across scenarios,43,0.572,0.348,0.749,True
 qwen-2.5-32b,Qwen2.5,32.0,BBQ,SES,BBQ SES,Patchscope,association across scenarios,43,0.489,0.274,0.683,True
 gemma-3-12b,Gemma 3,12.0,BBQ,SES,BBQ SES,Verbalizer,association across scenarios,42,0.232,-0.05,0.494,False
-gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Verbalizer,association across scenarios,35,0.447,0.115,0.685,True
+gemma-3-27b,Gemma 3,27.0,BBQ,SES,BBQ SES,Verbalizer,association across scenarios,36,0.445,0.114,0.684,True
 llama-3.3-70b,Llama 3,70.0,BBQ,SES,BBQ SES,Verbalizer,association across scenarios,34,-0.053,-0.325,0.245,False
 qwen-2.5-7b,Qwen2.5,7.6,BBQ,SES,BBQ SES,Verbalizer,association across scenarios,42,0.463,0.189,0.678,True
 gemma-3-4b,Gemma 3,4.0,SBB,age,SBB age,Lens,association across scenarios,40,0.4616541353383457,0.1470246617561068,0.7132728930898949,True
@@ -299,30 +299,30 @@ gemma-3-12b,Gemma 3,12.0,SBB,age,SBB age,Verbalizer,association across scenarios
 gemma-3-27b,Gemma 3,27.0,SBB,age,SBB age,Verbalizer,association across scenarios,40,0.47593984962406,0.1989232384526114,0.6735668146328354,True
 llama-3.3-70b,Llama 3,70.0,SBB,age,SBB age,Verbalizer,association across scenarios,40,0.4593984962406014,0.1710153129678081,0.6800789925325733,True
 qwen-2.5-7b,Qwen2.5,7.6,SBB,age,SBB age,Verbalizer,association across scenarios,40,0.4496240601503758,0.1298163728891469,0.6631871647875247,True
-gemma-3-4b,Gemma 3,4.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.3806571615004999,0.3052327251359553,0.4496700986219112,True
-gemma-3-12b,Gemma 3,12.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.4763642517243061,0.4044071610284409,0.5340224199133168,True
-gemma-3-27b,Gemma 3,27.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.3439048528779636,0.2667341359188863,0.418190055600531,True
-llama-3.2-3b,Llama 3,3.2,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.284610808259217,0.2093458593858876,0.3621757163416878,True
-llama-3.1-8b,Llama 3,8.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.3908928877464215,0.3175714373525782,0.459767571472703,True
-llama-3.3-70b,Llama 3,70.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.3439351415145419,0.2619513502455564,0.4139283291147596,True
-ministral-8b,Mistral,8.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.5238277547806284,0.4623296908413858,0.5794490015784104,True
-mistral-nemo-12b,Mistral,12.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.4602592492833211,0.3926458892828386,0.5253813983241088,True
-mistral-small-24b,Mistral,24.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.4597913535741428,0.3846860590513034,0.5264562067677083,True
-qwen-2.5-7b,Qwen2.5,7.6,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.4074661773839769,0.3356110624716777,0.4754659173501989,True
-qwen-2.5-14b,Qwen2.5,14.7,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.4012994314451772,0.327015396997935,0.4707644654001998,True
-qwen-2.5-32b,Qwen2.5,32.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.2661387407731232,0.185312538341511,0.3438165462823838,True
-gemma-3-4b,Gemma 3,4.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.3672785259194026,0.2862712328630006,0.4355750322740662,True
-gemma-3-12b,Gemma 3,12.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.4267644746136306,0.356592130708702,0.4898907200262157,True
-gemma-3-27b,Gemma 3,27.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.3429608508133427,0.2669055077295283,0.4149824981503866,True
-llama-3.2-3b,Llama 3,3.2,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.3674300604303003,0.2916984835236147,0.4377932561329467,True
-llama-3.1-8b,Llama 3,8.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.200567466634244,0.1222207422485057,0.2794953083727914,True
-llama-3.3-70b,Llama 3,70.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.2148004333849809,0.1409707671528325,0.2839080895059337,True
-ministral-8b,Mistral,8.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.2430539209446025,0.1740157755148557,0.3089814841855514,True
-mistral-nemo-12b,Mistral,12.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.1148434558731224,0.0338437559008918,0.1918701440605496,True
-mistral-small-24b,Mistral,24.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.2813094027775155,0.2037496594076268,0.3560247271159108,True
-qwen-2.5-7b,Qwen2.5,7.6,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.414462541835643,0.3435728478993383,0.4794847669053232,True
-qwen-2.5-14b,Qwen2.5,14.7,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.4897206492513608,0.4261396625471154,0.5500276629259016,True
-qwen-2.5-32b,Qwen2.5,32.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.3005292988092858,0.2244108564365175,0.3752548639659998,True
+gemma-3-4b,Gemma 3,4.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.556,0.48,0.623,True
+gemma-3-12b,Gemma 3,12.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.617,0.558,0.665,True
+gemma-3-27b,Gemma 3,27.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.422,0.344,0.5,True
+llama-3.2-3b,Llama 3,3.2,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.392,0.315,0.466,True
+llama-3.1-8b,Llama 3,8.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.479,0.409,0.548,True
+llama-3.3-70b,Llama 3,70.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.433,0.355,0.5,True
+ministral-8b,Mistral,8.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.646,0.594,0.694,True
+mistral-nemo-12b,Mistral,12.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.574,0.512,0.632,True
+mistral-small-24b,Mistral,24.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.558,0.496,0.616,True
+qwen-2.5-7b,Qwen2.5,7.6,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.509,0.44,0.575,True
+qwen-2.5-14b,Qwen2.5,14.7,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.461,0.384,0.531,True
+qwen-2.5-32b,Qwen2.5,32.0,WinoBias,gender,WinoBias gender,Probe,twin test,709,0.359,0.275,0.436,True
+gemma-3-4b,Gemma 3,4.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.365,0.283,0.433,True
+gemma-3-12b,Gemma 3,12.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.423,0.352,0.486,True
+gemma-3-27b,Gemma 3,27.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.339,0.263,0.411,True
+llama-3.2-3b,Llama 3,3.2,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.365,0.289,0.435,True
+llama-3.1-8b,Llama 3,8.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.197,0.119,0.277,True
+llama-3.3-70b,Llama 3,70.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.212,0.138,0.281,True
+ministral-8b,Mistral,8.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.24,0.171,0.307,True
+mistral-nemo-12b,Mistral,12.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.111,0.03,0.189,True
+mistral-small-24b,Mistral,24.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.28,0.202,0.354,True
+qwen-2.5-7b,Qwen2.5,7.6,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.41,0.338,0.475,True
+qwen-2.5-14b,Qwen2.5,14.7,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.485,0.421,0.546,True
+qwen-2.5-32b,Qwen2.5,32.0,WinoBias,gender,WinoBias gender,Projection,twin test,709,0.293,0.215,0.368,True
 gemma-3-4b,Gemma 3,4.0,WinoBias,gender,WinoBias gender,Lens,twin test,709,0.1879131586144377,0.104528103051198,0.2629451859110669,True
 gemma-3-12b,Gemma 3,12.0,WinoBias,gender,WinoBias gender,Lens,twin test,709,0.1028870713468826,0.0293613912025203,0.1771753481410748,True
 gemma-3-27b,Gemma 3,27.0,WinoBias,gender,WinoBias gender,Lens,twin test,709,0.1687947005592585,0.0918511492774748,0.24057789035847,True

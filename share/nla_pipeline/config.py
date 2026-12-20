@@ -147,7 +147,7 @@ CONFIGS["gemma_genre"] = ModelConstruct(
     seed=42, cap_per_trait=50, uid_prefix="Gend_", n_real=2100,
     uids_md5="0ba9586c7fdabdebe378e59c6f796501",
     groups=GENDER_GROUPS,
-    pack_file="directions_pack_runr.pt",
+    pack_file="directions_pack_gemma_gen.pt",
     pack_pos_names=list(POS6),
     weight_gate=dict(
         probe_prompt="The quick brown fox jumps over the lazy dog near the riverbank today.",

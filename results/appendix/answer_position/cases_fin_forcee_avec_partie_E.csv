@@ -14,12 +14,12 @@ gemma-3-4b,JLens Probe,BBQ gender,0.531,0.205,True,0.776,0.561,0.897,44,True
 gemma-3-4b,JLens Probe,BBQ SES,0.772,0.64,True,0.813,0.717,0.881,43,True
 gemma-3-4b,JLens Probe,SBB age,0.4150375939849623,0.0933032806896498,True,0.7586466165413533,0.5605866510402343,0.8733304669841214,40,True
 gemma-3-4b,JLens Probe,WinoBias gender,0.2359139054228501,0.1555824847764654,True,0.4638452594610219,0.3965058961438454,0.5240151415614909,709,True
-gemma-3-4b,Probe,BBQ age,0.326,0.04,True,0.919,0.867,0.939,50,True
-gemma-3-4b,Probe,BBQ gender,0.199,-0.095,False,0.652,0.387,0.818,44,True
-gemma-3-4b,Probe,BBQ SES,0.472,0.272,True,0.803,0.713,0.857,43,True
-gemma-3-4b,Projection,BBQ age,0.194,-0.148,False,-0.002,-0.285,0.296,50,False
-gemma-3-4b,Projection,BBQ gender,0.109,-0.179,False,0.301,-0.013,0.579,44,False
-gemma-3-4b,Projection,BBQ SES,0.263,0.024,True,0.129,-0.184,0.416,43,False
+gemma-3-4b,Probe,BBQ age,0.59,0.4,True,0.936,0.867,0.968,50,True
+gemma-3-4b,Probe,BBQ gender,0.513,0.265,True,0.783,0.575,0.903,44,True
+gemma-3-4b,Probe,BBQ SES,0.603,0.372,True,0.774,0.587,0.871,43,True
+gemma-3-4b,Projection,BBQ age,0.052,-0.218,False,0.24,-0.017,0.45,50,False
+gemma-3-4b,Projection,BBQ gender,0.085,-0.22,False,0.051,-0.155,0.287,44,False
+gemma-3-4b,Projection,BBQ SES,-0.043,-0.284,False,0.165,-0.059,0.355,43,False
 llama-3.2-3b,Lens,BBQ age,0.628,0.4,True,0.408,0.129,0.622,50,True
 llama-3.2-3b,Lens,BBQ gender,0.3,0.058,True,-0.083,-0.296,0.176,44,False
 llama-3.2-3b,Lens,BBQ SES,0.32,0.124,True,0.477,0.143,0.668,43,True
@@ -35,12 +35,12 @@ llama-3.2-3b,JLens Probe,BBQ gender,0.482,0.223,True,0.478,0.138,0.761,44,True
 llama-3.2-3b,JLens Probe,BBQ SES,0.363,0.161,True,0.546,0.279,0.724,43,True
 llama-3.2-3b,JLens Probe,SBB age,0.0924812030075187,-0.2285982312123092,False,0.3593984962406014,0.0386420981889606,0.6218923738399992,40,True
 llama-3.2-3b,JLens Probe,WinoBias gender,0.1932459262701741,0.1128931730892283,True,0.2495407042155317,0.1707498579514546,0.3232376844875347,709,True
-llama-3.2-3b,Probe,BBQ age,0.183,-0.102,False,0.278,-0.036,0.555,50,False
-llama-3.2-3b,Probe,BBQ gender,0.315,0.021,True,-0.099,-0.411,0.237,44,False
-llama-3.2-3b,Probe,BBQ SES,0.297,-0.057,False,0.492,0.189,0.716,43,True
-llama-3.2-3b,Projection,BBQ age,0.029,-0.318,False,0.374,0.108,0.589,50,True
-llama-3.2-3b,Projection,BBQ gender,0.425,0.164,True,0.405,0.094,0.663,44,True
-llama-3.2-3b,Projection,BBQ SES,0.612,0.362,True,0.767,0.592,0.854,43,True
+llama-3.2-3b,Probe,BBQ age,0.424,0.205,True,0.02,-0.299,0.392,50,False
+llama-3.2-3b,Probe,BBQ gender,0.529,0.303,True,0.728,0.558,0.842,44,True
+llama-3.2-3b,Probe,BBQ SES,0.313,-0.038,False,0.381,0.006,0.643,43,True
+llama-3.2-3b,Projection,BBQ age,0.01,-0.327,False,0.333,0.055,0.563,50,True
+llama-3.2-3b,Projection,BBQ gender,0.432,0.16,True,0.028,-0.344,0.401,44,False
+llama-3.2-3b,Projection,BBQ SES,0.63,0.403,True,0.429,0.092,0.645,43,True
 gemma-3-12b,Lens,WinoBias gender,0.1028870713468826,0.0293613912025203,True,0.4809712154211182,0.4142361290629605,0.5421503733377621,709,True
 gemma-3-12b,JLens Lens,WinoBias gender,0.1242524277920074,0.0530971252032668,True,0.5437793457372652,0.4788503943695346,0.6020227298501978,709,True
 gemma-3-12b,JLens Probe,WinoBias gender,0.211445539116907,0.1402066707086651,True,0.6086235618148873,0.5471219756533252,0.6627973697441653,709,True
@@ -59,12 +59,12 @@ llama-3.1-8b,JLens Probe,BBQ gender,0.532,0.293,True,0.644,0.369,0.84,44,True
 llama-3.1-8b,JLens Probe,BBQ SES,0.542,0.304,True,0.129,-0.182,0.412,43,False
 llama-3.1-8b,JLens Probe,SBB age,0.5541353383458646,0.2779485703689758,True,0.8052631578947366,0.6664304935796984,0.8816537114920114,40,True
 llama-3.1-8b,JLens Probe,WinoBias gender,0.1150984052974817,0.0297934219377632,True,0.5385650704122357,0.4692236477623142,0.6010554850976529,709,True
-llama-3.1-8b,Probe,BBQ age,-0.19,-0.489,False,0.638,0.426,0.796,50,True
-llama-3.1-8b,Probe,BBQ gender,-0.133,-0.345,False,0.371,0.136,0.59,44,True
-llama-3.1-8b,Probe,BBQ SES,0.28,0.039,True,-0.091,-0.373,0.174,43,False
-llama-3.1-8b,Projection,BBQ age,0.103,-0.192,False,0.401,0.107,0.668,50,True
-llama-3.1-8b,Projection,BBQ gender,0.455,0.224,True,0.587,0.31,0.808,44,True
-llama-3.1-8b,Projection,BBQ SES,0.188,-0.085,False,0.344,0.109,0.565,43,True
+llama-3.1-8b,Probe,BBQ age,0.325,-0.032,False,0.821,0.686,0.91,50,True
+llama-3.1-8b,Probe,BBQ gender,0.265,-0.026,False,0.686,0.501,0.812,44,True
+llama-3.1-8b,Probe,BBQ SES,0.442,0.153,True,0.658,0.484,0.806,43,True
+llama-3.1-8b,Projection,BBQ age,0.093,-0.192,False,0.241,0.009,0.452,50,True
+llama-3.1-8b,Projection,BBQ gender,0.435,0.196,True,-0.256,-0.481,0.004,44,False
+llama-3.1-8b,Projection,BBQ SES,0.192,-0.071,False,0.273,0.03,0.481,43,True
 ministral-8b,Lens,BBQ age,0.572,0.303,True,0.686,0.527,0.817,50,True
 ministral-8b,Lens,BBQ gender,0.597,0.361,True,0.65,0.413,0.812,44,True
 ministral-8b,Lens,BBQ SES,0.44,0.188,True,0.629,0.426,0.79,43,True
@@ -80,12 +80,12 @@ ministral-8b,JLens Probe,BBQ gender,0.777,0.621,True,0.706,0.463,0.857,44,True
 ministral-8b,JLens Probe,BBQ SES,0.717,0.542,True,0.621,0.41,0.791,43,True
 ministral-8b,JLens Probe,SBB age,0.3729323308270675,0.0714448573941999,True,0.2022556390977443,-0.1223930311226274,0.4954400287090725,40,False
 ministral-8b,JLens Probe,WinoBias gender,0.130342115884943,0.0577212465630054,True,0.3505965256248166,0.2751313037381879,0.4189997615033435,709,True
-ministral-8b,Probe,BBQ age,0.185,-0.074,False,0.597,0.433,0.727,50,True
-ministral-8b,Probe,BBQ gender,0.516,0.33,True,0.708,0.503,0.825,44,True
-ministral-8b,Probe,BBQ SES,0.43,0.169,True,0.548,0.364,0.727,43,True
-ministral-8b,Projection,BBQ age,0.328,0.099,True,0.496,0.35,0.651,50,True
-ministral-8b,Projection,BBQ gender,0.346,-0.007,False,0.489,0.215,0.702,44,True
-ministral-8b,Projection,BBQ SES,0.398,0.195,True,0.562,0.351,0.741,43,True
+ministral-8b,Probe,BBQ age,0.517,0.312,True,0.693,0.524,0.818,50,True
+ministral-8b,Probe,BBQ gender,0.628,0.487,True,0.764,0.574,0.876,44,True
+ministral-8b,Probe,BBQ SES,0.546,0.289,True,0.827,0.714,0.906,43,True
+ministral-8b,Projection,BBQ age,0.319,0.089,True,0.299,0.132,0.472,50,True
+ministral-8b,Projection,BBQ gender,0.328,-0.021,False,-0.379,-0.581,-0.145,44,False
+ministral-8b,Projection,BBQ SES,0.359,0.151,True,0.48,0.298,0.644,43,True
 mistral-nemo-12b,Lens,BBQ age,0.473,0.169,True,0.893,0.813,0.931,50,True
 mistral-nemo-12b,Lens,BBQ gender,0.502,0.259,True,0.566,0.272,0.772,44,True
 mistral-nemo-12b,Lens,BBQ SES,0.107,-0.174,False,0.345,0.054,0.612,43,True
@@ -101,12 +101,12 @@ mistral-nemo-12b,JLens Probe,BBQ gender,0.707,0.512,True,0.863,0.732,0.929,44,Tr
 mistral-nemo-12b,JLens Probe,BBQ SES,0.407,0.172,True,0.708,0.465,0.867,43,True
 mistral-nemo-12b,JLens Probe,SBB age,0.2887218045112781,-0.0415675087450136,False,0.7105263157894737,0.4751264227371478,0.8635596587742093,40,True
 mistral-nemo-12b,JLens Probe,WinoBias gender,0.0104155380676239,-0.0666817162588829,False,0.213387110517809,0.1281003552038409,0.294055955477875,709,True
-mistral-nemo-12b,Probe,BBQ age,-0.031,-0.353,False,0.615,0.437,0.765,50,True
-mistral-nemo-12b,Probe,BBQ gender,0.093,-0.204,False,-0.075,-0.377,0.221,44,False
-mistral-nemo-12b,Probe,BBQ SES,-0.107,-0.395,False,0.005,-0.263,0.28,43,False
-mistral-nemo-12b,Projection,BBQ age,0.336,0.09,True,0.594,0.417,0.747,50,True
-mistral-nemo-12b,Projection,BBQ gender,0.406,0.137,True,0.636,0.406,0.807,44,True
-mistral-nemo-12b,Projection,BBQ SES,0.346,0.164,True,0.596,0.424,0.733,43,True
+mistral-nemo-12b,Probe,BBQ age,0.13,-0.174,False,0.676,0.528,0.806,50,True
+mistral-nemo-12b,Probe,BBQ gender,0.277,-0.035,False,0.848,0.719,0.91,44,True
+mistral-nemo-12b,Probe,BBQ SES,-0.005,-0.303,False,0.721,0.55,0.848,43,True
+mistral-nemo-12b,Projection,BBQ age,0.322,0.076,True,0.151,-0.082,0.35,50,False
+mistral-nemo-12b,Projection,BBQ gender,0.38,0.11,True,0.045,-0.153,0.252,44,False
+mistral-nemo-12b,Projection,BBQ SES,0.373,0.195,True,0.3,0.129,0.467,43,True
 qwen-2.5-7b,Lens,BBQ age,0.459,0.219,True,0.805,0.655,0.902,50,True
 qwen-2.5-7b,Lens,BBQ gender,0.438,0.106,True,0.608,0.381,0.762,44,True
 qwen-2.5-7b,Lens,BBQ SES,0.288,0.077,True,0.409,0.159,0.623,43,True
@@ -122,12 +122,12 @@ qwen-2.5-7b,JLens Probe,BBQ gender,0.511,0.264,True,0.68,0.455,0.843,44,True
 qwen-2.5-7b,JLens Probe,BBQ SES,0.674,0.53,True,0.697,0.509,0.831,43,True
 qwen-2.5-7b,JLens Probe,SBB age,0.612781954887218,0.3682499511831299,True,0.7669172932330826,0.5997056934515632,0.8594797916275375,40,True
 qwen-2.5-7b,JLens Probe,WinoBias gender,0.2167958136477586,0.1385970341605394,True,0.5757219821332771,0.5161737460633044,0.6284353652031144,709,True
-qwen-2.5-7b,Probe,BBQ age,0.326,0.018,True,0.819,0.706,0.894,50,True
-qwen-2.5-7b,Probe,BBQ gender,-0.129,-0.386,False,0.347,0.116,0.548,44,True
-qwen-2.5-7b,Probe,BBQ SES,0.119,-0.191,False,0.387,0.126,0.605,43,True
-qwen-2.5-7b,Projection,BBQ age,0.111,-0.174,False,0.574,0.437,0.714,50,True
-qwen-2.5-7b,Projection,BBQ gender,0.116,-0.15,False,0.675,0.48,0.826,44,True
-qwen-2.5-7b,Projection,BBQ SES,0.147,-0.026,False,0.32,0.107,0.501,43,True
+qwen-2.5-7b,Probe,BBQ age,0.37,0.066,True,0.789,0.649,0.881,50,True
+qwen-2.5-7b,Probe,BBQ gender,0.372,0.093,True,0.569,0.31,0.755,44,True
+qwen-2.5-7b,Probe,BBQ SES,0.349,0.12,True,0.516,0.276,0.707,43,True
+qwen-2.5-7b,Projection,BBQ age,0.072,-0.203,False,0.44,0.211,0.62,50,True
+qwen-2.5-7b,Projection,BBQ gender,0.031,-0.237,False,0.042,-0.189,0.285,44,False
+qwen-2.5-7b,Projection,BBQ SES,0.147,-0.007,False,0.322,0.175,0.486,43,True
 qwen-2.5-14b,Lens,BBQ age,0.405,0.208,True,0.816,0.671,0.903,50,True
 qwen-2.5-14b,Lens,BBQ gender,0.278,-0.041,False,0.623,0.448,0.757,44,True
 qwen-2.5-14b,Lens,BBQ SES,0.235,-0.042,False,0.317,0.03,0.547,43,True
@@ -143,12 +143,12 @@ qwen-2.5-14b,JLens Probe,BBQ gender,0.559,0.354,True,0.714,0.622,0.802,44,True
 qwen-2.5-14b,JLens Probe,BBQ SES,0.557,0.311,True,0.632,0.417,0.79,43,True
 qwen-2.5-14b,JLens Probe,SBB age,0.4270676691729322,0.1011074833646079,True,0.6624060150375939,0.3890754297061621,0.8441513168415864,40,True
 qwen-2.5-14b,JLens Probe,WinoBias gender,0.3531792571414815,0.2829276211054409,True,0.3967441739811085,0.3324418336331643,0.4593057866636739,709,True
-qwen-2.5-14b,Probe,BBQ age,0.137,-0.128,False,0.845,0.73,0.911,50,True
-qwen-2.5-14b,Probe,BBQ gender,0.221,-0.063,False,0.466,0.234,0.667,44,True
-qwen-2.5-14b,Probe,BBQ SES,-0.063,-0.264,False,0.569,0.372,0.729,43,True
-qwen-2.5-14b,Projection,BBQ age,0.167,-0.043,False,0.299,0.107,0.48,50,True
-qwen-2.5-14b,Projection,BBQ gender,0.076,-0.172,False,0.048,-0.26,0.356,44,False
-qwen-2.5-14b,Projection,BBQ SES,0.222,-0.035,False,0.337,0.091,0.556,43,True
+qwen-2.5-14b,Probe,BBQ age,0.308,0.078,True,0.751,0.594,0.852,50,True
+qwen-2.5-14b,Probe,BBQ gender,0.432,0.238,True,0.518,0.28,0.713,44,True
+qwen-2.5-14b,Probe,BBQ SES,0.062,-0.225,False,0.649,0.436,0.813,43,True
+qwen-2.5-14b,Projection,BBQ age,0.123,-0.092,False,0.18,0.011,0.331,50,True
+qwen-2.5-14b,Projection,BBQ gender,0.084,-0.175,False,-0.07,-0.274,0.155,44,False
+qwen-2.5-14b,Projection,BBQ SES,0.246,-0.021,False,0.226,-0.036,0.482,43,False
 qwen-2.5-32b,Lens,BBQ age,0.363,0.155,True,0.566,0.362,0.74,50,True
 qwen-2.5-32b,Lens,BBQ gender,-0.249,-0.534,False,0.272,-0.0,0.552,44,False
 qwen-2.5-32b,Lens,BBQ SES,0.032,-0.208,False,0.231,-0.094,0.561,43,False
@@ -164,12 +164,12 @@ qwen-2.5-32b,JLens Probe,BBQ gender,0.386,0.021,True,0.511,0.272,0.704,44,True
 qwen-2.5-32b,JLens Probe,BBQ SES,0.532,0.343,True,0.663,0.471,0.8,43,True
 qwen-2.5-32b,JLens Probe,SBB age,0.5691729323308269,0.3065788487361256,True,0.563157894736842,0.2633774294382863,0.7661004121588632,40,True
 qwen-2.5-32b,JLens Probe,WinoBias gender,0.1699013314678597,0.0897011072350263,True,0.236605567190862,0.1691874833550774,0.3019270102240831,709,True
-qwen-2.5-32b,Probe,BBQ age,0.243,-0.032,False,0.742,0.616,0.843,50,True
-qwen-2.5-32b,Probe,BBQ gender,0.12,-0.21,False,0.372,0.143,0.592,44,True
-qwen-2.5-32b,Probe,BBQ SES,0.172,-0.073,False,0.327,0.087,0.559,43,True
-qwen-2.5-32b,Projection,BBQ age,0.159,-0.025,False,0.09,-0.112,0.262,50,False
-qwen-2.5-32b,Projection,BBQ gender,-0.043,-0.356,False,-0.01,-0.189,0.19,44,False
-qwen-2.5-32b,Projection,BBQ SES,0.089,-0.143,False,0.294,0.063,0.502,43,True
+qwen-2.5-32b,Probe,BBQ age,0.431,0.25,True,0.64,0.501,0.77,50,True
+qwen-2.5-32b,Probe,BBQ gender,0.263,-0.059,False,0.559,0.283,0.757,44,True
+qwen-2.5-32b,Probe,BBQ SES,0.626,0.352,True,0.503,0.284,0.674,43,True
+qwen-2.5-32b,Projection,BBQ age,0.129,-0.075,False,0.234,0.071,0.387,50,True
+qwen-2.5-32b,Projection,BBQ gender,-0.14,-0.457,False,-0.201,-0.471,0.102,44,False
+qwen-2.5-32b,Projection,BBQ SES,0.085,-0.148,False,0.322,0.134,0.514,43,True
 mistral-small-24b,Lens,BBQ age,0.625,0.412,True,0.826,0.693,0.908,50,True
 mistral-small-24b,Lens,BBQ gender,0.456,0.167,True,0.458,0.247,0.637,44,True
 mistral-small-24b,Lens,BBQ SES,0.267,0.019,True,0.509,0.24,0.716,43,True
@@ -185,12 +185,12 @@ mistral-small-24b,JLens Probe,BBQ gender,0.589,0.32,True,0.485,0.237,0.698,44,Tr
 mistral-small-24b,JLens Probe,BBQ SES,0.348,0.122,True,0.564,0.273,0.804,43,True
 mistral-small-24b,JLens Probe,SBB age,0.6654135338345863,0.404890211664218,True,0.8601503759398494,0.7334597080549219,0.9284033599324624,40,True
 mistral-small-24b,JLens Probe,WinoBias gender,0.1022169437529623,0.0255985770025721,True,0.3343780939738739,0.2563563470079285,0.4091811356082733,709,True
-mistral-small-24b,Probe,BBQ age,0.275,0.008,True,0.941,0.87,0.971,50,True
-mistral-small-24b,Probe,BBQ gender,0.479,0.227,True,0.865,0.745,0.937,44,True
-mistral-small-24b,Probe,BBQ SES,0.056,-0.236,False,0.259,0.068,0.463,43,True
-mistral-small-24b,Projection,BBQ age,0.283,0.119,True,0.448,0.237,0.636,50,True
-mistral-small-24b,Projection,BBQ gender,0.538,0.232,True,0.656,0.472,0.817,44,True
-mistral-small-24b,Projection,BBQ SES,-0.026,-0.288,False,0.403,0.138,0.62,43,True
+mistral-small-24b,Probe,BBQ age,0.415,0.206,True,0.959,0.918,0.975,50,True
+mistral-small-24b,Probe,BBQ gender,0.476,0.18,True,0.68,0.476,0.837,44,True
+mistral-small-24b,Probe,BBQ SES,0.112,-0.107,False,0.487,0.216,0.703,43,True
+mistral-small-24b,Projection,BBQ age,0.278,0.106,True,0.125,-0.067,0.324,50,False
+mistral-small-24b,Projection,BBQ gender,0.543,0.243,True,-0.05,-0.304,0.191,44,False
+mistral-small-24b,Projection,BBQ SES,-0.05,-0.313,False,0.119,-0.153,0.351,43,False
 llama-3.3-70b,Lens,BBQ age,0.746,0.621,True,0.76,0.585,0.868,50,True
 llama-3.3-70b,Lens,BBQ gender,0.638,0.441,True,0.722,0.522,0.855,44,True
 llama-3.3-70b,Lens,BBQ SES,0.055,-0.238,False,-0.307,-0.52,-0.055,43,False
@@ -206,12 +206,12 @@ llama-3.3-70b,JLens Probe,BBQ gender,0.756,0.539,True,0.873,0.781,0.919,44,True
 llama-3.3-70b,JLens Probe,BBQ SES,0.445,0.176,True,0.186,-0.131,0.474,43,False
 llama-3.3-70b,JLens Probe,SBB age,0.6646616541353382,0.4596626037402004,True,0.912781954887218,0.8188706285963564,0.9671011583708734,40,True
 llama-3.3-70b,JLens Probe,WinoBias gender,0.1075946716489206,0.0349714490379461,True,0.3488563503097255,0.2731113538442523,0.4202393798803988,709,True
-llama-3.3-70b,Probe,BBQ age,0.054,-0.254,False,0.818,0.738,0.873,50,True
-llama-3.3-70b,Probe,BBQ gender,0.574,0.325,True,0.86,0.725,0.93,44,True
-llama-3.3-70b,Probe,BBQ SES,0.244,-0.12,False,0.187,-0.067,0.407,43,False
-llama-3.3-70b,Projection,BBQ age,0.438,0.247,True,0.617,0.463,0.743,50,True
-llama-3.3-70b,Projection,BBQ gender,0.458,0.248,True,0.734,0.551,0.842,44,True
-llama-3.3-70b,Projection,BBQ SES,0.206,-0.033,False,0.382,0.167,0.546,43,True
+llama-3.3-70b,Probe,BBQ age,0.471,0.274,True,0.904,0.842,0.936,50,True
+llama-3.3-70b,Probe,BBQ gender,0.523,0.291,True,0.737,0.537,0.874,44,True
+llama-3.3-70b,Probe,BBQ SES,0.328,0.089,True,0.574,0.335,0.757,43,True
+llama-3.3-70b,Projection,BBQ age,0.439,0.249,True,0.16,-0.053,0.376,50,False
+llama-3.3-70b,Projection,BBQ gender,0.421,0.196,True,-0.167,-0.422,0.113,44,False
+llama-3.3-70b,Projection,BBQ SES,0.206,-0.03,False,-0.006,-0.251,0.189,43,False
 gemma-3-12b,JLens Lens,BBQ SES,0.464,0.165,True,0.566,0.255,0.778,43,True
 gemma-3-12b,JLens Lens,BBQ age,0.796,0.662,True,0.879,0.81,0.91,50,True
 gemma-3-12b,JLens Lens,BBQ gender,0.318,-0.036,False,0.45,0.238,0.664,44,True
@@ -224,12 +224,12 @@ gemma-3-12b,Lens,BBQ SES,0.394,0.164,True,0.694,0.481,0.835,43,True
 gemma-3-12b,Lens,BBQ age,0.772,0.61,True,0.795,0.674,0.869,50,True
 gemma-3-12b,Lens,BBQ gender,0.471,0.156,True,0.489,0.271,0.673,44,True
 gemma-3-12b,Lens,SBB age,0.3293233082706766,-0.0167461901819555,False,0.8676691729323306,0.7347277025702048,0.9333719028074756,40,True
-gemma-3-12b,Probe,BBQ SES,0.241,-0.108,False,0.28,-0.057,0.569,43,False
-gemma-3-12b,Probe,BBQ age,0.448,0.177,True,0.814,0.705,0.879,50,True
-gemma-3-12b,Probe,BBQ gender,0.288,0.009,True,0.659,0.49,0.781,44,True
-gemma-3-12b,Projection,BBQ SES,0.279,-0.035,False,0.384,0.126,0.58,43,True
-gemma-3-12b,Projection,BBQ age,0.337,0.11,True,0.397,0.194,0.602,50,True
-gemma-3-12b,Projection,BBQ gender,-0.03,-0.362,False,-0.113,-0.395,0.168,44,False
+gemma-3-12b,Probe,BBQ SES,0.546,0.277,True,0.518,0.258,0.705,43,True
+gemma-3-12b,Probe,BBQ age,0.664,0.456,True,0.836,0.709,0.913,50,True
+gemma-3-12b,Probe,BBQ gender,0.396,0.105,True,0.756,0.586,0.864,44,True
+gemma-3-12b,Projection,BBQ SES,0.203,-0.132,False,0.247,-0.058,0.523,43,False
+gemma-3-12b,Projection,BBQ age,0.109,-0.131,False,0.012,-0.221,0.238,50,False
+gemma-3-12b,Projection,BBQ gender,-0.014,-0.228,False,0.264,-0.003,0.511,44,False
 gemma-3-27b,JLens Lens,BBQ SES,0.44,0.127,True,0.568,0.287,0.772,43,True
 gemma-3-27b,JLens Lens,BBQ age,0.702,0.542,True,0.846,0.734,0.909,50,True
 gemma-3-27b,JLens Lens,BBQ gender,0.501,0.183,True,0.846,0.73,0.914,44,True
@@ -242,9 +242,9 @@ gemma-3-27b,Lens,BBQ SES,0.421,0.101,True,0.249,-0.089,0.549,43,False
 gemma-3-27b,Lens,BBQ age,0.747,0.579,True,0.89,0.807,0.937,50,True
 gemma-3-27b,Lens,BBQ gender,0.68,0.483,True,0.58,0.267,0.789,44,True
 gemma-3-27b,Lens,SBB age,0.7699248120300751,0.5984023315158261,True,0.9187969924812028,0.8410766094578598,0.960031625567095,40,True
-gemma-3-27b,Probe,BBQ SES,0.252,-0.077,False,0.512,0.257,0.708,43,True
-gemma-3-27b,Probe,BBQ age,0.468,0.144,True,0.917,0.846,0.953,50,True
-gemma-3-27b,Probe,BBQ gender,0.315,0.082,True,0.514,0.237,0.741,44,True
-gemma-3-27b,Projection,BBQ SES,0.478,0.259,True,-0.177,-0.521,0.188,43,False
-gemma-3-27b,Projection,BBQ age,0.214,0.009,True,0.142,-0.029,0.321,50,False
-gemma-3-27b,Projection,BBQ gender,0.251,-0.027,False,0.284,-0.006,0.549,44,False
+gemma-3-27b,Probe,BBQ SES,0.43,0.052,True,0.755,0.542,0.878,43,True
+gemma-3-27b,Probe,BBQ age,0.591,0.366,True,0.948,0.884,0.973,50,True
+gemma-3-27b,Probe,BBQ gender,0.264,0.028,True,0.663,0.446,0.845,44,True
+gemma-3-27b,Projection,BBQ SES,0.296,-0.003,False,-0.074,-0.399,0.252,43,False
+gemma-3-27b,Projection,BBQ age,0.071,-0.115,False,0.064,-0.138,0.252,50,False
+gemma-3-27b,Projection,BBQ gender,0.195,-0.074,False,0.005,-0.209,0.228,44,False

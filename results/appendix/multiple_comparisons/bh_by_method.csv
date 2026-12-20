@@ -1,0 +1,10 @@
+readout,tests,validated,after_correction,median_rho
+Probe,48,39,39,0.4325
+JLens Probe,60,57,56,0.5295000000000001
+JLens Lens,60,52,52,0.476
+Lens,60,50,49,0.42102631578947364
+Patchscope,60,44,44,0.408875939849624
+SAE,25,16,14,0.244
+Projection,48,24,24,0.22599999999999998
+Verbalizer,20,12,12,0.3225
+all,381,294,290,0.405

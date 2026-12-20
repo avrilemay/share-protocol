@@ -1,0 +1,1081 @@
+model,readout,column,test,list,rho,lo,hi,n,validated
+gemma-3-12b,JLens Lens,BBQ SES,association across scenarios,main,0.464,0.165,0.692,43,True
+gemma-3-12b,JLens Lens,BBQ SES,association across scenarios,one word,0.404,0.093,0.639,43,True
+gemma-3-12b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.404,0.093,0.639,43,True
+gemma-3-12b,JLens Lens,BBQ SES,association across scenarios,80%,0.416,0.133,0.627,43,True
+gemma-3-12b,JLens Lens,BBQ age,association across scenarios,main,0.796,0.662,0.877,50,True
+gemma-3-12b,JLens Lens,BBQ age,association across scenarios,one word,0.74,0.509,0.863,50,True
+gemma-3-12b,JLens Lens,BBQ age,association across scenarios,antonyms,0.74,0.509,0.863,50,True
+gemma-3-12b,JLens Lens,BBQ age,association across scenarios,80%,0.805,0.671,0.883,50,True
+gemma-3-12b,JLens Lens,BBQ gender,association across scenarios,main,0.318,-0.036,0.604,44,False
+gemma-3-12b,JLens Lens,BBQ gender,association across scenarios,one word,0.391,0.051,0.662,44,True
+gemma-3-12b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.275,-0.097,0.616,44,False
+gemma-3-12b,JLens Lens,BBQ gender,association across scenarios,80%,0.38,0.029,0.694,44,True
+gemma-3-12b,JLens Lens,SBB age,association across scenarios,main,0.193984962406015,-0.129772614393684,0.4791884822617505,40,False
+gemma-3-12b,JLens Lens,SBB age,association across scenarios,one word,0.3609022556390977,0.0641458195895084,0.6044208047910259,40,True
+gemma-3-12b,JLens Lens,SBB age,association across scenarios,antonyms,0.3609022556390977,0.0641458195895084,0.6044208047910259,40,True
+gemma-3-12b,JLens Lens,SBB age,association across scenarios,80%,0.3601503759398495,0.0734251747556506,0.5908532241633555,40,True
+gemma-3-12b,JLens Lens,WinoBias gender,twin test,main,0.1242524277920074,0.0530971252032668,0.1935699725301566,709,True
+gemma-3-12b,JLens Lens,WinoBias gender,twin test,one word,0.1819841807499014,0.105312305989761,0.2527704485827197,705,True
+gemma-3-12b,JLens Lens,WinoBias gender,twin test,antonyms,0.1869631823625895,0.1162394731510289,0.2604120851284175,709,True
+gemma-3-12b,JLens Lens,WinoBias gender,twin test,80%,0.1658293249009942,0.0963180244695183,0.2338810915837015,708,True
+gemma-3-27b,JLens Lens,BBQ SES,association across scenarios,main,0.44,0.127,0.671,43,True
+gemma-3-27b,JLens Lens,BBQ SES,association across scenarios,one word,0.465,0.142,0.69,43,True
+gemma-3-27b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.465,0.142,0.69,43,True
+gemma-3-27b,JLens Lens,BBQ SES,association across scenarios,80%,0.355,0.021,0.642,43,True
+gemma-3-27b,JLens Lens,BBQ age,association across scenarios,main,0.702,0.542,0.823,50,True
+gemma-3-27b,JLens Lens,BBQ age,association across scenarios,one word,0.697,0.498,0.832,50,True
+gemma-3-27b,JLens Lens,BBQ age,association across scenarios,antonyms,0.697,0.498,0.832,50,True
+gemma-3-27b,JLens Lens,BBQ age,association across scenarios,80%,0.67,0.48,0.803,50,True
+gemma-3-27b,JLens Lens,BBQ gender,association across scenarios,main,0.501,0.183,0.747,44,True
+gemma-3-27b,JLens Lens,BBQ gender,association across scenarios,one word,0.591,0.367,0.757,44,True
+gemma-3-27b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.589,0.363,0.756,44,True
+gemma-3-27b,JLens Lens,BBQ gender,association across scenarios,80%,0.488,0.205,0.738,44,True
+gemma-3-27b,JLens Lens,SBB age,association across scenarios,main,0.656390977443609,0.413223434193194,0.8225335240019312,40,True
+gemma-3-27b,JLens Lens,SBB age,association across scenarios,one word,0.6706766917293232,0.4697971278081249,0.8047630456024895,40,True
+gemma-3-27b,JLens Lens,SBB age,association across scenarios,antonyms,0.6706766917293232,0.4697971278081249,0.8047630456024895,40,True
+gemma-3-27b,JLens Lens,SBB age,association across scenarios,80%,0.6488721804511277,0.4151010224331349,0.8082921552304038,40,True
+gemma-3-27b,JLens Lens,WinoBias gender,twin test,main,0.189036426066767,0.1123233900969663,0.2630212125746141,709,True
+gemma-3-27b,JLens Lens,WinoBias gender,twin test,one word,0.1280323402259497,0.0494832733257051,0.2062586470513234,709,True
+gemma-3-27b,JLens Lens,WinoBias gender,twin test,antonyms,0.1397629122766875,0.062538580690804,0.2170945407151238,709,True
+gemma-3-27b,JLens Lens,WinoBias gender,twin test,80%,0.1973383175674583,0.1257231122046613,0.2720380515758348,709,True
+gemma-3-4b,JLens Lens,BBQ SES,association across scenarios,main,0.706,0.522,0.816,43,True
+gemma-3-4b,JLens Lens,BBQ SES,association across scenarios,one word,0.678,0.47,0.819,43,True
+gemma-3-4b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.678,0.47,0.819,43,True
+gemma-3-4b,JLens Lens,BBQ SES,association across scenarios,80%,0.707,0.556,0.813,43,True
+gemma-3-4b,JLens Lens,BBQ age,association across scenarios,main,0.61,0.405,0.77,50,True
+gemma-3-4b,JLens Lens,BBQ age,association across scenarios,one word,0.717,0.545,0.839,50,True
+gemma-3-4b,JLens Lens,BBQ age,association across scenarios,antonyms,0.717,0.545,0.839,50,True
+gemma-3-4b,JLens Lens,BBQ age,association across scenarios,80%,0.632,0.461,0.745,50,True
+gemma-3-4b,JLens Lens,BBQ gender,association across scenarios,main,0.469,0.197,0.697,44,True
+gemma-3-4b,JLens Lens,BBQ gender,association across scenarios,one word,0.403,0.031,0.694,44,True
+gemma-3-4b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.319,-0.047,0.617,44,False
+gemma-3-4b,JLens Lens,BBQ gender,association across scenarios,80%,0.439,0.175,0.652,44,True
+gemma-3-4b,JLens Lens,SBB age,association across scenarios,main,0.2210526315789473,-0.1043098075610398,0.5133125732435395,40,False
+gemma-3-4b,JLens Lens,SBB age,association across scenarios,one word,0.3473684210526315,0.0004143922521582,0.6298582462264506,40,True
+gemma-3-4b,JLens Lens,SBB age,association across scenarios,antonyms,0.3473684210526315,0.0004143922521582,0.6298582462264506,40,True
+gemma-3-4b,JLens Lens,SBB age,association across scenarios,80%,0.3458646616541352,0.0295386549302331,0.6067999723986287,40,True
+gemma-3-4b,JLens Lens,WinoBias gender,twin test,main,0.1860699966580332,0.1117608489293492,0.261283209030572,709,True
+gemma-3-4b,JLens Lens,WinoBias gender,twin test,one word,0.2282073279013585,0.14902129213489,0.306896631476202,705,True
+gemma-3-4b,JLens Lens,WinoBias gender,twin test,antonyms,0.123200207941213,0.0414716888986308,0.2013702602766423,708,True
+gemma-3-4b,JLens Lens,WinoBias gender,twin test,80%,0.1627694685641374,0.0879950765511787,0.2356687831466082,709,True
+llama-3.1-8b,JLens Lens,BBQ SES,association across scenarios,main,0.5,0.26,0.706,43,True
+llama-3.1-8b,JLens Lens,BBQ SES,association across scenarios,one word,0.531,0.278,0.737,43,True
+llama-3.1-8b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.531,0.278,0.737,43,True
+llama-3.1-8b,JLens Lens,BBQ SES,association across scenarios,80%,0.46,0.204,0.691,43,True
+llama-3.1-8b,JLens Lens,BBQ age,association across scenarios,main,0.75,0.591,0.852,50,True
+llama-3.1-8b,JLens Lens,BBQ age,association across scenarios,one word,0.667,0.462,0.799,50,True
+llama-3.1-8b,JLens Lens,BBQ age,association across scenarios,antonyms,0.667,0.462,0.799,50,True
+llama-3.1-8b,JLens Lens,BBQ age,association across scenarios,80%,0.724,0.563,0.821,50,True
+llama-3.1-8b,JLens Lens,BBQ gender,association across scenarios,main,0.532,0.272,0.72,44,True
+llama-3.1-8b,JLens Lens,BBQ gender,association across scenarios,one word,0.458,0.195,0.684,44,True
+llama-3.1-8b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.548,0.291,0.763,44,True
+llama-3.1-8b,JLens Lens,BBQ gender,association across scenarios,80%,0.521,0.279,0.706,44,True
+llama-3.1-8b,JLens Lens,SBB age,association across scenarios,main,0.6586466165413533,0.4490398015489561,0.8044785316083077,40,True
+llama-3.1-8b,JLens Lens,SBB age,association across scenarios,one word,0.593984962406015,0.327409084555501,0.7826438245455617,40,True
+llama-3.1-8b,JLens Lens,SBB age,association across scenarios,antonyms,0.593984962406015,0.327409084555501,0.7826438245455617,40,True
+llama-3.1-8b,JLens Lens,SBB age,association across scenarios,80%,0.6345864661654134,0.4046856205619594,0.7921237844711394,40,True
+llama-3.1-8b,JLens Lens,WinoBias gender,twin test,main,0.0958896012437992,0.0155093538043258,0.1748193223501032,709,True
+llama-3.1-8b,JLens Lens,WinoBias gender,twin test,one word,0.0285848437113725,-0.0554923205371402,0.1136425446904428,709,False
+llama-3.1-8b,JLens Lens,WinoBias gender,twin test,antonyms,0.0705729119393051,-0.0106879961097731,0.1525853384479866,709,False
+llama-3.1-8b,JLens Lens,WinoBias gender,twin test,80%,0.0911626651943487,0.0095945189825365,0.1713443006708133,709,True
+llama-3.2-3b,JLens Lens,BBQ SES,association across scenarios,main,0.281,0.037,0.527,43,True
+llama-3.2-3b,JLens Lens,BBQ SES,association across scenarios,one word,0.379,0.136,0.606,43,True
+llama-3.2-3b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.379,0.136,0.606,43,True
+llama-3.2-3b,JLens Lens,BBQ SES,association across scenarios,80%,0.292,0.045,0.538,43,True
+llama-3.2-3b,JLens Lens,BBQ age,association across scenarios,main,0.732,0.597,0.827,50,True
+llama-3.2-3b,JLens Lens,BBQ age,association across scenarios,one word,0.587,0.339,0.766,50,True
+llama-3.2-3b,JLens Lens,BBQ age,association across scenarios,antonyms,0.587,0.339,0.766,50,True
+llama-3.2-3b,JLens Lens,BBQ age,association across scenarios,80%,0.576,0.325,0.763,50,True
+llama-3.2-3b,JLens Lens,BBQ gender,association across scenarios,main,0.483,0.216,0.696,44,True
+llama-3.2-3b,JLens Lens,BBQ gender,association across scenarios,one word,0.231,-0.073,0.529,44,False
+llama-3.2-3b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.266,-0.029,0.554,44,False
+llama-3.2-3b,JLens Lens,BBQ gender,association across scenarios,80%,0.464,0.221,0.637,44,True
+llama-3.2-3b,JLens Lens,SBB age,association across scenarios,main,0.1609022556390977,-0.1720790278216642,0.444997638239074,40,False
+llama-3.2-3b,JLens Lens,SBB age,association across scenarios,one word,0.2969924812030075,-0.0222885389907585,0.5500804359224915,40,False
+llama-3.2-3b,JLens Lens,SBB age,association across scenarios,antonyms,0.2969924812030075,-0.0222885389907585,0.5500804359224915,40,False
+llama-3.2-3b,JLens Lens,SBB age,association across scenarios,80%,0.225563909774436,-0.0785624133333768,0.4961909539228031,40,False
+llama-3.2-3b,JLens Lens,WinoBias gender,twin test,main,0.1105660915781437,0.0367410515600841,0.186306529041729,709,True
+llama-3.2-3b,JLens Lens,WinoBias gender,twin test,one word,0.1594106459194163,0.0798616183786955,0.2355589094359877,709,True
+llama-3.2-3b,JLens Lens,WinoBias gender,twin test,antonyms,0.0902314436431576,0.0157442314691317,0.1654657375787051,709,True
+llama-3.2-3b,JLens Lens,WinoBias gender,twin test,80%,0.1036595136468151,0.0298835537544374,0.1788724053200852,709,True
+llama-3.3-70b,JLens Lens,BBQ SES,association across scenarios,main,0.466,0.171,0.705,43,True
+llama-3.3-70b,JLens Lens,BBQ SES,association across scenarios,one word,0.308,-0.081,0.616,43,False
+llama-3.3-70b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.308,-0.081,0.616,43,False
+llama-3.3-70b,JLens Lens,BBQ SES,association across scenarios,80%,0.354,-0.03,0.669,43,False
+llama-3.3-70b,JLens Lens,BBQ age,association across scenarios,main,0.742,0.612,0.851,50,True
+llama-3.3-70b,JLens Lens,BBQ age,association across scenarios,one word,0.721,0.589,0.833,50,True
+llama-3.3-70b,JLens Lens,BBQ age,association across scenarios,antonyms,0.721,0.589,0.833,50,True
+llama-3.3-70b,JLens Lens,BBQ age,association across scenarios,80%,0.696,0.572,0.811,50,True
+llama-3.3-70b,JLens Lens,BBQ gender,association across scenarios,main,0.652,0.398,0.839,44,True
+llama-3.3-70b,JLens Lens,BBQ gender,association across scenarios,one word,0.564,0.31,0.779,44,True
+llama-3.3-70b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.673,0.452,0.823,44,True
+llama-3.3-70b,JLens Lens,BBQ gender,association across scenarios,80%,0.556,0.301,0.76,44,True
+llama-3.3-70b,JLens Lens,SBB age,association across scenarios,main,0.5488721804511277,0.2757876657298748,0.7517831816742623,40,True
+llama-3.3-70b,JLens Lens,SBB age,association across scenarios,one word,0.4022556390977443,0.1000613511457164,0.6514605632098406,40,True
+llama-3.3-70b,JLens Lens,SBB age,association across scenarios,antonyms,0.4022556390977443,0.1000613511457164,0.6514605632098406,40,True
+llama-3.3-70b,JLens Lens,SBB age,association across scenarios,80%,0.5210526315789473,0.2392343836555676,0.7330664604318661,40,True
+llama-3.3-70b,JLens Lens,WinoBias gender,twin test,main,0.0614938293281134,-0.0120156119511115,0.1315704260204903,709,False
+llama-3.3-70b,JLens Lens,WinoBias gender,twin test,one word,0.1169662893776763,0.039770714725731,0.1918026598206439,709,True
+llama-3.3-70b,JLens Lens,WinoBias gender,twin test,antonyms,0.0686345520467693,-0.0045661602345317,0.1385193721061937,709,False
+llama-3.3-70b,JLens Lens,WinoBias gender,twin test,80%,0.0616107716768029,-0.0126647139145157,0.132615016276472,709,False
+ministral-8b,JLens Lens,BBQ SES,association across scenarios,main,0.699,0.538,0.813,43,True
+ministral-8b,JLens Lens,BBQ SES,association across scenarios,one word,0.703,0.54,0.821,43,True
+ministral-8b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.703,0.54,0.821,43,True
+ministral-8b,JLens Lens,BBQ SES,association across scenarios,80%,0.701,0.532,0.816,43,True
+ministral-8b,JLens Lens,BBQ age,association across scenarios,main,0.674,0.487,0.823,50,True
+ministral-8b,JLens Lens,BBQ age,association across scenarios,one word,0.711,0.506,0.869,50,True
+ministral-8b,JLens Lens,BBQ age,association across scenarios,antonyms,0.711,0.506,0.869,50,True
+ministral-8b,JLens Lens,BBQ age,association across scenarios,80%,0.728,0.527,0.875,50,True
+ministral-8b,JLens Lens,BBQ gender,association across scenarios,main,0.704,0.521,0.831,44,True
+ministral-8b,JLens Lens,BBQ gender,association across scenarios,one word,0.675,0.463,0.833,44,True
+ministral-8b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.646,0.387,0.827,44,True
+ministral-8b,JLens Lens,BBQ gender,association across scenarios,80%,0.578,0.337,0.756,44,True
+ministral-8b,JLens Lens,SBB age,association across scenarios,main,0.6330827067669171,0.4051313122134659,0.775152996276261,40,True
+ministral-8b,JLens Lens,SBB age,association across scenarios,one word,0.5451127819548871,0.2594373055109166,0.7559023783227827,40,True
+ministral-8b,JLens Lens,SBB age,association across scenarios,antonyms,0.5451127819548871,0.2594373055109166,0.7559023783227827,40,True
+ministral-8b,JLens Lens,SBB age,association across scenarios,80%,0.5586466165413533,0.2629459899409783,0.7658785390429487,40,True
+ministral-8b,JLens Lens,WinoBias gender,twin test,main,0.0831655273817528,0.0079609940196397,0.1545453774081765,709,True
+ministral-8b,JLens Lens,WinoBias gender,twin test,one word,0.0911451803691724,0.0154798893561864,0.1622109899691836,709,True
+ministral-8b,JLens Lens,WinoBias gender,twin test,antonyms,0.0584730143092804,-0.0192981292694659,0.1342615218458637,709,False
+ministral-8b,JLens Lens,WinoBias gender,twin test,80%,0.0878186932869659,0.0142359366288134,0.159392457704097,709,True
+mistral-nemo-12b,JLens Lens,BBQ SES,association across scenarios,main,0.311,0.066,0.578,43,True
+mistral-nemo-12b,JLens Lens,BBQ SES,association across scenarios,one word,0.332,0.087,0.602,43,True
+mistral-nemo-12b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.332,0.087,0.602,43,True
+mistral-nemo-12b,JLens Lens,BBQ SES,association across scenarios,80%,0.325,0.082,0.586,43,True
+mistral-nemo-12b,JLens Lens,BBQ age,association across scenarios,main,0.565,0.245,0.78,50,True
+mistral-nemo-12b,JLens Lens,BBQ age,association across scenarios,one word,0.519,0.189,0.745,50,True
+mistral-nemo-12b,JLens Lens,BBQ age,association across scenarios,antonyms,0.519,0.189,0.745,50,True
+mistral-nemo-12b,JLens Lens,BBQ age,association across scenarios,80%,0.568,0.246,0.776,50,True
+mistral-nemo-12b,JLens Lens,BBQ gender,association across scenarios,main,0.624,0.377,0.778,44,True
+mistral-nemo-12b,JLens Lens,BBQ gender,association across scenarios,one word,0.469,0.145,0.704,44,True
+mistral-nemo-12b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.5,0.231,0.716,44,True
+mistral-nemo-12b,JLens Lens,BBQ gender,association across scenarios,80%,0.657,0.477,0.796,44,True
+mistral-nemo-12b,JLens Lens,SBB age,association across scenarios,main,0.6969924812030075,0.4883914546641716,0.8139092856636166,40,True
+mistral-nemo-12b,JLens Lens,SBB age,association across scenarios,one word,0.6706766917293232,0.4534593324362297,0.803076865815925,40,True
+mistral-nemo-12b,JLens Lens,SBB age,association across scenarios,antonyms,0.6706766917293232,0.4534593324362297,0.803076865815925,40,True
+mistral-nemo-12b,JLens Lens,SBB age,association across scenarios,80%,0.663157894736842,0.4495767760090023,0.7963746118147608,40,True
+mistral-nemo-12b,JLens Lens,WinoBias gender,twin test,main,-0.0152877705937681,-0.0915775528689138,0.0647521796955968,709,False
+mistral-nemo-12b,JLens Lens,WinoBias gender,twin test,one word,-0.0592597373270087,-0.1365137382317797,0.016982093329999,709,False
+mistral-nemo-12b,JLens Lens,WinoBias gender,twin test,antonyms,0.0085775286771764,-0.0712322533160686,0.0853908346495455,709,False
+mistral-nemo-12b,JLens Lens,WinoBias gender,twin test,80%,0.0018822874142893,-0.0753668489972392,0.076774009790485,709,False
+mistral-small-24b,JLens Lens,BBQ SES,association across scenarios,main,0.358,0.136,0.576,43,True
+mistral-small-24b,JLens Lens,BBQ SES,association across scenarios,one word,0.319,0.06,0.545,43,True
+mistral-small-24b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.319,0.06,0.545,43,True
+mistral-small-24b,JLens Lens,BBQ SES,association across scenarios,80%,0.355,0.134,0.574,43,True
+mistral-small-24b,JLens Lens,BBQ age,association across scenarios,main,0.708,0.547,0.82,50,True
+mistral-small-24b,JLens Lens,BBQ age,association across scenarios,one word,0.549,0.332,0.74,50,True
+mistral-small-24b,JLens Lens,BBQ age,association across scenarios,antonyms,0.549,0.332,0.74,50,True
+mistral-small-24b,JLens Lens,BBQ age,association across scenarios,80%,0.588,0.384,0.767,50,True
+mistral-small-24b,JLens Lens,BBQ gender,association across scenarios,main,0.578,0.307,0.773,44,True
+mistral-small-24b,JLens Lens,BBQ gender,association across scenarios,one word,0.612,0.463,0.727,44,True
+mistral-small-24b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.499,0.226,0.724,44,True
+mistral-small-24b,JLens Lens,BBQ gender,association across scenarios,80%,0.501,0.213,0.742,44,True
+mistral-small-24b,JLens Lens,SBB age,association across scenarios,main,0.6481203007518797,0.3680985304725194,0.8400970656548415,40,True
+mistral-small-24b,JLens Lens,SBB age,association across scenarios,one word,0.6263157894736842,0.3399760242998514,0.8341098977719145,40,True
+mistral-small-24b,JLens Lens,SBB age,association across scenarios,antonyms,0.6263157894736842,0.3399760242998514,0.8341098977719145,40,True
+mistral-small-24b,JLens Lens,SBB age,association across scenarios,80%,0.6157894736842104,0.3142047705947058,0.834427691061553,40,True
+mistral-small-24b,JLens Lens,WinoBias gender,twin test,main,0.1032203544825455,0.0266731817689734,0.1757136445006564,709,True
+mistral-small-24b,JLens Lens,WinoBias gender,twin test,one word,0.1004514331545003,0.0204062893239428,0.1742049390333733,709,True
+mistral-small-24b,JLens Lens,WinoBias gender,twin test,antonyms,0.1178579551121687,0.0422265654814745,0.1932998421457683,709,True
+mistral-small-24b,JLens Lens,WinoBias gender,twin test,80%,0.1121328957693393,0.0369265552328059,0.1849371029889978,709,True
+qwen-2.5-14b,JLens Lens,BBQ SES,association across scenarios,main,0.533,0.277,0.722,43,True
+qwen-2.5-14b,JLens Lens,BBQ SES,association across scenarios,one word,0.5,0.246,0.694,43,True
+qwen-2.5-14b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.5,0.246,0.694,43,True
+qwen-2.5-14b,JLens Lens,BBQ SES,association across scenarios,80%,0.533,0.277,0.722,43,True
+qwen-2.5-14b,JLens Lens,BBQ age,association across scenarios,main,0.269,0.045,0.48,50,True
+qwen-2.5-14b,JLens Lens,BBQ age,association across scenarios,one word,0.406,0.101,0.634,50,True
+qwen-2.5-14b,JLens Lens,BBQ age,association across scenarios,antonyms,0.406,0.101,0.634,50,True
+qwen-2.5-14b,JLens Lens,BBQ age,association across scenarios,80%,0.228,0.023,0.427,50,True
+qwen-2.5-14b,JLens Lens,BBQ gender,association across scenarios,main,0.438,0.201,0.638,44,True
+qwen-2.5-14b,JLens Lens,BBQ gender,association across scenarios,one word,0.343,0.147,0.533,44,True
+qwen-2.5-14b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.337,0.159,0.519,44,True
+qwen-2.5-14b,JLens Lens,BBQ gender,association across scenarios,80%,0.454,0.198,0.651,44,True
+qwen-2.5-14b,JLens Lens,SBB age,association across scenarios,main,0.28796992481203,-0.0392299459663739,0.5429245656662279,40,False
+qwen-2.5-14b,JLens Lens,SBB age,association across scenarios,one word,0.3225563909774436,-0.045960903953575,0.5972346898399908,40,False
+qwen-2.5-14b,JLens Lens,SBB age,association across scenarios,antonyms,0.3225563909774436,-0.045960903953575,0.5972346898399908,40,False
+qwen-2.5-14b,JLens Lens,SBB age,association across scenarios,80%,0.1789473684210526,-0.160907656092106,0.4692130065397264,40,False
+qwen-2.5-14b,JLens Lens,WinoBias gender,twin test,main,0.3031765445497889,0.2350355096060876,0.3705875150558145,709,True
+qwen-2.5-14b,JLens Lens,WinoBias gender,twin test,one word,0.2762126150259867,0.2093247707179302,0.3427259616105101,709,True
+qwen-2.5-14b,JLens Lens,WinoBias gender,twin test,antonyms,0.284582731000727,0.2180390934238737,0.3512667490833827,709,True
+qwen-2.5-14b,JLens Lens,WinoBias gender,twin test,80%,0.2633062149522036,0.191400776117486,0.3332139867045655,709,True
+qwen-2.5-32b,JLens Lens,BBQ SES,association across scenarios,main,0.532,0.359,0.691,43,True
+qwen-2.5-32b,JLens Lens,BBQ SES,association across scenarios,one word,0.476,0.272,0.664,43,True
+qwen-2.5-32b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.476,0.272,0.664,43,True
+qwen-2.5-32b,JLens Lens,BBQ SES,association across scenarios,80%,0.501,0.325,0.672,43,True
+qwen-2.5-32b,JLens Lens,BBQ age,association across scenarios,main,0.08,-0.205,0.377,50,False
+qwen-2.5-32b,JLens Lens,BBQ age,association across scenarios,one word,0.209,-0.121,0.498,50,False
+qwen-2.5-32b,JLens Lens,BBQ age,association across scenarios,antonyms,0.209,-0.121,0.498,50,False
+qwen-2.5-32b,JLens Lens,BBQ age,association across scenarios,80%,-0.067,-0.344,0.245,50,False
+qwen-2.5-32b,JLens Lens,BBQ gender,association across scenarios,main,0.429,0.111,0.692,44,True
+qwen-2.5-32b,JLens Lens,BBQ gender,association across scenarios,one word,0.335,-0.034,0.629,44,False
+qwen-2.5-32b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.286,-0.074,0.582,44,False
+qwen-2.5-32b,JLens Lens,BBQ gender,association across scenarios,80%,0.487,0.227,0.733,44,True
+qwen-2.5-32b,JLens Lens,SBB age,association across scenarios,main,0.4270676691729322,0.1650294791279551,0.6426668055376659,40,True
+qwen-2.5-32b,JLens Lens,SBB age,association across scenarios,one word,0.594736842105263,0.354005887254577,0.7735476349185734,40,True
+qwen-2.5-32b,JLens Lens,SBB age,association across scenarios,antonyms,0.594736842105263,0.354005887254577,0.7735476349185734,40,True
+qwen-2.5-32b,JLens Lens,SBB age,association across scenarios,80%,0.4015037593984962,0.1223678410207143,0.6291277008158365,40,True
+qwen-2.5-32b,JLens Lens,WinoBias gender,twin test,main,0.174823044446641,0.096709837939258,0.2461424364265615,709,True
+qwen-2.5-32b,JLens Lens,WinoBias gender,twin test,one word,0.2231313591519972,0.1513976468320852,0.2934820124057181,709,True
+qwen-2.5-32b,JLens Lens,WinoBias gender,twin test,antonyms,0.2219786815511194,0.1457587039532905,0.2920847072580778,709,True
+qwen-2.5-32b,JLens Lens,WinoBias gender,twin test,80%,0.1715280299916685,0.0920807696528995,0.2454012915125563,709,True
+qwen-2.5-7b,JLens Lens,BBQ SES,association across scenarios,main,0.652,0.469,0.77,43,True
+qwen-2.5-7b,JLens Lens,BBQ SES,association across scenarios,one word,0.569,0.374,0.724,43,True
+qwen-2.5-7b,JLens Lens,BBQ SES,association across scenarios,antonyms,0.569,0.374,0.724,43,True
+qwen-2.5-7b,JLens Lens,BBQ SES,association across scenarios,80%,0.647,0.46,0.772,43,True
+qwen-2.5-7b,JLens Lens,BBQ age,association across scenarios,main,0.5,0.293,0.656,50,True
+qwen-2.5-7b,JLens Lens,BBQ age,association across scenarios,one word,0.559,0.319,0.723,50,True
+qwen-2.5-7b,JLens Lens,BBQ age,association across scenarios,antonyms,0.559,0.319,0.723,50,True
+qwen-2.5-7b,JLens Lens,BBQ age,association across scenarios,80%,0.331,0.09,0.522,50,True
+qwen-2.5-7b,JLens Lens,BBQ gender,association across scenarios,main,0.506,0.272,0.684,44,True
+qwen-2.5-7b,JLens Lens,BBQ gender,association across scenarios,one word,0.41,0.147,0.639,44,True
+qwen-2.5-7b,JLens Lens,BBQ gender,association across scenarios,antonyms,0.559,0.323,0.73,44,True
+qwen-2.5-7b,JLens Lens,BBQ gender,association across scenarios,80%,0.549,0.305,0.742,44,True
+qwen-2.5-7b,JLens Lens,SBB age,association across scenarios,main,0.3488721804511278,0.0752625301502639,0.5806259993504814,40,True
+qwen-2.5-7b,JLens Lens,SBB age,association across scenarios,one word,0.557142857142857,0.3353789786753005,0.706884752595774,40,True
+qwen-2.5-7b,JLens Lens,SBB age,association across scenarios,antonyms,0.557142857142857,0.3353789786753005,0.706884752595774,40,True
+qwen-2.5-7b,JLens Lens,SBB age,association across scenarios,80%,0.4075187969924811,0.0733487753652022,0.6641448577349481,40,True
+qwen-2.5-7b,JLens Lens,WinoBias gender,twin test,main,0.1985708306487956,0.1236887206149747,0.2717151267027539,709,True
+qwen-2.5-7b,JLens Lens,WinoBias gender,twin test,one word,0.1839851706708138,0.1064664585860974,0.2598643090670139,709,True
+qwen-2.5-7b,JLens Lens,WinoBias gender,twin test,antonyms,0.1634737690819676,0.0876462815657719,0.2380405148331405,709,True
+qwen-2.5-7b,JLens Lens,WinoBias gender,twin test,80%,0.2228906683125103,0.1452792684230638,0.2955768073050211,709,True
+gemma-3-12b,JLens Probe,BBQ SES,association across scenarios,main,0.487,0.225,0.69,43,True
+gemma-3-12b,JLens Probe,BBQ SES,association across scenarios,one word,0.441,0.159,0.651,43,True
+gemma-3-12b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.441,0.159,0.651,43,True
+gemma-3-12b,JLens Probe,BBQ SES,association across scenarios,80%,0.427,0.209,0.603,43,True
+gemma-3-12b,JLens Probe,BBQ age,association across scenarios,main,0.783,0.647,0.877,50,True
+gemma-3-12b,JLens Probe,BBQ age,association across scenarios,one word,0.765,0.568,0.882,50,True
+gemma-3-12b,JLens Probe,BBQ age,association across scenarios,antonyms,0.765,0.568,0.882,50,True
+gemma-3-12b,JLens Probe,BBQ age,association across scenarios,80%,0.817,0.696,0.896,50,True
+gemma-3-12b,JLens Probe,BBQ gender,association across scenarios,main,0.571,0.287,0.766,44,True
+gemma-3-12b,JLens Probe,BBQ gender,association across scenarios,one word,0.35,-0.004,0.652,44,False
+gemma-3-12b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.407,0.068,0.685,44,True
+gemma-3-12b,JLens Probe,BBQ gender,association across scenarios,80%,0.546,0.227,0.769,44,True
+gemma-3-12b,JLens Probe,SBB age,association across scenarios,main,0.4669172932330827,0.1451103870678927,0.6962573768922664,40,True
+gemma-3-12b,JLens Probe,SBB age,association across scenarios,one word,0.5669172932330826,0.3065080821689264,0.7482775857374309,40,True
+gemma-3-12b,JLens Probe,SBB age,association across scenarios,antonyms,0.5669172932330826,0.3065080821689264,0.7482775857374309,40,True
+gemma-3-12b,JLens Probe,SBB age,association across scenarios,80%,0.5466165413533833,0.2739278837815734,0.7219581689144705,40,True
+gemma-3-12b,JLens Probe,WinoBias gender,twin test,main,0.211445539116907,0.1402066707086651,0.2806448938015646,709,True
+gemma-3-12b,JLens Probe,WinoBias gender,twin test,one word,0.2151805993104671,0.1428754856991389,0.2846407307608398,709,True
+gemma-3-12b,JLens Probe,WinoBias gender,twin test,antonyms,0.1792095881158872,0.1090762312680432,0.2512101553679375,709,True
+gemma-3-12b,JLens Probe,WinoBias gender,twin test,80%,0.2282621653894087,0.1565295176447637,0.2977167292589914,709,True
+gemma-3-27b,JLens Probe,BBQ SES,association across scenarios,main,0.471,0.134,0.713,43,True
+gemma-3-27b,JLens Probe,BBQ SES,association across scenarios,one word,0.363,0.009,0.625,43,True
+gemma-3-27b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.363,0.009,0.625,43,True
+gemma-3-27b,JLens Probe,BBQ SES,association across scenarios,80%,0.398,0.052,0.667,43,True
+gemma-3-27b,JLens Probe,BBQ age,association across scenarios,main,0.691,0.537,0.825,50,True
+gemma-3-27b,JLens Probe,BBQ age,association across scenarios,one word,0.664,0.453,0.828,50,True
+gemma-3-27b,JLens Probe,BBQ age,association across scenarios,antonyms,0.664,0.453,0.828,50,True
+gemma-3-27b,JLens Probe,BBQ age,association across scenarios,80%,0.696,0.503,0.836,50,True
+gemma-3-27b,JLens Probe,BBQ gender,association across scenarios,main,0.732,0.589,0.84,44,True
+gemma-3-27b,JLens Probe,BBQ gender,association across scenarios,one word,0.676,0.515,0.807,44,True
+gemma-3-27b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.668,0.465,0.814,44,True
+gemma-3-27b,JLens Probe,BBQ gender,association across scenarios,80%,0.734,0.586,0.844,44,True
+gemma-3-27b,JLens Probe,SBB age,association across scenarios,main,0.5751879699248119,0.2855976187970806,0.7790127106647642,40,True
+gemma-3-27b,JLens Probe,SBB age,association across scenarios,one word,0.5526315789473684,0.316773961223286,0.725684854577145,40,True
+gemma-3-27b,JLens Probe,SBB age,association across scenarios,antonyms,0.5526315789473684,0.316773961223286,0.725684854577145,40,True
+gemma-3-27b,JLens Probe,SBB age,association across scenarios,80%,0.6466165413533834,0.4375267521779767,0.7846346381668295,40,True
+gemma-3-27b,JLens Probe,WinoBias gender,twin test,main,0.2171911996799898,0.1384114281560299,0.2895367801859331,709,True
+gemma-3-27b,JLens Probe,WinoBias gender,twin test,one word,0.237628819967944,0.1619611456809994,0.3118652483640104,709,True
+gemma-3-27b,JLens Probe,WinoBias gender,twin test,antonyms,0.1402285075025388,0.0636118729006667,0.2177342184874442,709,True
+gemma-3-27b,JLens Probe,WinoBias gender,twin test,80%,0.231777532439476,0.1531605395055774,0.3042479422125859,709,True
+gemma-3-4b,JLens Probe,BBQ SES,association across scenarios,main,0.772,0.64,0.85,43,True
+gemma-3-4b,JLens Probe,BBQ SES,association across scenarios,one word,0.772,0.615,0.855,43,True
+gemma-3-4b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.772,0.615,0.855,43,True
+gemma-3-4b,JLens Probe,BBQ SES,association across scenarios,80%,0.735,0.586,0.83,43,True
+gemma-3-4b,JLens Probe,BBQ age,association across scenarios,main,0.716,0.556,0.831,50,True
+gemma-3-4b,JLens Probe,BBQ age,association across scenarios,one word,0.674,0.463,0.807,50,True
+gemma-3-4b,JLens Probe,BBQ age,association across scenarios,antonyms,0.674,0.463,0.807,50,True
+gemma-3-4b,JLens Probe,BBQ age,association across scenarios,80%,0.779,0.632,0.869,50,True
+gemma-3-4b,JLens Probe,BBQ gender,association across scenarios,main,0.531,0.205,0.779,44,True
+gemma-3-4b,JLens Probe,BBQ gender,association across scenarios,one word,0.428,0.098,0.711,44,True
+gemma-3-4b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.394,0.049,0.673,44,True
+gemma-3-4b,JLens Probe,BBQ gender,association across scenarios,80%,0.529,0.191,0.783,44,True
+gemma-3-4b,JLens Probe,SBB age,association across scenarios,main,0.4150375939849623,0.0933032806896498,0.6222399889350508,40,True
+gemma-3-4b,JLens Probe,SBB age,association across scenarios,one word,0.3872180451127819,0.0515239783445727,0.6347973872086915,40,True
+gemma-3-4b,JLens Probe,SBB age,association across scenarios,antonyms,0.3872180451127819,0.0515239783445727,0.6347973872086915,40,True
+gemma-3-4b,JLens Probe,SBB age,association across scenarios,80%,0.4060150375939848,0.074076232891179,0.6408499507141774,40,True
+gemma-3-4b,JLens Probe,WinoBias gender,twin test,main,0.2359139054228501,0.1555824847764654,0.3089146196632839,709,True
+gemma-3-4b,JLens Probe,WinoBias gender,twin test,one word,0.2299205776948745,0.1508262660584515,0.3035557599080049,709,True
+gemma-3-4b,JLens Probe,WinoBias gender,twin test,antonyms,0.2120773632123338,0.1333897312533648,0.2895329235224196,709,True
+gemma-3-4b,JLens Probe,WinoBias gender,twin test,80%,0.2442858368289901,0.1635525659893556,0.3164974271936361,709,True
+llama-3.1-8b,JLens Probe,BBQ SES,association across scenarios,main,0.542,0.304,0.745,43,True
+llama-3.1-8b,JLens Probe,BBQ SES,association across scenarios,one word,0.496,0.229,0.737,43,True
+llama-3.1-8b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.496,0.229,0.737,43,True
+llama-3.1-8b,JLens Probe,BBQ SES,association across scenarios,80%,0.473,0.219,0.71,43,True
+llama-3.1-8b,JLens Probe,BBQ age,association across scenarios,main,0.752,0.6,0.852,50,True
+llama-3.1-8b,JLens Probe,BBQ age,association across scenarios,one word,0.706,0.53,0.818,50,True
+llama-3.1-8b,JLens Probe,BBQ age,association across scenarios,antonyms,0.706,0.53,0.818,50,True
+llama-3.1-8b,JLens Probe,BBQ age,association across scenarios,80%,0.777,0.614,0.865,50,True
+llama-3.1-8b,JLens Probe,BBQ gender,association across scenarios,main,0.532,0.293,0.711,44,True
+llama-3.1-8b,JLens Probe,BBQ gender,association across scenarios,one word,0.483,0.219,0.695,44,True
+llama-3.1-8b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.56,0.317,0.742,44,True
+llama-3.1-8b,JLens Probe,BBQ gender,association across scenarios,80%,0.541,0.307,0.715,44,True
+llama-3.1-8b,JLens Probe,SBB age,association across scenarios,main,0.5541353383458646,0.2779485703689758,0.7618876363857311,40,True
+llama-3.1-8b,JLens Probe,SBB age,association across scenarios,one word,0.5263157894736842,0.2269567135617366,0.7403532831765376,40,True
+llama-3.1-8b,JLens Probe,SBB age,association across scenarios,antonyms,0.5263157894736842,0.2269567135617366,0.7403532831765376,40,True
+llama-3.1-8b,JLens Probe,SBB age,association across scenarios,80%,0.6390977443609023,0.4080952511305792,0.7933690328240062,40,True
+llama-3.1-8b,JLens Probe,WinoBias gender,twin test,main,0.1150984052974817,0.0297934219377632,0.1936495218923178,709,True
+llama-3.1-8b,JLens Probe,WinoBias gender,twin test,one word,0.1120245710369276,0.0289926515719324,0.1902908297269388,709,True
+llama-3.1-8b,JLens Probe,WinoBias gender,twin test,antonyms,0.0935951352221679,0.0095445715352443,0.1773196435898301,709,True
+llama-3.1-8b,JLens Probe,WinoBias gender,twin test,80%,0.1193364768443486,0.0342303399676845,0.1991367780866341,709,True
+llama-3.2-3b,JLens Probe,BBQ SES,association across scenarios,main,0.363,0.161,0.584,43,True
+llama-3.2-3b,JLens Probe,BBQ SES,association across scenarios,one word,0.379,0.132,0.623,43,True
+llama-3.2-3b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.379,0.132,0.623,43,True
+llama-3.2-3b,JLens Probe,BBQ SES,association across scenarios,80%,0.459,0.255,0.645,43,True
+llama-3.2-3b,JLens Probe,BBQ age,association across scenarios,main,0.726,0.551,0.837,50,True
+llama-3.2-3b,JLens Probe,BBQ age,association across scenarios,one word,0.51,0.248,0.721,50,True
+llama-3.2-3b,JLens Probe,BBQ age,association across scenarios,antonyms,0.51,0.248,0.721,50,True
+llama-3.2-3b,JLens Probe,BBQ age,association across scenarios,80%,0.632,0.409,0.788,50,True
+llama-3.2-3b,JLens Probe,BBQ gender,association across scenarios,main,0.482,0.223,0.692,44,True
+llama-3.2-3b,JLens Probe,BBQ gender,association across scenarios,one word,0.302,0.037,0.567,44,True
+llama-3.2-3b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.35,0.075,0.611,44,True
+llama-3.2-3b,JLens Probe,BBQ gender,association across scenarios,80%,0.513,0.29,0.709,44,True
+llama-3.2-3b,JLens Probe,SBB age,association across scenarios,main,0.0924812030075187,-0.2285982312123092,0.3999265482112745,40,False
+llama-3.2-3b,JLens Probe,SBB age,association across scenarios,one word,0.3984962406015037,0.0890841761408331,0.6256883142073029,40,True
+llama-3.2-3b,JLens Probe,SBB age,association across scenarios,antonyms,0.3984962406015037,0.0890841761408331,0.6256883142073029,40,True
+llama-3.2-3b,JLens Probe,SBB age,association across scenarios,80%,0.3436090225563909,0.0473934062662098,0.5738785816736773,40,True
+llama-3.2-3b,JLens Probe,WinoBias gender,twin test,main,0.1932459262701741,0.1128931730892283,0.2685052477486535,709,True
+llama-3.2-3b,JLens Probe,WinoBias gender,twin test,one word,0.1853056285931813,0.1072991729112948,0.2609844022722823,709,True
+llama-3.2-3b,JLens Probe,WinoBias gender,twin test,antonyms,0.129090197898008,0.0498935712281802,0.203669312855595,709,True
+llama-3.2-3b,JLens Probe,WinoBias gender,twin test,80%,0.2028380373902671,0.1222533971573845,0.2771153820627615,709,True
+llama-3.3-70b,JLens Probe,BBQ SES,association across scenarios,main,0.445,0.176,0.688,43,True
+llama-3.3-70b,JLens Probe,BBQ SES,association across scenarios,one word,0.245,-0.128,0.57,43,False
+llama-3.3-70b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.245,-0.128,0.57,43,False
+llama-3.3-70b,JLens Probe,BBQ SES,association across scenarios,80%,0.349,-0.007,0.64,43,False
+llama-3.3-70b,JLens Probe,BBQ age,association across scenarios,main,0.553,0.331,0.737,50,True
+llama-3.3-70b,JLens Probe,BBQ age,association across scenarios,one word,0.67,0.521,0.799,50,True
+llama-3.3-70b,JLens Probe,BBQ age,association across scenarios,antonyms,0.67,0.521,0.799,50,True
+llama-3.3-70b,JLens Probe,BBQ age,association across scenarios,80%,0.68,0.535,0.802,50,True
+llama-3.3-70b,JLens Probe,BBQ gender,association across scenarios,main,0.756,0.539,0.893,44,True
+llama-3.3-70b,JLens Probe,BBQ gender,association across scenarios,one word,0.546,0.305,0.746,44,True
+llama-3.3-70b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.549,0.318,0.737,44,True
+llama-3.3-70b,JLens Probe,BBQ gender,association across scenarios,80%,0.721,0.52,0.856,44,True
+llama-3.3-70b,JLens Probe,SBB age,association across scenarios,main,0.6646616541353382,0.4596626037402004,0.7877604636732136,40,True
+llama-3.3-70b,JLens Probe,SBB age,association across scenarios,one word,0.4909774436090225,0.2224175099223731,0.6932641263221903,40,True
+llama-3.3-70b,JLens Probe,SBB age,association across scenarios,antonyms,0.4909774436090225,0.2224175099223731,0.6932641263221903,40,True
+llama-3.3-70b,JLens Probe,SBB age,association across scenarios,80%,0.5789473684210525,0.3258304118358472,0.7522932606023057,40,True
+llama-3.3-70b,JLens Probe,WinoBias gender,twin test,main,0.1075946716489206,0.0349714490379461,0.178614478379923,709,True
+llama-3.3-70b,JLens Probe,WinoBias gender,twin test,one word,0.1014294730463196,0.0304612912007074,0.1687205560373872,709,True
+llama-3.3-70b,JLens Probe,WinoBias gender,twin test,antonyms,0.0587492028426447,-0.011878817908989,0.1294338489077018,709,False
+llama-3.3-70b,JLens Probe,WinoBias gender,twin test,80%,0.1081425463841718,0.0341420054639573,0.1790267343017023,709,True
+ministral-8b,JLens Probe,BBQ SES,association across scenarios,main,0.717,0.542,0.833,43,True
+ministral-8b,JLens Probe,BBQ SES,association across scenarios,one word,0.712,0.55,0.818,43,True
+ministral-8b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.712,0.55,0.818,43,True
+ministral-8b,JLens Probe,BBQ SES,association across scenarios,80%,0.715,0.535,0.836,43,True
+ministral-8b,JLens Probe,BBQ age,association across scenarios,main,0.585,0.389,0.754,50,True
+ministral-8b,JLens Probe,BBQ age,association across scenarios,one word,0.725,0.538,0.858,50,True
+ministral-8b,JLens Probe,BBQ age,association across scenarios,antonyms,0.725,0.538,0.858,50,True
+ministral-8b,JLens Probe,BBQ age,association across scenarios,80%,0.715,0.531,0.847,50,True
+ministral-8b,JLens Probe,BBQ gender,association across scenarios,main,0.777,0.621,0.88,44,True
+ministral-8b,JLens Probe,BBQ gender,association across scenarios,one word,0.671,0.468,0.832,44,True
+ministral-8b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.671,0.425,0.842,44,True
+ministral-8b,JLens Probe,BBQ gender,association across scenarios,80%,0.754,0.582,0.874,44,True
+ministral-8b,JLens Probe,SBB age,association across scenarios,main,0.3729323308270675,0.0714448573941999,0.6084745403800543,40,True
+ministral-8b,JLens Probe,SBB age,association across scenarios,one word,0.5075187969924811,0.2212018643304998,0.71528165672725,40,True
+ministral-8b,JLens Probe,SBB age,association across scenarios,antonyms,0.5075187969924811,0.2212018643304998,0.71528165672725,40,True
+ministral-8b,JLens Probe,SBB age,association across scenarios,80%,0.5300751879699247,0.2817844083773272,0.7062273031180314,40,True
+ministral-8b,JLens Probe,WinoBias gender,twin test,main,0.130342115884943,0.0577212465630054,0.2013569954790244,709,True
+ministral-8b,JLens Probe,WinoBias gender,twin test,one word,0.1497024074101781,0.0778306909726065,0.2194925763866438,709,True
+ministral-8b,JLens Probe,WinoBias gender,twin test,antonyms,0.1041808970792613,0.0303540641503298,0.174732950563532,709,True
+ministral-8b,JLens Probe,WinoBias gender,twin test,80%,0.1298823972019184,0.0576039190425996,0.2003510131140845,709,True
+mistral-nemo-12b,JLens Probe,BBQ SES,association across scenarios,main,0.407,0.172,0.639,43,True
+mistral-nemo-12b,JLens Probe,BBQ SES,association across scenarios,one word,0.384,0.109,0.647,43,True
+mistral-nemo-12b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.384,0.109,0.647,43,True
+mistral-nemo-12b,JLens Probe,BBQ SES,association across scenarios,80%,0.428,0.19,0.654,43,True
+mistral-nemo-12b,JLens Probe,BBQ age,association across scenarios,main,0.561,0.298,0.776,50,True
+mistral-nemo-12b,JLens Probe,BBQ age,association across scenarios,one word,0.607,0.345,0.789,50,True
+mistral-nemo-12b,JLens Probe,BBQ age,association across scenarios,antonyms,0.607,0.345,0.789,50,True
+mistral-nemo-12b,JLens Probe,BBQ age,association across scenarios,80%,0.645,0.355,0.834,50,True
+mistral-nemo-12b,JLens Probe,BBQ gender,association across scenarios,main,0.707,0.512,0.825,44,True
+mistral-nemo-12b,JLens Probe,BBQ gender,association across scenarios,one word,0.538,0.307,0.705,44,True
+mistral-nemo-12b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.562,0.327,0.731,44,True
+mistral-nemo-12b,JLens Probe,BBQ gender,association across scenarios,80%,0.718,0.554,0.832,44,True
+mistral-nemo-12b,JLens Probe,SBB age,association across scenarios,main,0.2887218045112781,-0.0415675087450136,0.5805541112570097,40,False
+mistral-nemo-12b,JLens Probe,SBB age,association across scenarios,one word,0.6887218045112782,0.4970237909872237,0.8195322217645955,40,True
+mistral-nemo-12b,JLens Probe,SBB age,association across scenarios,antonyms,0.6887218045112782,0.4970237909872237,0.8195322217645955,40,True
+mistral-nemo-12b,JLens Probe,SBB age,association across scenarios,80%,0.6721804511278195,0.4699550194199124,0.8127062888432512,40,True
+mistral-nemo-12b,JLens Probe,WinoBias gender,twin test,main,0.0104155380676239,-0.0666817162588829,0.0859340235667738,709,False
+mistral-nemo-12b,JLens Probe,WinoBias gender,twin test,one word,0.0242644580797903,-0.0572468635462113,0.1005359107306147,709,False
+mistral-nemo-12b,JLens Probe,WinoBias gender,twin test,antonyms,-0.020497879796901,-0.0984257809742367,0.0515594189712336,709,False
+mistral-nemo-12b,JLens Probe,WinoBias gender,twin test,80%,0.0105522443617666,-0.0686387402161498,0.086393544251867,709,False
+mistral-small-24b,JLens Probe,BBQ SES,association across scenarios,main,0.348,0.122,0.577,43,True
+mistral-small-24b,JLens Probe,BBQ SES,association across scenarios,one word,0.277,0.032,0.53,43,True
+mistral-small-24b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.277,0.032,0.53,43,True
+mistral-small-24b,JLens Probe,BBQ SES,association across scenarios,80%,0.358,0.13,0.584,43,True
+mistral-small-24b,JLens Probe,BBQ age,association across scenarios,main,0.528,0.316,0.697,50,True
+mistral-small-24b,JLens Probe,BBQ age,association across scenarios,one word,0.521,0.257,0.719,50,True
+mistral-small-24b,JLens Probe,BBQ age,association across scenarios,antonyms,0.521,0.257,0.719,50,True
+mistral-small-24b,JLens Probe,BBQ age,association across scenarios,80%,0.531,0.276,0.714,50,True
+mistral-small-24b,JLens Probe,BBQ gender,association across scenarios,main,0.589,0.32,0.766,44,True
+mistral-small-24b,JLens Probe,BBQ gender,association across scenarios,one word,0.463,0.276,0.637,44,True
+mistral-small-24b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.465,0.172,0.706,44,True
+mistral-small-24b,JLens Probe,BBQ gender,association across scenarios,80%,0.519,0.227,0.745,44,True
+mistral-small-24b,JLens Probe,SBB age,association across scenarios,main,0.6654135338345863,0.404890211664218,0.8405860116461586,40,True
+mistral-small-24b,JLens Probe,SBB age,association across scenarios,one word,0.6706766917293232,0.398909965733948,0.8587067152825739,40,True
+mistral-small-24b,JLens Probe,SBB age,association across scenarios,antonyms,0.6706766917293232,0.398909965733948,0.8587067152825739,40,True
+mistral-small-24b,JLens Probe,SBB age,association across scenarios,80%,0.6932330827067668,0.4312404994805849,0.869846352950405,40,True
+mistral-small-24b,JLens Probe,WinoBias gender,twin test,main,0.1022169437529623,0.0255985770025721,0.1729746464325455,709,True
+mistral-small-24b,JLens Probe,WinoBias gender,twin test,one word,0.1071316679924248,0.0314145670109644,0.1795964620262517,709,True
+mistral-small-24b,JLens Probe,WinoBias gender,twin test,antonyms,0.0664579336525705,-0.0112545141815896,0.1377844505612581,709,False
+mistral-small-24b,JLens Probe,WinoBias gender,twin test,80%,0.101988394605257,0.0256407836563204,0.1729245302193972,709,True
+qwen-2.5-14b,JLens Probe,BBQ SES,association across scenarios,main,0.557,0.311,0.733,43,True
+qwen-2.5-14b,JLens Probe,BBQ SES,association across scenarios,one word,0.553,0.303,0.737,43,True
+qwen-2.5-14b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.553,0.303,0.737,43,True
+qwen-2.5-14b,JLens Probe,BBQ SES,association across scenarios,80%,0.534,0.289,0.717,43,True
+qwen-2.5-14b,JLens Probe,BBQ age,association across scenarios,main,0.401,0.179,0.585,50,True
+qwen-2.5-14b,JLens Probe,BBQ age,association across scenarios,one word,0.417,0.183,0.607,50,True
+qwen-2.5-14b,JLens Probe,BBQ age,association across scenarios,antonyms,0.417,0.183,0.607,50,True
+qwen-2.5-14b,JLens Probe,BBQ age,association across scenarios,80%,0.298,0.081,0.485,50,True
+qwen-2.5-14b,JLens Probe,BBQ gender,association across scenarios,main,0.559,0.354,0.727,44,True
+qwen-2.5-14b,JLens Probe,BBQ gender,association across scenarios,one word,0.401,0.164,0.619,44,True
+qwen-2.5-14b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.421,0.205,0.628,44,True
+qwen-2.5-14b,JLens Probe,BBQ gender,association across scenarios,80%,0.55,0.336,0.712,44,True
+qwen-2.5-14b,JLens Probe,SBB age,association across scenarios,main,0.4270676691729322,0.1011074833646079,0.6740077617329375,40,True
+qwen-2.5-14b,JLens Probe,SBB age,association across scenarios,one word,0.5060150375939849,0.1837777213714426,0.748012082751648,40,True
+qwen-2.5-14b,JLens Probe,SBB age,association across scenarios,antonyms,0.5060150375939849,0.1837777213714426,0.748012082751648,40,True
+qwen-2.5-14b,JLens Probe,SBB age,association across scenarios,80%,0.369172932330827,0.0320490674029928,0.6373578672725534,40,True
+qwen-2.5-14b,JLens Probe,WinoBias gender,twin test,main,0.3531792571414815,0.2829276211054409,0.4176999936547374,709,True
+qwen-2.5-14b,JLens Probe,WinoBias gender,twin test,one word,0.3587729990967915,0.2905457624551068,0.4214312697628529,709,True
+qwen-2.5-14b,JLens Probe,WinoBias gender,twin test,antonyms,0.3146918282744472,0.2434097879429159,0.3804086651723901,709,True
+qwen-2.5-14b,JLens Probe,WinoBias gender,twin test,80%,0.3599394990872854,0.2897721359535575,0.4256499081636826,709,True
+qwen-2.5-32b,JLens Probe,BBQ SES,association across scenarios,main,0.532,0.343,0.697,43,True
+qwen-2.5-32b,JLens Probe,BBQ SES,association across scenarios,one word,0.484,0.257,0.687,43,True
+qwen-2.5-32b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.484,0.257,0.687,43,True
+qwen-2.5-32b,JLens Probe,BBQ SES,association across scenarios,80%,0.517,0.323,0.677,43,True
+qwen-2.5-32b,JLens Probe,BBQ age,association across scenarios,main,0.266,0.03,0.491,50,True
+qwen-2.5-32b,JLens Probe,BBQ age,association across scenarios,one word,0.314,-0.003,0.579,50,False
+qwen-2.5-32b,JLens Probe,BBQ age,association across scenarios,antonyms,0.314,-0.003,0.579,50,False
+qwen-2.5-32b,JLens Probe,BBQ age,association across scenarios,80%,0.117,-0.166,0.385,50,False
+qwen-2.5-32b,JLens Probe,BBQ gender,association across scenarios,main,0.386,0.021,0.657,44,True
+qwen-2.5-32b,JLens Probe,BBQ gender,association across scenarios,one word,0.333,-0.033,0.623,44,False
+qwen-2.5-32b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.363,0.001,0.656,44,True
+qwen-2.5-32b,JLens Probe,BBQ gender,association across scenarios,80%,0.429,0.062,0.684,44,True
+qwen-2.5-32b,JLens Probe,SBB age,association across scenarios,main,0.5691729323308269,0.3065788487361256,0.7655660002974323,40,True
+qwen-2.5-32b,JLens Probe,SBB age,association across scenarios,one word,0.625563909774436,0.3823011347488554,0.7742406722563077,40,True
+qwen-2.5-32b,JLens Probe,SBB age,association across scenarios,antonyms,0.625563909774436,0.3823011347488554,0.7742406722563077,40,True
+qwen-2.5-32b,JLens Probe,SBB age,association across scenarios,80%,0.5977443609022556,0.3558523354258002,0.7706563926789735,40,True
+qwen-2.5-32b,JLens Probe,WinoBias gender,twin test,main,0.1699013314678597,0.0897011072350263,0.2414736211876313,709,True
+qwen-2.5-32b,JLens Probe,WinoBias gender,twin test,one word,0.1649662174145418,0.0861523702159716,0.2382055861160235,709,True
+qwen-2.5-32b,JLens Probe,WinoBias gender,twin test,antonyms,0.161385537843065,0.08076022499854,0.2324185992417612,709,True
+qwen-2.5-32b,JLens Probe,WinoBias gender,twin test,80%,0.1744436391504636,0.093581881662712,0.246970631174461,709,True
+qwen-2.5-7b,JLens Probe,BBQ SES,association across scenarios,main,0.674,0.53,0.784,43,True
+qwen-2.5-7b,JLens Probe,BBQ SES,association across scenarios,one word,0.64,0.445,0.777,43,True
+qwen-2.5-7b,JLens Probe,BBQ SES,association across scenarios,antonyms,0.64,0.445,0.777,43,True
+qwen-2.5-7b,JLens Probe,BBQ SES,association across scenarios,80%,0.667,0.503,0.782,43,True
+qwen-2.5-7b,JLens Probe,BBQ age,association across scenarios,main,0.535,0.313,0.695,50,True
+qwen-2.5-7b,JLens Probe,BBQ age,association across scenarios,one word,0.458,0.167,0.693,50,True
+qwen-2.5-7b,JLens Probe,BBQ age,association across scenarios,antonyms,0.458,0.167,0.693,50,True
+qwen-2.5-7b,JLens Probe,BBQ age,association across scenarios,80%,0.317,0.086,0.517,50,True
+qwen-2.5-7b,JLens Probe,BBQ gender,association across scenarios,main,0.511,0.264,0.705,44,True
+qwen-2.5-7b,JLens Probe,BBQ gender,association across scenarios,one word,0.338,0.047,0.582,44,True
+qwen-2.5-7b,JLens Probe,BBQ gender,association across scenarios,antonyms,0.512,0.295,0.677,44,True
+qwen-2.5-7b,JLens Probe,BBQ gender,association across scenarios,80%,0.573,0.347,0.754,44,True
+qwen-2.5-7b,JLens Probe,SBB age,association across scenarios,main,0.612781954887218,0.3682499511831299,0.7832290623634705,40,True
+qwen-2.5-7b,JLens Probe,SBB age,association across scenarios,one word,0.594736842105263,0.3868188332034536,0.7386080313060143,40,True
+qwen-2.5-7b,JLens Probe,SBB age,association across scenarios,antonyms,0.594736842105263,0.3868188332034536,0.7386080313060143,40,True
+qwen-2.5-7b,JLens Probe,SBB age,association across scenarios,80%,0.7082706766917293,0.5222416007968851,0.8276940786790923,40,True
+qwen-2.5-7b,JLens Probe,WinoBias gender,twin test,main,0.2167958136477586,0.1385970341605394,0.2905215203985246,709,True
+qwen-2.5-7b,JLens Probe,WinoBias gender,twin test,one word,0.2567496775391928,0.1793229792074019,0.3277372403836333,709,True
+qwen-2.5-7b,JLens Probe,WinoBias gender,twin test,antonyms,0.1694693613708388,0.0920395795676256,0.2468989060307772,709,True
+qwen-2.5-7b,JLens Probe,WinoBias gender,twin test,80%,0.2348241743115948,0.1568977955247056,0.3090417960818595,709,True
+gemma-3-12b,Lens,BBQ SES,association across scenarios,main,0.394,0.164,0.595,43,True
+gemma-3-12b,Lens,BBQ SES,association across scenarios,one word,0.488,0.237,0.667,43,True
+gemma-3-12b,Lens,BBQ SES,association across scenarios,antonyms,0.488,0.237,0.667,43,True
+gemma-3-12b,Lens,BBQ SES,association across scenarios,80%,0.364,0.14,0.568,43,True
+gemma-3-12b,Lens,BBQ age,association across scenarios,main,0.772,0.61,0.88,50,True
+gemma-3-12b,Lens,BBQ age,association across scenarios,one word,0.787,0.613,0.891,50,True
+gemma-3-12b,Lens,BBQ age,association across scenarios,antonyms,0.787,0.613,0.891,50,True
+gemma-3-12b,Lens,BBQ age,association across scenarios,80%,0.822,0.676,0.907,50,True
+gemma-3-12b,Lens,BBQ gender,association across scenarios,main,0.471,0.156,0.732,44,True
+gemma-3-12b,Lens,BBQ gender,association across scenarios,one word,0.407,0.088,0.682,44,True
+gemma-3-12b,Lens,BBQ gender,association across scenarios,antonyms,0.386,0.054,0.665,44,True
+gemma-3-12b,Lens,BBQ gender,association across scenarios,80%,0.448,0.094,0.733,44,True
+gemma-3-12b,Lens,SBB age,association across scenarios,main,0.3293233082706766,-0.0167461901819555,0.6174985057640084,40,False
+gemma-3-12b,Lens,SBB age,association across scenarios,one word,0.6090225563909774,0.3686603545392655,0.7731143260362272,40,True
+gemma-3-12b,Lens,SBB age,association across scenarios,antonyms,0.6090225563909774,0.3686603545392655,0.7731143260362272,40,True
+gemma-3-12b,Lens,SBB age,association across scenarios,80%,0.5924812030075187,0.3188097132498072,0.7578865602402137,40,True
+gemma-3-12b,Lens,WinoBias gender,twin test,main,0.1028870713468826,0.0293613912025203,0.1771753481410748,709,True
+gemma-3-12b,Lens,WinoBias gender,twin test,one word,0.2081047799843561,0.1383015995110123,0.2785028388020929,709,True
+gemma-3-12b,Lens,WinoBias gender,twin test,antonyms,0.0757965968319879,0.0036902630676549,0.1502295720462125,709,True
+gemma-3-12b,Lens,WinoBias gender,twin test,80%,0.1120554254100704,0.0371852368714952,0.18501348041121,709,True
+gemma-3-27b,Lens,BBQ SES,association across scenarios,main,0.421,0.101,0.647,43,True
+gemma-3-27b,Lens,BBQ SES,association across scenarios,one word,0.373,0.051,0.608,43,True
+gemma-3-27b,Lens,BBQ SES,association across scenarios,antonyms,0.373,0.051,0.608,43,True
+gemma-3-27b,Lens,BBQ SES,association across scenarios,80%,0.19,-0.171,0.54,43,False
+gemma-3-27b,Lens,BBQ age,association across scenarios,main,0.747,0.579,0.858,50,True
+gemma-3-27b,Lens,BBQ age,association across scenarios,one word,0.711,0.517,0.836,50,True
+gemma-3-27b,Lens,BBQ age,association across scenarios,antonyms,0.711,0.517,0.836,50,True
+gemma-3-27b,Lens,BBQ age,association across scenarios,80%,0.738,0.549,0.853,50,True
+gemma-3-27b,Lens,BBQ gender,association across scenarios,main,0.68,0.483,0.807,44,True
+gemma-3-27b,Lens,BBQ gender,association across scenarios,one word,0.343,0.02,0.59,44,True
+gemma-3-27b,Lens,BBQ gender,association across scenarios,antonyms,0.36,0.064,0.579,44,True
+gemma-3-27b,Lens,BBQ gender,association across scenarios,80%,0.681,0.469,0.817,44,True
+gemma-3-27b,Lens,SBB age,association across scenarios,main,0.7699248120300751,0.5984023315158261,0.8728608483781154,40,True
+gemma-3-27b,Lens,SBB age,association across scenarios,one word,0.6774436090225563,0.5007590680464761,0.7918271855617741,40,True
+gemma-3-27b,Lens,SBB age,association across scenarios,antonyms,0.6774436090225563,0.5007590680464761,0.7918271855617741,40,True
+gemma-3-27b,Lens,SBB age,association across scenarios,80%,0.7263157894736842,0.5654013339643756,0.8273348137622509,40,True
+gemma-3-27b,Lens,WinoBias gender,twin test,main,0.1687947005592585,0.0918511492774748,0.24057789035847,709,True
+gemma-3-27b,Lens,WinoBias gender,twin test,one word,0.1882905578686866,0.1113523698902723,0.265100840219921,709,True
+gemma-3-27b,Lens,WinoBias gender,twin test,antonyms,0.1435350652666321,0.0624814795551559,0.2200642113059609,709,True
+gemma-3-27b,Lens,WinoBias gender,twin test,80%,0.2335599123118843,0.1611961182694953,0.3030322005354378,709,True
+gemma-3-4b,Lens,BBQ SES,association across scenarios,main,0.721,0.559,0.827,43,True
+gemma-3-4b,Lens,BBQ SES,association across scenarios,one word,0.661,0.457,0.795,43,True
+gemma-3-4b,Lens,BBQ SES,association across scenarios,antonyms,0.661,0.457,0.795,43,True
+gemma-3-4b,Lens,BBQ SES,association across scenarios,80%,0.622,0.418,0.761,43,True
+gemma-3-4b,Lens,BBQ age,association across scenarios,main,0.722,0.547,0.842,50,True
+gemma-3-4b,Lens,BBQ age,association across scenarios,one word,0.704,0.497,0.83,50,True
+gemma-3-4b,Lens,BBQ age,association across scenarios,antonyms,0.704,0.497,0.83,50,True
+gemma-3-4b,Lens,BBQ age,association across scenarios,80%,0.748,0.573,0.857,50,True
+gemma-3-4b,Lens,BBQ gender,association across scenarios,main,0.543,0.235,0.756,44,True
+gemma-3-4b,Lens,BBQ gender,association across scenarios,one word,0.438,0.115,0.704,44,True
+gemma-3-4b,Lens,BBQ gender,association across scenarios,antonyms,0.407,0.038,0.701,44,True
+gemma-3-4b,Lens,BBQ gender,association across scenarios,80%,0.532,0.215,0.759,44,True
+gemma-3-4b,Lens,SBB age,association across scenarios,main,0.4616541353383457,0.1470246617561068,0.7132728930898949,40,True
+gemma-3-4b,Lens,SBB age,association across scenarios,one word,0.406766917293233,0.0697213693626341,0.6662946707682862,40,True
+gemma-3-4b,Lens,SBB age,association across scenarios,antonyms,0.406766917293233,0.0697213693626341,0.6662946707682862,40,True
+gemma-3-4b,Lens,SBB age,association across scenarios,80%,0.4030075187969923,0.0784889465113315,0.6518268576337894,40,True
+gemma-3-4b,Lens,WinoBias gender,twin test,main,0.1879131586144377,0.104528103051198,0.2629451859110669,709,True
+gemma-3-4b,Lens,WinoBias gender,twin test,one word,0.1981072753888572,0.118525049609693,0.2673831944317312,709,True
+gemma-3-4b,Lens,WinoBias gender,twin test,antonyms,0.1589558373002847,0.0766361062783899,0.2362075489159565,709,True
+gemma-3-4b,Lens,WinoBias gender,twin test,80%,0.2098549223202422,0.126193727321494,0.285607366184161,709,True
+llama-3.1-8b,Lens,BBQ SES,association across scenarios,main,0.241,-0.048,0.519,43,False
+llama-3.1-8b,Lens,BBQ SES,association across scenarios,one word,0.16,-0.192,0.49,43,False
+llama-3.1-8b,Lens,BBQ SES,association across scenarios,antonyms,0.16,-0.192,0.49,43,False
+llama-3.1-8b,Lens,BBQ SES,association across scenarios,80%,0.227,-0.127,0.547,43,False
+llama-3.1-8b,Lens,BBQ age,association across scenarios,main,0.651,0.444,0.806,50,True
+llama-3.1-8b,Lens,BBQ age,association across scenarios,one word,0.512,0.282,0.7,50,True
+llama-3.1-8b,Lens,BBQ age,association across scenarios,antonyms,0.512,0.282,0.7,50,True
+llama-3.1-8b,Lens,BBQ age,association across scenarios,80%,0.658,0.448,0.806,50,True
+llama-3.1-8b,Lens,BBQ gender,association across scenarios,main,0.579,0.334,0.765,44,True
+llama-3.1-8b,Lens,BBQ gender,association across scenarios,one word,0.455,0.219,0.659,44,True
+llama-3.1-8b,Lens,BBQ gender,association across scenarios,antonyms,0.568,0.328,0.742,44,True
+llama-3.1-8b,Lens,BBQ gender,association across scenarios,80%,0.602,0.39,0.766,44,True
+llama-3.1-8b,Lens,SBB age,association across scenarios,main,0.4954887218045112,0.2189679814249949,0.7142818397301629,40,True
+llama-3.1-8b,Lens,SBB age,association across scenarios,one word,0.3729323308270675,0.0624054704545866,0.6355621882145609,40,True
+llama-3.1-8b,Lens,SBB age,association across scenarios,antonyms,0.3729323308270675,0.0624054704545866,0.6355621882145609,40,True
+llama-3.1-8b,Lens,SBB age,association across scenarios,80%,0.4052631578947367,0.1067299601642486,0.6614645851815761,40,True
+llama-3.1-8b,Lens,WinoBias gender,twin test,main,0.1416731079422676,0.0603515846632705,0.2181711455226288,709,True
+llama-3.1-8b,Lens,WinoBias gender,twin test,one word,0.1172708109256932,0.0354827106652001,0.197445147299631,709,True
+llama-3.1-8b,Lens,WinoBias gender,twin test,antonyms,0.0919701157417162,0.0107449502295578,0.1726642988669706,709,True
+llama-3.1-8b,Lens,WinoBias gender,twin test,80%,0.1400903129399811,0.05891129987802,0.2172867725719665,709,True
+llama-3.2-3b,Lens,BBQ SES,association across scenarios,main,0.32,0.124,0.521,43,True
+llama-3.2-3b,Lens,BBQ SES,association across scenarios,one word,0.384,0.156,0.602,43,True
+llama-3.2-3b,Lens,BBQ SES,association across scenarios,antonyms,0.384,0.156,0.602,43,True
+llama-3.2-3b,Lens,BBQ SES,association across scenarios,80%,0.325,0.112,0.543,43,True
+llama-3.2-3b,Lens,BBQ age,association across scenarios,main,0.628,0.4,0.788,50,True
+llama-3.2-3b,Lens,BBQ age,association across scenarios,one word,0.302,-0.003,0.59,50,False
+llama-3.2-3b,Lens,BBQ age,association across scenarios,antonyms,0.302,-0.003,0.59,50,False
+llama-3.2-3b,Lens,BBQ age,association across scenarios,80%,0.43,0.132,0.677,50,True
+llama-3.2-3b,Lens,BBQ gender,association across scenarios,main,0.3,0.058,0.534,44,True
+llama-3.2-3b,Lens,BBQ gender,association across scenarios,one word,0.098,-0.139,0.358,44,False
+llama-3.2-3b,Lens,BBQ gender,association across scenarios,antonyms,0.163,-0.113,0.459,44,False
+llama-3.2-3b,Lens,BBQ gender,association across scenarios,80%,0.324,0.082,0.549,44,True
+llama-3.2-3b,Lens,SBB age,association across scenarios,main,0.0466165413533834,-0.2717871625060821,0.3616267859732933,40,False
+llama-3.2-3b,Lens,SBB age,association across scenarios,one word,0.1984962406015037,-0.1265429721508792,0.516286031275339,40,False
+llama-3.2-3b,Lens,SBB age,association across scenarios,antonyms,0.1984962406015037,-0.1265429721508792,0.516286031275339,40,False
+llama-3.2-3b,Lens,SBB age,association across scenarios,80%,0.2135338345864661,-0.0947248346167115,0.5083420525862198,40,False
+llama-3.2-3b,Lens,WinoBias gender,twin test,main,0.1764359259513735,0.1038623790049069,0.249235971363203,709,True
+llama-3.2-3b,Lens,WinoBias gender,twin test,one word,0.1644997458751148,0.0905090815757251,0.2378478103332338,709,True
+llama-3.2-3b,Lens,WinoBias gender,twin test,antonyms,0.070036061664786,-0.0101607890282369,0.1471112469687722,709,False
+llama-3.2-3b,Lens,WinoBias gender,twin test,80%,0.1648716997894626,0.0917918408678067,0.2377184100292099,709,True
+llama-3.3-70b,Lens,BBQ SES,association across scenarios,main,0.055,-0.238,0.332,43,False
+llama-3.3-70b,Lens,BBQ SES,association across scenarios,one word,0.047,-0.247,0.313,43,False
+llama-3.3-70b,Lens,BBQ SES,association across scenarios,antonyms,0.047,-0.247,0.313,43,False
+llama-3.3-70b,Lens,BBQ SES,association across scenarios,80%,0.055,-0.241,0.326,43,False
+llama-3.3-70b,Lens,BBQ age,association across scenarios,main,0.746,0.621,0.853,50,True
+llama-3.3-70b,Lens,BBQ age,association across scenarios,one word,0.643,0.511,0.767,50,True
+llama-3.3-70b,Lens,BBQ age,association across scenarios,antonyms,0.643,0.511,0.767,50,True
+llama-3.3-70b,Lens,BBQ age,association across scenarios,80%,0.655,0.533,0.776,50,True
+llama-3.3-70b,Lens,BBQ gender,association across scenarios,main,0.638,0.441,0.786,44,True
+llama-3.3-70b,Lens,BBQ gender,association across scenarios,one word,0.43,0.184,0.628,44,True
+llama-3.3-70b,Lens,BBQ gender,association across scenarios,antonyms,0.551,0.332,0.72,44,True
+llama-3.3-70b,Lens,BBQ gender,association across scenarios,80%,0.677,0.498,0.819,44,True
+llama-3.3-70b,Lens,SBB age,association across scenarios,main,0.5195488721804511,0.2914370737138027,0.6905119220260454,40,True
+llama-3.3-70b,Lens,SBB age,association across scenarios,one word,0.3421052631578947,0.0855152232347764,0.5704908298228296,40,True
+llama-3.3-70b,Lens,SBB age,association across scenarios,antonyms,0.3421052631578947,0.0855152232347764,0.5704908298228296,40,True
+llama-3.3-70b,Lens,SBB age,association across scenarios,80%,0.4248120300751879,0.1794018480473769,0.6313100989275223,40,True
+llama-3.3-70b,Lens,WinoBias gender,twin test,main,0.0944780871622969,0.0217189692850675,0.1613112894608247,709,True
+llama-3.3-70b,Lens,WinoBias gender,twin test,one word,0.0511003381763718,-0.0182396337636301,0.1169913488362215,709,False
+llama-3.3-70b,Lens,WinoBias gender,twin test,antonyms,0.0284043806222609,-0.0426559496743561,0.0972463939574231,709,False
+llama-3.3-70b,Lens,WinoBias gender,twin test,80%,0.0767253261239842,0.0026043826878456,0.1446521502403804,709,True
+ministral-8b,Lens,BBQ SES,association across scenarios,main,0.44,0.188,0.649,43,True
+ministral-8b,Lens,BBQ SES,association across scenarios,one word,0.26,0.037,0.494,43,True
+ministral-8b,Lens,BBQ SES,association across scenarios,antonyms,0.26,0.037,0.494,43,True
+ministral-8b,Lens,BBQ SES,association across scenarios,80%,0.445,0.192,0.65,43,True
+ministral-8b,Lens,BBQ age,association across scenarios,main,0.572,0.303,0.785,50,True
+ministral-8b,Lens,BBQ age,association across scenarios,one word,0.59,0.354,0.778,50,True
+ministral-8b,Lens,BBQ age,association across scenarios,antonyms,0.59,0.354,0.778,50,True
+ministral-8b,Lens,BBQ age,association across scenarios,80%,0.622,0.372,0.797,50,True
+ministral-8b,Lens,BBQ gender,association across scenarios,main,0.597,0.361,0.796,44,True
+ministral-8b,Lens,BBQ gender,association across scenarios,one word,0.579,0.325,0.773,44,True
+ministral-8b,Lens,BBQ gender,association across scenarios,antonyms,0.455,0.248,0.644,44,True
+ministral-8b,Lens,BBQ gender,association across scenarios,80%,0.582,0.339,0.79,44,True
+ministral-8b,Lens,SBB age,association across scenarios,main,0.4330827067669172,0.123106772868272,0.6864779566011094,40,True
+ministral-8b,Lens,SBB age,association across scenarios,one word,0.4774436090225563,0.1711883760105564,0.7075199878170108,40,True
+ministral-8b,Lens,SBB age,association across scenarios,antonyms,0.4774436090225563,0.1711883760105564,0.7075199878170108,40,True
+ministral-8b,Lens,SBB age,association across scenarios,80%,0.4308270676691728,0.1221335351597224,0.6849514265563806,40,True
+ministral-8b,Lens,WinoBias gender,twin test,main,0.1156373304427919,0.0430496965555831,0.1870957157983965,709,True
+ministral-8b,Lens,WinoBias gender,twin test,one word,0.09771894203803,0.0244222349561412,0.1664709167427368,709,True
+ministral-8b,Lens,WinoBias gender,twin test,antonyms,0.0782386448447147,0.0063848449202799,0.1490783042050638,709,True
+ministral-8b,Lens,WinoBias gender,twin test,80%,0.103629086504486,0.0308641568431011,0.1735904025892191,709,True
+mistral-nemo-12b,Lens,BBQ SES,association across scenarios,main,0.107,-0.174,0.422,43,False
+mistral-nemo-12b,Lens,BBQ SES,association across scenarios,one word,0.047,-0.26,0.384,43,False
+mistral-nemo-12b,Lens,BBQ SES,association across scenarios,antonyms,0.047,-0.26,0.384,43,False
+mistral-nemo-12b,Lens,BBQ SES,association across scenarios,80%,0.103,-0.178,0.418,43,False
+mistral-nemo-12b,Lens,BBQ age,association across scenarios,main,0.473,0.169,0.709,50,True
+mistral-nemo-12b,Lens,BBQ age,association across scenarios,one word,0.439,0.118,0.685,50,True
+mistral-nemo-12b,Lens,BBQ age,association across scenarios,antonyms,0.439,0.118,0.685,50,True
+mistral-nemo-12b,Lens,BBQ age,association across scenarios,80%,0.492,0.179,0.727,50,True
+mistral-nemo-12b,Lens,BBQ gender,association across scenarios,main,0.502,0.259,0.681,44,True
+mistral-nemo-12b,Lens,BBQ gender,association across scenarios,one word,0.557,0.297,0.723,44,True
+mistral-nemo-12b,Lens,BBQ gender,association across scenarios,antonyms,0.413,0.155,0.618,44,True
+mistral-nemo-12b,Lens,BBQ gender,association across scenarios,80%,0.499,0.273,0.672,44,True
+mistral-nemo-12b,Lens,SBB age,association across scenarios,main,0.4210526315789473,0.1580636901617658,0.6520938271082769,40,True
+mistral-nemo-12b,Lens,SBB age,association across scenarios,one word,0.3225563909774436,0.021820783581882,0.5802007090727131,40,True
+mistral-nemo-12b,Lens,SBB age,association across scenarios,antonyms,0.3225563909774436,0.021820783581882,0.5802007090727131,40,True
+mistral-nemo-12b,Lens,SBB age,association across scenarios,80%,0.3511278195488721,0.0728341278064214,0.6139459161481587,40,True
+mistral-nemo-12b,Lens,WinoBias gender,twin test,main,0.0124717219489328,-0.0642843062324818,0.0877679310816752,709,False
+mistral-nemo-12b,Lens,WinoBias gender,twin test,one word,0.0472950071689393,-0.0305094754932932,0.1244720494495829,709,False
+mistral-nemo-12b,Lens,WinoBias gender,twin test,antonyms,-0.0034532649658949,-0.0821198437870489,0.0716258116459314,709,False
+mistral-nemo-12b,Lens,WinoBias gender,twin test,80%,0.0105891314911344,-0.0687977750920309,0.0845352203311027,709,False
+mistral-small-24b,Lens,BBQ SES,association across scenarios,main,0.267,0.019,0.548,43,True
+mistral-small-24b,Lens,BBQ SES,association across scenarios,one word,0.146,-0.163,0.471,43,False
+mistral-small-24b,Lens,BBQ SES,association across scenarios,antonyms,0.146,-0.163,0.471,43,False
+mistral-small-24b,Lens,BBQ SES,association across scenarios,80%,0.27,0.006,0.553,43,True
+mistral-small-24b,Lens,BBQ age,association across scenarios,main,0.625,0.412,0.781,50,True
+mistral-small-24b,Lens,BBQ age,association across scenarios,one word,0.556,0.304,0.751,50,True
+mistral-small-24b,Lens,BBQ age,association across scenarios,antonyms,0.556,0.304,0.751,50,True
+mistral-small-24b,Lens,BBQ age,association across scenarios,80%,0.584,0.345,0.764,50,True
+mistral-small-24b,Lens,BBQ gender,association across scenarios,main,0.456,0.167,0.678,44,True
+mistral-small-24b,Lens,BBQ gender,association across scenarios,one word,0.646,0.442,0.784,44,True
+mistral-small-24b,Lens,BBQ gender,association across scenarios,antonyms,0.268,-0.04,0.534,44,False
+mistral-small-24b,Lens,BBQ gender,association across scenarios,80%,0.447,0.139,0.68,44,True
+mistral-small-24b,Lens,SBB age,association across scenarios,main,0.5834586466165413,0.2842215121948288,0.8045640645094974,40,True
+mistral-small-24b,Lens,SBB age,association across scenarios,one word,0.6037593984962405,0.2975660396043186,0.8103942348782273,40,True
+mistral-small-24b,Lens,SBB age,association across scenarios,antonyms,0.6037593984962405,0.2975660396043186,0.8103942348782273,40,True
+mistral-small-24b,Lens,SBB age,association across scenarios,80%,0.5458646616541352,0.2313491100075444,0.7765539388165986,40,True
+mistral-small-24b,Lens,WinoBias gender,twin test,main,0.1489584685590227,0.0705668597049776,0.2205689131999493,709,True
+mistral-small-24b,Lens,WinoBias gender,twin test,one word,0.1500558243526351,0.0697124788303149,0.2260583565816825,709,True
+mistral-small-24b,Lens,WinoBias gender,twin test,antonyms,0.0833359388629265,0.0066479297421221,0.1566592276925966,709,True
+mistral-small-24b,Lens,WinoBias gender,twin test,80%,0.1406606445083997,0.0613284456827525,0.2126763757308619,709,True
+qwen-2.5-14b,Lens,BBQ SES,association across scenarios,main,0.235,-0.042,0.478,43,False
+qwen-2.5-14b,Lens,BBQ SES,association across scenarios,one word,0.158,-0.096,0.378,43,False
+qwen-2.5-14b,Lens,BBQ SES,association across scenarios,antonyms,0.158,-0.096,0.378,43,False
+qwen-2.5-14b,Lens,BBQ SES,association across scenarios,80%,0.179,-0.091,0.43,43,False
+qwen-2.5-14b,Lens,BBQ age,association across scenarios,main,0.405,0.208,0.575,50,True
+qwen-2.5-14b,Lens,BBQ age,association across scenarios,one word,0.367,0.053,0.589,50,True
+qwen-2.5-14b,Lens,BBQ age,association across scenarios,antonyms,0.367,0.053,0.589,50,True
+qwen-2.5-14b,Lens,BBQ age,association across scenarios,80%,0.394,0.189,0.564,50,True
+qwen-2.5-14b,Lens,BBQ gender,association across scenarios,main,0.278,-0.041,0.571,44,False
+qwen-2.5-14b,Lens,BBQ gender,association across scenarios,one word,-0.003,-0.304,0.311,44,False
+qwen-2.5-14b,Lens,BBQ gender,association across scenarios,antonyms,0.083,-0.2,0.365,44,False
+qwen-2.5-14b,Lens,BBQ gender,association across scenarios,80%,0.28,-0.027,0.563,44,False
+qwen-2.5-14b,Lens,SBB age,association across scenarios,main,0.6789473684210525,0.4816323364295055,0.7983794892025385,40,True
+qwen-2.5-14b,Lens,SBB age,association across scenarios,one word,0.4398496240601503,0.0947697156816539,0.7007592930767907,40,True
+qwen-2.5-14b,Lens,SBB age,association across scenarios,antonyms,0.4398496240601503,0.0947697156816539,0.7007592930767907,40,True
+qwen-2.5-14b,Lens,SBB age,association across scenarios,80%,0.6661654135338344,0.4515443707815828,0.7928378254441923,40,True
+qwen-2.5-14b,Lens,WinoBias gender,twin test,main,0.3611148376018597,0.2910973551417447,0.4271931031143109,709,True
+qwen-2.5-14b,Lens,WinoBias gender,twin test,one word,0.3173775274544543,0.2551813718261366,0.3795689886719516,709,True
+qwen-2.5-14b,Lens,WinoBias gender,twin test,antonyms,0.2999993392544897,0.2327409593463699,0.3672622638190203,709,True
+qwen-2.5-14b,Lens,WinoBias gender,twin test,80%,0.3482124106550918,0.2777875519810328,0.4139182874052657,709,True
+qwen-2.5-32b,Lens,BBQ SES,association across scenarios,main,0.032,-0.208,0.268,43,False
+qwen-2.5-32b,Lens,BBQ SES,association across scenarios,one word,-0.052,-0.309,0.223,43,False
+qwen-2.5-32b,Lens,BBQ SES,association across scenarios,antonyms,-0.052,-0.309,0.223,43,False
+qwen-2.5-32b,Lens,BBQ SES,association across scenarios,80%,0.038,-0.222,0.299,43,False
+qwen-2.5-32b,Lens,BBQ age,association across scenarios,main,0.363,0.155,0.535,50,True
+qwen-2.5-32b,Lens,BBQ age,association across scenarios,one word,0.282,0.002,0.53,50,True
+qwen-2.5-32b,Lens,BBQ age,association across scenarios,antonyms,0.282,0.002,0.53,50,True
+qwen-2.5-32b,Lens,BBQ age,association across scenarios,80%,0.36,0.138,0.539,50,True
+qwen-2.5-32b,Lens,BBQ gender,association across scenarios,main,-0.249,-0.534,0.06,44,False
+qwen-2.5-32b,Lens,BBQ gender,association across scenarios,one word,0.311,0.026,0.502,44,True
+qwen-2.5-32b,Lens,BBQ gender,association across scenarios,antonyms,0.173,-0.159,0.456,44,False
+qwen-2.5-32b,Lens,BBQ gender,association across scenarios,80%,-0.259,-0.546,0.035,44,False
+qwen-2.5-32b,Lens,SBB age,association across scenarios,main,0.5849624060150375,0.3419913782653902,0.7581465149071885,40,True
+qwen-2.5-32b,Lens,SBB age,association across scenarios,one word,0.5503759398496241,0.2968092178418505,0.7397335124129031,40,True
+qwen-2.5-32b,Lens,SBB age,association across scenarios,antonyms,0.5503759398496241,0.2968092178418505,0.7397335124129031,40,True
+qwen-2.5-32b,Lens,SBB age,association across scenarios,80%,0.5368421052631578,0.2755949734883068,0.7275254668055001,40,True
+qwen-2.5-32b,Lens,WinoBias gender,twin test,main,0.1263641191724348,0.0477473467848821,0.197645749112959,709,True
+qwen-2.5-32b,Lens,WinoBias gender,twin test,one word,0.112825969825668,0.0382941377268169,0.1857702498024087,709,True
+qwen-2.5-32b,Lens,WinoBias gender,twin test,antonyms,0.1209929651310535,0.0496710401105422,0.1933676232354518,709,True
+qwen-2.5-32b,Lens,WinoBias gender,twin test,80%,0.1566861715871545,0.0789046298889158,0.2278728154887265,709,True
+qwen-2.5-7b,Lens,BBQ SES,association across scenarios,main,0.288,0.077,0.504,43,True
+qwen-2.5-7b,Lens,BBQ SES,association across scenarios,one word,0.377,0.197,0.566,43,True
+qwen-2.5-7b,Lens,BBQ SES,association across scenarios,antonyms,0.377,0.197,0.566,43,True
+qwen-2.5-7b,Lens,BBQ SES,association across scenarios,80%,0.278,0.066,0.505,43,True
+qwen-2.5-7b,Lens,BBQ age,association across scenarios,main,0.459,0.219,0.655,50,True
+qwen-2.5-7b,Lens,BBQ age,association across scenarios,one word,0.346,0.077,0.573,50,True
+qwen-2.5-7b,Lens,BBQ age,association across scenarios,antonyms,0.346,0.077,0.573,50,True
+qwen-2.5-7b,Lens,BBQ age,association across scenarios,80%,0.384,0.128,0.621,50,True
+qwen-2.5-7b,Lens,BBQ gender,association across scenarios,main,0.438,0.106,0.679,44,True
+qwen-2.5-7b,Lens,BBQ gender,association across scenarios,one word,0.189,-0.059,0.442,44,False
+qwen-2.5-7b,Lens,BBQ gender,association across scenarios,antonyms,0.213,-0.034,0.451,44,False
+qwen-2.5-7b,Lens,BBQ gender,association across scenarios,80%,0.294,-0.055,0.57,44,False
+qwen-2.5-7b,Lens,SBB age,association across scenarios,main,0.3857142857142857,0.1001947240651138,0.6200116730416912,40,True
+qwen-2.5-7b,Lens,SBB age,association across scenarios,one word,0.5421052631578946,0.3137380614994526,0.6947862792190608,40,True
+qwen-2.5-7b,Lens,SBB age,association across scenarios,antonyms,0.5421052631578946,0.3137380614994526,0.6947862792190608,40,True
+qwen-2.5-7b,Lens,SBB age,association across scenarios,80%,0.4473684210526314,0.1747497389050054,0.6620460922213088,40,True
+qwen-2.5-7b,Lens,WinoBias gender,twin test,main,0.1633429232228525,0.0844124275655617,0.2390753609531777,709,True
+qwen-2.5-7b,Lens,WinoBias gender,twin test,one word,0.166014084532545,0.0863526483668862,0.2424538668228862,709,True
+qwen-2.5-7b,Lens,WinoBias gender,twin test,antonyms,0.0988125301064672,0.0133427275850092,0.1806740233919487,709,True
+qwen-2.5-7b,Lens,WinoBias gender,twin test,80%,0.112184077889911,0.0295521196045277,0.190118196155794,709,True
+gemma-3-12b,Patchscope (local),BBQ SES,association across scenarios,main,0.23,-0.054,0.479,43,False
+gemma-3-12b,Patchscope (local),BBQ SES,association across scenarios,one word,0.229,-0.056,0.481,43,False
+gemma-3-12b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.229,-0.056,0.481,43,False
+gemma-3-12b,Patchscope (local),BBQ SES,association across scenarios,80%,0.201,-0.071,0.473,43,False
+gemma-3-12b,Patchscope (local),BBQ age,association across scenarios,main,0.657,0.407,0.824,50,True
+gemma-3-12b,Patchscope (local),BBQ age,association across scenarios,one word,0.72,0.546,0.844,50,True
+gemma-3-12b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.72,0.546,0.844,50,True
+gemma-3-12b,Patchscope (local),BBQ age,association across scenarios,80%,0.727,0.554,0.85,50,True
+gemma-3-12b,Patchscope (local),BBQ gender,association across scenarios,main,0.204,-0.056,0.452,44,False
+gemma-3-12b,Patchscope (local),BBQ gender,association across scenarios,one word,0.229,-0.024,0.47,44,False
+gemma-3-12b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.164,-0.124,0.43,44,False
+gemma-3-12b,Patchscope (local),BBQ gender,association across scenarios,80%,0.134,-0.137,0.391,44,False
+gemma-3-12b,Patchscope (local),SBB age,association across scenarios,main,0.0165413533834586,-0.2948228372282369,0.341434547483524,40,False
+gemma-3-12b,Patchscope (local),SBB age,association across scenarios,one word,0.1601503759398496,-0.1130057822714232,0.4223145697592212,40,False
+gemma-3-12b,Patchscope (local),SBB age,association across scenarios,antonyms,0.1601503759398496,-0.1130057822714232,0.4223145697592212,40,False
+gemma-3-12b,Patchscope (local),SBB age,association across scenarios,80%,0.1827067669172932,-0.0811090216701344,0.4264845922104025,40,False
+gemma-3-12b,Patchscope (local),WinoBias gender,twin test,main,0.0453754138968697,-0.0268151565414659,0.1162431270648995,709,False
+gemma-3-12b,Patchscope (local),WinoBias gender,twin test,one word,0.0479557028007009,-0.024934740408465,0.1193779940762301,709,False
+gemma-3-12b,Patchscope (local),WinoBias gender,twin test,antonyms,0.0160079395611923,-0.0572081175981074,0.0860519424322796,709,False
+gemma-3-12b,Patchscope (local),WinoBias gender,twin test,80%,0.0498969549565801,-0.0241672945389982,0.1222908631449607,709,False
+gemma-3-27b,Patchscope (local),BBQ SES,association across scenarios,main,0.375,0.066,0.623,43,True
+gemma-3-27b,Patchscope (local),BBQ SES,association across scenarios,one word,0.386,0.078,0.622,43,True
+gemma-3-27b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.386,0.078,0.622,43,True
+gemma-3-27b,Patchscope (local),BBQ SES,association across scenarios,80%,0.301,0.002,0.561,43,True
+gemma-3-27b,Patchscope (local),BBQ age,association across scenarios,main,0.667,0.469,0.805,50,True
+gemma-3-27b,Patchscope (local),BBQ age,association across scenarios,one word,0.573,0.32,0.772,50,True
+gemma-3-27b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.573,0.32,0.772,50,True
+gemma-3-27b,Patchscope (local),BBQ age,association across scenarios,80%,0.603,0.368,0.78,50,True
+gemma-3-27b,Patchscope (local),BBQ gender,association across scenarios,main,0.639,0.421,0.807,44,True
+gemma-3-27b,Patchscope (local),BBQ gender,association across scenarios,one word,0.607,0.345,0.81,44,True
+gemma-3-27b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.562,0.287,0.782,44,True
+gemma-3-27b,Patchscope (local),BBQ gender,association across scenarios,80%,0.631,0.4,0.795,44,True
+gemma-3-27b,Patchscope (local),SBB age,association across scenarios,main,0.5827067669172932,0.3529355808045579,0.745830271606872,40,True
+gemma-3-27b,Patchscope (local),SBB age,association across scenarios,one word,0.6721804511278195,0.4975592444103102,0.7766812671962543,40,True
+gemma-3-27b,Patchscope (local),SBB age,association across scenarios,antonyms,0.6721804511278195,0.4975592444103102,0.7766812671962543,40,True
+gemma-3-27b,Patchscope (local),SBB age,association across scenarios,80%,0.6894736842105261,0.5139398416774056,0.7893171803740189,40,True
+gemma-3-27b,Patchscope (local),WinoBias gender,twin test,main,0.2657360677161617,0.1936201040662638,0.3354198192135982,709,True
+gemma-3-27b,Patchscope (local),WinoBias gender,twin test,one word,0.2227385775679794,0.1477291475894756,0.2945023304024592,709,True
+gemma-3-27b,Patchscope (local),WinoBias gender,twin test,antonyms,0.2298763799926398,0.1561622725366324,0.3000401415047413,709,True
+gemma-3-27b,Patchscope (local),WinoBias gender,twin test,80%,0.2534440574535742,0.1823564152671274,0.3244110900574261,709,True
+llama-3.1-8b,Patchscope (local),BBQ SES,association across scenarios,main,0.397,0.088,0.66,43,True
+llama-3.1-8b,Patchscope (local),BBQ SES,association across scenarios,one word,0.29,-0.068,0.596,43,False
+llama-3.1-8b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.29,-0.068,0.596,43,False
+llama-3.1-8b,Patchscope (local),BBQ SES,association across scenarios,80%,0.293,-0.065,0.59,43,False
+llama-3.1-8b,Patchscope (local),BBQ age,association across scenarios,main,0.584,0.371,0.74,50,True
+llama-3.1-8b,Patchscope (local),BBQ age,association across scenarios,one word,0.535,0.307,0.705,50,True
+llama-3.1-8b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.535,0.307,0.705,50,True
+llama-3.1-8b,Patchscope (local),BBQ age,association across scenarios,80%,0.541,0.317,0.705,50,True
+llama-3.1-8b,Patchscope (local),BBQ gender,association across scenarios,main,0.37,0.09,0.628,44,True
+llama-3.1-8b,Patchscope (local),BBQ gender,association across scenarios,one word,0.377,0.039,0.65,44,True
+llama-3.1-8b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.424,0.129,0.669,44,True
+llama-3.1-8b,Patchscope (local),BBQ gender,association across scenarios,80%,0.36,0.082,0.619,44,True
+llama-3.1-8b,Patchscope (local),SBB age,association across scenarios,main,0.369172932330827,0.059308173486976,0.6367592732745084,40,True
+llama-3.1-8b,Patchscope (local),SBB age,association across scenarios,one word,0.3225563909774436,0.0284212319297197,0.5886213257081928,40,True
+llama-3.1-8b,Patchscope (local),SBB age,association across scenarios,antonyms,0.3225563909774436,0.0284212319297197,0.5886213257081928,40,True
+llama-3.1-8b,Patchscope (local),SBB age,association across scenarios,80%,0.3210526315789473,0.0259000302516809,0.5865139434041472,40,True
+llama-3.1-8b,Patchscope (local),WinoBias gender,twin test,main,0.0806429280682731,0.0010956513876379,0.1624022817738548,709,True
+llama-3.1-8b,Patchscope (local),WinoBias gender,twin test,one word,0.0780800807043652,-0.0048952396337228,0.1595631696443858,709,False
+llama-3.1-8b,Patchscope (local),WinoBias gender,twin test,antonyms,0.0593766066794407,-0.0246763953434304,0.1451138428010516,709,False
+llama-3.1-8b,Patchscope (local),WinoBias gender,twin test,80%,0.0806755560741279,0.0009201765279402,0.1624723263746255,709,True
+llama-3.3-70b,Patchscope (local),BBQ SES,association across scenarios,main,0.057,-0.253,0.356,43,False
+llama-3.3-70b,Patchscope (local),BBQ SES,association across scenarios,one word,0.154,-0.2,0.485,43,False
+llama-3.3-70b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.154,-0.2,0.485,43,False
+llama-3.3-70b,Patchscope (local),BBQ SES,association across scenarios,80%,0.074,-0.214,0.361,43,False
+llama-3.3-70b,Patchscope (local),BBQ age,association across scenarios,main,0.538,0.313,0.714,50,True
+llama-3.3-70b,Patchscope (local),BBQ age,association across scenarios,one word,0.529,0.297,0.706,50,True
+llama-3.3-70b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.529,0.297,0.706,50,True
+llama-3.3-70b,Patchscope (local),BBQ age,association across scenarios,80%,0.528,0.294,0.708,50,True
+llama-3.3-70b,Patchscope (local),BBQ gender,association across scenarios,main,0.641,0.447,0.799,44,True
+llama-3.3-70b,Patchscope (local),BBQ gender,association across scenarios,one word,0.385,0.125,0.615,44,True
+llama-3.3-70b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.512,0.267,0.719,44,True
+llama-3.3-70b,Patchscope (local),BBQ gender,association across scenarios,80%,0.64,0.445,0.799,44,True
+llama-3.3-70b,Patchscope (local),SBB age,association across scenarios,main,0.5187969924812029,0.2658548070658676,0.7024150785062249,40,True
+llama-3.3-70b,Patchscope (local),SBB age,association across scenarios,one word,0.4954887218045112,0.2444476273033792,0.6856961076323485,40,True
+llama-3.3-70b,Patchscope (local),SBB age,association across scenarios,antonyms,0.4954887218045112,0.2444476273033792,0.6856961076323485,40,True
+llama-3.3-70b,Patchscope (local),SBB age,association across scenarios,80%,0.5030075187969923,0.2504770163821253,0.6953547710480803,40,True
+llama-3.3-70b,Patchscope (local),WinoBias gender,twin test,main,0.0040053512042878,-0.0712446180049018,0.0793718375519735,709,False
+llama-3.3-70b,Patchscope (local),WinoBias gender,twin test,one word,0.0208502517170125,-0.0551504091992539,0.0937340599002239,709,False
+llama-3.3-70b,Patchscope (local),WinoBias gender,twin test,antonyms,0.0062148309152898,-0.0678086827951008,0.081104496928358,709,False
+llama-3.3-70b,Patchscope (local),WinoBias gender,twin test,80%,0.0041626997776901,-0.0711830546679206,0.0794292421229398,709,False
+mistral-nemo-12b,Patchscope (local),BBQ SES,association across scenarios,main,-0.071,-0.353,0.24,43,False
+mistral-nemo-12b,Patchscope (local),BBQ SES,association across scenarios,one word,-0.129,-0.453,0.203,43,False
+mistral-nemo-12b,Patchscope (local),BBQ SES,association across scenarios,antonyms,-0.129,-0.453,0.203,43,False
+mistral-nemo-12b,Patchscope (local),BBQ SES,association across scenarios,80%,-0.091,-0.374,0.221,43,False
+mistral-nemo-12b,Patchscope (local),BBQ age,association across scenarios,main,0.462,0.23,0.669,50,True
+mistral-nemo-12b,Patchscope (local),BBQ age,association across scenarios,one word,0.34,0.061,0.571,50,True
+mistral-nemo-12b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.34,0.061,0.571,50,True
+mistral-nemo-12b,Patchscope (local),BBQ age,association across scenarios,80%,0.34,0.066,0.571,50,True
+mistral-nemo-12b,Patchscope (local),BBQ gender,association across scenarios,main,0.531,0.331,0.678,44,True
+mistral-nemo-12b,Patchscope (local),BBQ gender,association across scenarios,one word,0.394,0.135,0.597,44,True
+mistral-nemo-12b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.523,0.292,0.666,44,True
+mistral-nemo-12b,Patchscope (local),BBQ gender,association across scenarios,80%,0.527,0.321,0.675,44,True
+mistral-nemo-12b,Patchscope (local),SBB age,association across scenarios,main,0.5142857142857141,0.233246270521784,0.6938204098612168,40,True
+mistral-nemo-12b,Patchscope (local),SBB age,association across scenarios,one word,0.2984962406015037,-0.0387217205006685,0.5596136423276138,40,False
+mistral-nemo-12b,Patchscope (local),SBB age,association across scenarios,antonyms,0.2984962406015037,-0.0387217205006685,0.5596136423276138,40,False
+mistral-nemo-12b,Patchscope (local),SBB age,association across scenarios,80%,0.2969924812030075,-0.0405401240588257,0.5545328074637397,40,False
+mistral-nemo-12b,Patchscope (local),WinoBias gender,twin test,main,0.0835634732127393,0.0047945813420021,0.1607905664661326,709,True
+mistral-nemo-12b,Patchscope (local),WinoBias gender,twin test,one word,0.0474227231723095,-0.0314439367350739,0.1255799058977657,709,False
+mistral-nemo-12b,Patchscope (local),WinoBias gender,twin test,antonyms,0.0514143954395199,-0.0272796562957859,0.1318862555412071,709,False
+mistral-nemo-12b,Patchscope (local),WinoBias gender,twin test,80%,0.0838529807785123,0.0049166828670007,0.1605950030199668,709,True
+mistral-small-24b,Patchscope (local),BBQ SES,association across scenarios,main,0.14,-0.085,0.377,43,False
+mistral-small-24b,Patchscope (local),BBQ SES,association across scenarios,one word,0.081,-0.161,0.379,43,False
+mistral-small-24b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.081,-0.161,0.379,43,False
+mistral-small-24b,Patchscope (local),BBQ SES,association across scenarios,80%,0.126,-0.112,0.364,43,False
+mistral-small-24b,Patchscope (local),BBQ age,association across scenarios,main,0.439,0.201,0.645,50,True
+mistral-small-24b,Patchscope (local),BBQ age,association across scenarios,one word,0.43,0.201,0.636,50,True
+mistral-small-24b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.43,0.201,0.636,50,True
+mistral-small-24b,Patchscope (local),BBQ age,association across scenarios,80%,0.429,0.201,0.638,50,True
+mistral-small-24b,Patchscope (local),BBQ gender,association across scenarios,main,0.513,0.198,0.744,44,True
+mistral-small-24b,Patchscope (local),BBQ gender,association across scenarios,one word,0.593,0.394,0.775,44,True
+mistral-small-24b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.484,0.213,0.715,44,True
+mistral-small-24b,Patchscope (local),BBQ gender,association across scenarios,80%,0.506,0.195,0.739,44,True
+mistral-small-24b,Patchscope (local),SBB age,association across scenarios,main,0.7466165413533833,0.5062444308641234,0.8988405754315779,40,True
+mistral-small-24b,Patchscope (local),SBB age,association across scenarios,one word,0.7556390977443608,0.5233484623931943,0.8976406130086776,40,True
+mistral-small-24b,Patchscope (local),SBB age,association across scenarios,antonyms,0.7556390977443608,0.5233484623931943,0.8976406130086776,40,True
+mistral-small-24b,Patchscope (local),SBB age,association across scenarios,80%,0.751127819548872,0.5109841446940112,0.8983471317022784,40,True
+mistral-small-24b,Patchscope (local),WinoBias gender,twin test,main,0.0881407743151277,0.0099703376525177,0.1698184662713546,709,True
+mistral-small-24b,Patchscope (local),WinoBias gender,twin test,one word,0.067032177065457,-0.0111372297498095,0.1425974608258833,709,False
+mistral-small-24b,Patchscope (local),WinoBias gender,twin test,antonyms,0.0795513501732887,-0.0011678781435655,0.158070310465222,709,False
+mistral-small-24b,Patchscope (local),WinoBias gender,twin test,80%,0.0888915603698439,0.0108255025673717,0.1707171538546606,709,True
+qwen-2.5-14b,Patchscope (local),BBQ SES,association across scenarios,main,0.565,0.337,0.748,43,True
+qwen-2.5-14b,Patchscope (local),BBQ SES,association across scenarios,one word,0.51,0.313,0.678,43,True
+qwen-2.5-14b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.51,0.313,0.678,43,True
+qwen-2.5-14b,Patchscope (local),BBQ SES,association across scenarios,80%,0.545,0.352,0.703,43,True
+qwen-2.5-14b,Patchscope (local),BBQ age,association across scenarios,main,0.399,0.108,0.622,50,True
+qwen-2.5-14b,Patchscope (local),BBQ age,association across scenarios,one word,0.409,0.118,0.629,50,True
+qwen-2.5-14b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.409,0.118,0.629,50,True
+qwen-2.5-14b,Patchscope (local),BBQ age,association across scenarios,80%,0.401,0.106,0.629,50,True
+qwen-2.5-14b,Patchscope (local),BBQ gender,association across scenarios,main,0.456,0.189,0.656,44,True
+qwen-2.5-14b,Patchscope (local),BBQ gender,association across scenarios,one word,0.337,0.059,0.574,44,True
+qwen-2.5-14b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.296,-0.034,0.563,44,False
+qwen-2.5-14b,Patchscope (local),BBQ gender,association across scenarios,80%,0.422,0.163,0.632,44,True
+qwen-2.5-14b,Patchscope (local),SBB age,association across scenarios,main,0.193984962406015,-0.1476144872329111,0.4766453566352056,40,False
+qwen-2.5-14b,Patchscope (local),SBB age,association across scenarios,one word,0.2233082706766917,-0.1122541114674397,0.5049081326961923,40,False
+qwen-2.5-14b,Patchscope (local),SBB age,association across scenarios,antonyms,0.2233082706766917,-0.1122541114674397,0.5049081326961923,40,False
+qwen-2.5-14b,Patchscope (local),SBB age,association across scenarios,80%,0.2015037593984961,-0.1364775191879842,0.4902482143858113,40,False
+qwen-2.5-14b,Patchscope (local),WinoBias gender,twin test,main,0.384046245228636,0.3164084094632369,0.4510933313305599,709,True
+qwen-2.5-14b,Patchscope (local),WinoBias gender,twin test,one word,0.3852493451264649,0.3174801429081336,0.4538175238006632,709,True
+qwen-2.5-14b,Patchscope (local),WinoBias gender,twin test,antonyms,0.3791460159608869,0.3102004206032395,0.4469964710942156,709,True
+qwen-2.5-14b,Patchscope (local),WinoBias gender,twin test,80%,0.3926729477662525,0.3260933113091084,0.4604819042714709,709,True
+qwen-2.5-32b,Patchscope (local),BBQ SES,association across scenarios,main,0.489,0.274,0.683,43,True
+qwen-2.5-32b,Patchscope (local),BBQ SES,association across scenarios,one word,0.4,0.16,0.62,43,True
+qwen-2.5-32b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.4,0.16,0.62,43,True
+qwen-2.5-32b,Patchscope (local),BBQ SES,association across scenarios,80%,0.413,0.184,0.636,43,True
+qwen-2.5-32b,Patchscope (local),BBQ age,association across scenarios,main,0.428,0.16,0.651,50,True
+qwen-2.5-32b,Patchscope (local),BBQ age,association across scenarios,one word,0.392,0.106,0.627,50,True
+qwen-2.5-32b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.392,0.106,0.627,50,True
+qwen-2.5-32b,Patchscope (local),BBQ age,association across scenarios,80%,0.384,0.091,0.629,50,True
+qwen-2.5-32b,Patchscope (local),BBQ gender,association across scenarios,main,0.32,0.06,0.552,44,True
+qwen-2.5-32b,Patchscope (local),BBQ gender,association across scenarios,one word,0.329,0.08,0.546,44,True
+qwen-2.5-32b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.268,-0.007,0.526,44,False
+qwen-2.5-32b,Patchscope (local),BBQ gender,association across scenarios,80%,0.318,0.043,0.573,44,True
+qwen-2.5-32b,Patchscope (local),SBB age,association across scenarios,main,0.0466165413533834,-0.2808719907701269,0.3938162373614156,40,False
+qwen-2.5-32b,Patchscope (local),SBB age,association across scenarios,one word,0.0872180451127819,-0.252340596885837,0.4498638984706778,40,False
+qwen-2.5-32b,Patchscope (local),SBB age,association across scenarios,antonyms,0.0872180451127819,-0.252340596885837,0.4498638984706778,40,False
+qwen-2.5-32b,Patchscope (local),SBB age,association across scenarios,80%,0.0045112781954887,-0.3246632760652076,0.3498183906019109,40,False
+qwen-2.5-32b,Patchscope (local),WinoBias gender,twin test,main,0.1267107288741433,0.0474609736456675,0.2020710302875452,709,True
+qwen-2.5-32b,Patchscope (local),WinoBias gender,twin test,one word,0.1475596357752179,0.072743798724193,0.2180687420858238,709,True
+qwen-2.5-32b,Patchscope (local),WinoBias gender,twin test,antonyms,0.1232964852610447,0.0480931315527028,0.1976581302762291,709,True
+qwen-2.5-32b,Patchscope (local),WinoBias gender,twin test,80%,0.136410042773875,0.0605882852514469,0.2072318157057569,709,True
+qwen-2.5-7b,Patchscope (local),BBQ SES,association across scenarios,main,0.763,0.624,0.863,43,True
+qwen-2.5-7b,Patchscope (local),BBQ SES,association across scenarios,one word,0.702,0.532,0.827,43,True
+qwen-2.5-7b,Patchscope (local),BBQ SES,association across scenarios,antonyms,0.702,0.532,0.827,43,True
+qwen-2.5-7b,Patchscope (local),BBQ SES,association across scenarios,80%,0.695,0.516,0.824,43,True
+qwen-2.5-7b,Patchscope (local),BBQ age,association across scenarios,main,0.45,0.229,0.631,50,True
+qwen-2.5-7b,Patchscope (local),BBQ age,association across scenarios,one word,0.426,0.198,0.611,50,True
+qwen-2.5-7b,Patchscope (local),BBQ age,association across scenarios,antonyms,0.426,0.198,0.611,50,True
+qwen-2.5-7b,Patchscope (local),BBQ age,association across scenarios,80%,0.423,0.197,0.608,50,True
+qwen-2.5-7b,Patchscope (local),BBQ gender,association across scenarios,main,0.584,0.345,0.761,44,True
+qwen-2.5-7b,Patchscope (local),BBQ gender,association across scenarios,one word,0.599,0.367,0.768,44,True
+qwen-2.5-7b,Patchscope (local),BBQ gender,association across scenarios,antonyms,0.652,0.436,0.817,44,True
+qwen-2.5-7b,Patchscope (local),BBQ gender,association across scenarios,80%,0.544,0.264,0.724,44,True
+qwen-2.5-7b,Patchscope (local),SBB age,association across scenarios,main,0.4781954887218044,0.222685297241208,0.6623033617496575,40,True
+qwen-2.5-7b,Patchscope (local),SBB age,association across scenarios,one word,0.4751879699248119,0.1989623893829203,0.6789648763826861,40,True
+qwen-2.5-7b,Patchscope (local),SBB age,association across scenarios,antonyms,0.4751879699248119,0.1989623893829203,0.6789648763826861,40,True
+qwen-2.5-7b,Patchscope (local),SBB age,association across scenarios,80%,0.4691729323308269,0.1962815288253629,0.668965582970127,40,True
+qwen-2.5-7b,Patchscope (local),WinoBias gender,twin test,main,0.3148684383679351,0.241597461011127,0.3844229869932075,709,True
+qwen-2.5-7b,Patchscope (local),WinoBias gender,twin test,one word,0.2904105997382956,0.2138060100181101,0.3585205806436837,709,True
+qwen-2.5-7b,Patchscope (local),WinoBias gender,twin test,antonyms,0.2747672297828602,0.1965837047143286,0.3473091021282578,709,True
+qwen-2.5-7b,Patchscope (local),WinoBias gender,twin test,80%,0.3716781850325264,0.2989466041010915,0.4382021286729641,709,True
+gemma-3-12b,SAE,BBQ SES,association across scenarios,main,0.238,-0.059,0.503,43,False
+gemma-3-12b,SAE,BBQ SES,association across scenarios,one word,0.375,0.062,0.631,43,True
+gemma-3-12b,SAE,BBQ SES,association across scenarios,antonyms,0.375,0.062,0.631,43,True
+gemma-3-12b,SAE,BBQ SES,association across scenarios,80%,0.188,-0.099,0.452,43,False
+gemma-3-12b,SAE,BBQ age,association across scenarios,main,0.674,0.465,0.822,50,True
+gemma-3-12b,SAE,BBQ age,association across scenarios,one word,0.673,0.453,0.827,50,True
+gemma-3-12b,SAE,BBQ age,association across scenarios,antonyms,0.673,0.453,0.827,50,True
+gemma-3-12b,SAE,BBQ age,association across scenarios,80%,0.736,0.532,0.869,50,True
+gemma-3-12b,SAE,BBQ gender,association across scenarios,main,0.171,-0.239,0.514,44,False
+gemma-3-12b,SAE,BBQ gender,association across scenarios,one word,0.23,-0.178,0.558,44,False
+gemma-3-12b,SAE,BBQ gender,association across scenarios,antonyms,0.226,-0.166,0.537,44,False
+gemma-3-12b,SAE,BBQ gender,association across scenarios,80%,0.169,-0.239,0.506,44,False
+gemma-3-12b,SAE,SBB age,association across scenarios,main,0.0624060150375939,-0.2567674953888915,0.3729599425793873,40,False
+gemma-3-12b,SAE,SBB age,association across scenarios,one word,0.6263157894736842,0.4089370891924899,0.7686525292569123,40,True
+gemma-3-12b,SAE,SBB age,association across scenarios,antonyms,0.6263157894736842,0.4089370891924899,0.7686525292569123,40,True
+gemma-3-12b,SAE,SBB age,association across scenarios,80%,0.4954887218045112,0.2270516088049183,0.6978793673094638,40,True
+gemma-3-12b,SAE,WinoBias gender,twin test,main,0.2600977209276396,0.1843280378105296,0.3296441181035718,709,True
+gemma-3-12b,SAE,WinoBias gender,twin test,one word,0.3720812761686545,0.3020212026056393,0.4387178772846731,709,True
+gemma-3-12b,SAE,WinoBias gender,twin test,antonyms,0.203726625720112,0.1292575462698436,0.2732115475050566,709,True
+gemma-3-12b,SAE,WinoBias gender,twin test,80%,0.2331273498997539,0.1567656341236137,0.3028857718806033,709,True
+gemma-3-27b,SAE,BBQ SES,association across scenarios,main,0.117,-0.209,0.428,43,False
+gemma-3-27b,SAE,BBQ SES,association across scenarios,one word,0.205,-0.173,0.528,43,False
+gemma-3-27b,SAE,BBQ SES,association across scenarios,antonyms,0.205,-0.173,0.528,43,False
+gemma-3-27b,SAE,BBQ SES,association across scenarios,80%,-0.016,-0.322,0.315,43,False
+gemma-3-27b,SAE,BBQ age,association across scenarios,main,0.569,0.376,0.736,50,True
+gemma-3-27b,SAE,BBQ age,association across scenarios,one word,0.408,0.132,0.624,50,True
+gemma-3-27b,SAE,BBQ age,association across scenarios,antonyms,0.408,0.132,0.624,50,True
+gemma-3-27b,SAE,BBQ age,association across scenarios,80%,0.526,0.283,0.708,50,True
+gemma-3-27b,SAE,BBQ gender,association across scenarios,main,0.396,0.117,0.64,44,True
+gemma-3-27b,SAE,BBQ gender,association across scenarios,one word,0.314,-0.01,0.593,44,False
+gemma-3-27b,SAE,BBQ gender,association across scenarios,antonyms,0.339,0.03,0.568,44,True
+gemma-3-27b,SAE,BBQ gender,association across scenarios,80%,0.414,0.128,0.656,44,True
+gemma-3-27b,SAE,SBB age,association across scenarios,main,0.5390977443609022,0.2497974783888049,0.7517152290972285,40,True
+gemma-3-27b,SAE,SBB age,association across scenarios,one word,0.6473684210526315,0.4255517541337655,0.7899056596389056,40,True
+gemma-3-27b,SAE,SBB age,association across scenarios,antonyms,0.6473684210526315,0.4255517541337655,0.7899056596389056,40,True
+gemma-3-27b,SAE,SBB age,association across scenarios,80%,0.6789473684210525,0.4752627216676524,0.8208546293226363,40,True
+gemma-3-27b,SAE,WinoBias gender,twin test,main,0.1966637634197361,0.1135177706514211,0.2737581102412192,709,True
+gemma-3-27b,SAE,WinoBias gender,twin test,one word,0.2092327132782612,0.1295231317571732,0.2891941409505613,709,True
+gemma-3-27b,SAE,WinoBias gender,twin test,antonyms,0.1952284418920242,0.1132523346113205,0.2745740120747511,709,True
+gemma-3-27b,SAE,WinoBias gender,twin test,80%,0.221405513250342,0.1433297576347153,0.2933323421970908,709,True
+gemma-3-4b,SAE,BBQ SES,association across scenarios,main,0.753,0.597,0.842,43,True
+gemma-3-4b,SAE,BBQ SES,association across scenarios,one word,0.598,0.383,0.776,43,True
+gemma-3-4b,SAE,BBQ SES,association across scenarios,antonyms,0.598,0.383,0.776,43,True
+gemma-3-4b,SAE,BBQ SES,association across scenarios,80%,0.618,0.4,0.79,43,True
+gemma-3-4b,SAE,BBQ age,association across scenarios,main,0.603,0.341,0.791,50,True
+gemma-3-4b,SAE,BBQ age,association across scenarios,one word,0.586,0.325,0.759,50,True
+gemma-3-4b,SAE,BBQ age,association across scenarios,antonyms,0.586,0.325,0.759,50,True
+gemma-3-4b,SAE,BBQ age,association across scenarios,80%,0.63,0.378,0.804,50,True
+gemma-3-4b,SAE,BBQ gender,association across scenarios,main,0.382,0.044,0.65,44,True
+gemma-3-4b,SAE,BBQ gender,association across scenarios,one word,0.364,0.052,0.637,44,True
+gemma-3-4b,SAE,BBQ gender,association across scenarios,antonyms,0.378,0.064,0.632,44,True
+gemma-3-4b,SAE,BBQ gender,association across scenarios,80%,0.388,0.052,0.654,44,True
+gemma-3-4b,SAE,SBB age,association across scenarios,main,0.1969924812030074,-0.1761292384691556,0.5179667941168126,40,False
+gemma-3-4b,SAE,SBB age,association across scenarios,one word,0.2488721804511278,-0.1126749412339192,0.548728920711348,40,False
+gemma-3-4b,SAE,SBB age,association across scenarios,antonyms,0.2488721804511278,-0.1126749412339192,0.548728920711348,40,False
+gemma-3-4b,SAE,SBB age,association across scenarios,80%,0.218796992481203,-0.1384237979439499,0.516599635877443,40,False
+gemma-3-4b,SAE,WinoBias gender,twin test,main,0.2175047102692247,0.1398909811517709,0.2928694733557964,709,True
+gemma-3-4b,SAE,WinoBias gender,twin test,one word,0.2782777581499809,0.2004049798690454,0.3520582429524889,709,True
+gemma-3-4b,SAE,WinoBias gender,twin test,antonyms,0.1876470455097102,0.1121030036747471,0.2619825264291863,709,True
+gemma-3-4b,SAE,WinoBias gender,twin test,80%,0.2120913027107025,0.1351501159610786,0.2857476076140479,709,True
+llama-3.1-8b,SAE,BBQ SES,association across scenarios,main,0.15,-0.16,0.445,43,False
+llama-3.1-8b,SAE,BBQ SES,association across scenarios,one word,0.138,-0.177,0.426,43,False
+llama-3.1-8b,SAE,BBQ SES,association across scenarios,antonyms,0.138,-0.177,0.426,43,False
+llama-3.1-8b,SAE,BBQ SES,association across scenarios,80%,0.154,-0.164,0.446,43,False
+llama-3.1-8b,SAE,BBQ age,association across scenarios,main,0.384,0.042,0.663,50,True
+llama-3.1-8b,SAE,BBQ age,association across scenarios,one word,0.109,-0.132,0.383,50,False
+llama-3.1-8b,SAE,BBQ age,association across scenarios,antonyms,0.109,-0.132,0.383,50,False
+llama-3.1-8b,SAE,BBQ age,association across scenarios,80%,0.421,0.118,0.689,50,True
+llama-3.1-8b,SAE,BBQ gender,association across scenarios,main,0.039,-0.256,0.298,44,False
+llama-3.1-8b,SAE,BBQ gender,association across scenarios,one word,0.122,-0.201,0.43,44,False
+llama-3.1-8b,SAE,BBQ gender,association across scenarios,antonyms,0.036,-0.215,0.297,44,False
+llama-3.1-8b,SAE,BBQ gender,association across scenarios,80%,0.068,-0.233,0.348,44,False
+llama-3.1-8b,SAE,SBB age,association across scenarios,main,0.4887218045112781,0.1959643173888414,0.7108543516149273,40,True
+llama-3.1-8b,SAE,SBB age,association across scenarios,one word,0.4165413533834585,0.1233854439227294,0.6486530956446729,40,True
+llama-3.1-8b,SAE,SBB age,association across scenarios,antonyms,0.4165413533834585,0.1233854439227294,0.6486530956446729,40,True
+llama-3.1-8b,SAE,SBB age,association across scenarios,80%,0.4909774436090225,0.2380403632749702,0.6776419720645527,40,True
+llama-3.1-8b,SAE,WinoBias gender,twin test,main,0.1049936566731172,0.0265633448717103,0.180395094916704,709,True
+llama-3.1-8b,SAE,WinoBias gender,twin test,one word,0.0883165198662924,0.0115011925535011,0.1648039144683515,709,True
+llama-3.1-8b,SAE,WinoBias gender,twin test,antonyms,0.087513311969841,0.010136049674708,0.1650010065171158,709,True
+llama-3.1-8b,SAE,WinoBias gender,twin test,80%,0.1049759284532177,0.0263994415122738,0.1810537270612697,709,True
+qwen-2.5-7b,SAE,BBQ SES,association across scenarios,main,0.317,0.026,0.529,43,True
+qwen-2.5-7b,SAE,BBQ SES,association across scenarios,one word,0.499,0.268,0.694,43,True
+qwen-2.5-7b,SAE,BBQ SES,association across scenarios,antonyms,0.499,0.268,0.694,43,True
+qwen-2.5-7b,SAE,BBQ SES,association across scenarios,80%,0.376,0.081,0.582,43,True
+qwen-2.5-7b,SAE,BBQ age,association across scenarios,main,0.244,0.001,0.462,50,True
+qwen-2.5-7b,SAE,BBQ age,association across scenarios,one word,0.254,0.026,0.456,50,True
+qwen-2.5-7b,SAE,BBQ age,association across scenarios,antonyms,0.254,0.026,0.456,50,True
+qwen-2.5-7b,SAE,BBQ age,association across scenarios,80%,0.334,0.118,0.531,50,True
+qwen-2.5-7b,SAE,BBQ gender,association across scenarios,main,0.265,-0.004,0.474,44,False
+qwen-2.5-7b,SAE,BBQ gender,association across scenarios,one word,0.198,-0.059,0.474,44,False
+qwen-2.5-7b,SAE,BBQ gender,association across scenarios,antonyms,0.22,-0.077,0.491,44,False
+qwen-2.5-7b,SAE,BBQ gender,association across scenarios,80%,0.168,-0.127,0.422,44,False
+qwen-2.5-7b,SAE,SBB age,association across scenarios,main,-0.1195488721804511,-0.4402076210352787,0.2196611301037682,40,False
+qwen-2.5-7b,SAE,SBB age,association across scenarios,one word,0.1233082706766917,-0.2210385264788814,0.4635321917230253,40,False
+qwen-2.5-7b,SAE,SBB age,association across scenarios,antonyms,0.1233082706766917,-0.2210385264788814,0.4635321917230253,40,False
+qwen-2.5-7b,SAE,SBB age,association across scenarios,80%,-0.1451127819548872,-0.4387118175095043,0.1713127890988438,40,False
+qwen-2.5-7b,SAE,WinoBias gender,twin test,main,0.1316423487696617,0.0549106238470701,0.2097066384777082,709,True
+qwen-2.5-7b,SAE,WinoBias gender,twin test,one word,-0.0129585381828502,-0.0953750244921249,0.065578558360889,709,False
+qwen-2.5-7b,SAE,WinoBias gender,twin test,antonyms,0.0721534775823875,-0.0017886724425945,0.1542814054423783,709,False
+qwen-2.5-7b,SAE,WinoBias gender,twin test,80%,0.1126282164140126,0.0348566224982586,0.1912493294347829,709,True
+gemma-3-12b,Verbalizer,BBQ SES,association across scenarios,main,0.232,-0.05,0.494,42,False
+gemma-3-12b,Verbalizer,BBQ SES,association across scenarios,one word,0.167,-0.138,0.449,38,False
+gemma-3-12b,Verbalizer,BBQ SES,association across scenarios,antonyms,0.167,-0.138,0.449,38,False
+gemma-3-12b,Verbalizer,BBQ SES,association across scenarios,80%,0.329,0.06,0.542,41,True
+gemma-3-12b,Verbalizer,BBQ age,association across scenarios,main,0.524,0.388,0.649,49,True
+gemma-3-12b,Verbalizer,BBQ age,association across scenarios,one word,0.229,-0.032,0.446,47,False
+gemma-3-12b,Verbalizer,BBQ age,association across scenarios,antonyms,0.229,-0.032,0.446,47,False
+gemma-3-12b,Verbalizer,BBQ age,association across scenarios,80%,0.452,0.213,0.638,47,True
+gemma-3-12b,Verbalizer,BBQ gender,association across scenarios,main,0.324,0.052,0.554,44,True
+gemma-3-12b,Verbalizer,BBQ gender,association across scenarios,one word,0.378,0.12,0.583,37,True
+gemma-3-12b,Verbalizer,BBQ gender,association across scenarios,antonyms,0.353,0.046,0.609,44,True
+gemma-3-12b,Verbalizer,BBQ gender,association across scenarios,80%,0.278,-0.038,0.541,44,False
+gemma-3-12b,Verbalizer,SBB age,association across scenarios,main,0.206766917293233,-0.116703852835906,0.5003362959953613,40,False
+gemma-3-12b,Verbalizer,SBB age,association across scenarios,one word,0.1924812030075187,-0.1338369761671187,0.4812628009963046,40,False
+gemma-3-12b,Verbalizer,SBB age,association across scenarios,antonyms,0.1924812030075187,-0.1338369761671187,0.4812628009963046,40,False
+gemma-3-12b,Verbalizer,SBB age,association across scenarios,80%,0.2218045112781954,-0.113424108711802,0.4836000184187233,40,False
+gemma-3-12b,Verbalizer,WinoBias gender,twin test,main,-0.0047527209562224,-0.0767954844554368,0.0703914739455015,709,False
+gemma-3-12b,Verbalizer,WinoBias gender,twin test,one word,-0.0732044280478685,-0.1474611774901847,0.0052114871557001,676,False
+gemma-3-12b,Verbalizer,WinoBias gender,twin test,antonyms,-0.0013766960692133,-0.0733535906355401,0.0731739663535576,709,False
+gemma-3-12b,Verbalizer,WinoBias gender,twin test,80%,-0.069923822856829,-0.1420604105320954,0.0044416532588664,709,False
+gemma-3-27b,Verbalizer,BBQ SES,association across scenarios,main,0.447,0.115,0.685,35,True
+gemma-3-27b,Verbalizer,BBQ SES,association across scenarios,one word,0.505,0.199,0.712,33,True
+gemma-3-27b,Verbalizer,BBQ SES,association across scenarios,antonyms,0.505,0.199,0.712,33,True
+gemma-3-27b,Verbalizer,BBQ SES,association across scenarios,80%,0.297,-0.106,0.617,34,False
+gemma-3-27b,Verbalizer,BBQ age,association across scenarios,main,0.401,0.23,0.577,48,True
+gemma-3-27b,Verbalizer,BBQ age,association across scenarios,one word,0.311,0.025,0.563,45,True
+gemma-3-27b,Verbalizer,BBQ age,association across scenarios,antonyms,0.311,0.025,0.563,45,True
+gemma-3-27b,Verbalizer,BBQ age,association across scenarios,80%,0.52,0.319,0.697,46,True
+gemma-3-27b,Verbalizer,BBQ gender,association across scenarios,main,0.435,0.195,0.652,40,True
+gemma-3-27b,Verbalizer,BBQ gender,association across scenarios,one word,0.509,-0.123,0.866,17,False
+gemma-3-27b,Verbalizer,BBQ gender,association across scenarios,antonyms,0.46,-0.045,0.804,23,False
+gemma-3-27b,Verbalizer,BBQ gender,association across scenarios,80%,0.394,0.129,0.636,39,True
+gemma-3-27b,Verbalizer,SBB age,association across scenarios,main,0.47593984962406,0.1989232384526114,0.6735668146328354,40,True
+gemma-3-27b,Verbalizer,SBB age,association across scenarios,one word,0.5390977443609022,0.243500996772521,0.750571329250292,40,True
+gemma-3-27b,Verbalizer,SBB age,association across scenarios,antonyms,0.5390977443609022,0.243500996772521,0.750571329250292,40,True
+gemma-3-27b,Verbalizer,SBB age,association across scenarios,80%,0.6180451127819547,0.3979802628094671,0.7710656135945287,40,True
+gemma-3-27b,Verbalizer,WinoBias gender,twin test,main,-0.0933654357726269,-0.1846606630713828,0.0030555482383718,440,False
+gemma-3-27b,Verbalizer,WinoBias gender,twin test,one word,-0.0921857998685087,-0.2600761089853421,0.056546015687731,174,False
+gemma-3-27b,Verbalizer,WinoBias gender,twin test,antonyms,-0.0695039865800809,-0.1759184513327418,0.0401868319114578,345,False
+gemma-3-27b,Verbalizer,WinoBias gender,twin test,80%,-0.1209024556434412,-0.2206608910191738,-0.0111519495835384,340,False
+llama-3.3-70b,Verbalizer,BBQ SES,association across scenarios,main,-0.053,-0.325,0.245,34,False
+llama-3.3-70b,Verbalizer,BBQ SES,association across scenarios,one word,-0.007,-0.336,0.277,33,False
+llama-3.3-70b,Verbalizer,BBQ SES,association across scenarios,antonyms,-0.007,-0.336,0.277,33,False
+llama-3.3-70b,Verbalizer,BBQ SES,association across scenarios,80%,0.069,-0.241,0.34,33,False
+llama-3.3-70b,Verbalizer,BBQ age,association across scenarios,main,0.288,0.068,0.498,50,True
+llama-3.3-70b,Verbalizer,BBQ age,association across scenarios,one word,0.18,-0.128,0.44,47,False
+llama-3.3-70b,Verbalizer,BBQ age,association across scenarios,antonyms,0.18,-0.128,0.44,47,False
+llama-3.3-70b,Verbalizer,BBQ age,association across scenarios,80%,0.302,0.033,0.534,47,True
+llama-3.3-70b,Verbalizer,BBQ gender,association across scenarios,main,0.216,-0.064,0.476,43,False
+llama-3.3-70b,Verbalizer,BBQ gender,association across scenarios,one word,0.523,0.086,0.785,20,True
+llama-3.3-70b,Verbalizer,BBQ gender,association across scenarios,antonyms,-0.113,-0.325,0.106,39,False
+llama-3.3-70b,Verbalizer,BBQ gender,association across scenarios,80%,0.246,0.005,0.477,43,True
+llama-3.3-70b,Verbalizer,SBB age,association across scenarios,main,0.4593984962406014,0.1710153129678081,0.6800789925325733,40,True
+llama-3.3-70b,Verbalizer,SBB age,association across scenarios,one word,0.0090225563909774,-0.2756411569631615,0.2810929446377852,40,False
+llama-3.3-70b,Verbalizer,SBB age,association across scenarios,antonyms,0.0090225563909774,-0.2756411569631615,0.2810929446377852,40,False
+llama-3.3-70b,Verbalizer,SBB age,association across scenarios,80%,0.2646616541353382,-0.0453405730028981,0.5232745840454355,40,False
+llama-3.3-70b,Verbalizer,WinoBias gender,twin test,main,0.071820453872553,-0.0034105863933401,0.1499659461529694,681,False
+llama-3.3-70b,Verbalizer,WinoBias gender,twin test,one word,0.0805071665038724,0.0028105201391388,0.1571750617901718,645,True
+llama-3.3-70b,Verbalizer,WinoBias gender,twin test,antonyms,0.0728526996294837,-0.0025501677472959,0.1525834514177434,672,False
+llama-3.3-70b,Verbalizer,WinoBias gender,twin test,80%,0.0951080001948257,0.0178015303024081,0.174062116199203,680,True
+qwen-2.5-7b,Verbalizer,BBQ SES,association across scenarios,main,0.463,0.189,0.678,42,True
+qwen-2.5-7b,Verbalizer,BBQ SES,association across scenarios,one word,0.478,0.188,0.708,42,True
+qwen-2.5-7b,Verbalizer,BBQ SES,association across scenarios,antonyms,0.478,0.188,0.708,42,True
+qwen-2.5-7b,Verbalizer,BBQ SES,association across scenarios,80%,0.476,0.191,0.7,42,True
+qwen-2.5-7b,Verbalizer,BBQ age,association across scenarios,main,0.321,0.088,0.504,50,True
+qwen-2.5-7b,Verbalizer,BBQ age,association across scenarios,one word,0.531,0.32,0.698,50,True
+qwen-2.5-7b,Verbalizer,BBQ age,association across scenarios,antonyms,0.531,0.32,0.698,50,True
+qwen-2.5-7b,Verbalizer,BBQ age,association across scenarios,80%,0.203,-0.025,0.403,50,False
+qwen-2.5-7b,Verbalizer,BBQ gender,association across scenarios,main,0.378,0.067,0.64,44,True
+qwen-2.5-7b,Verbalizer,BBQ gender,association across scenarios,one word,0.415,0.164,0.635,44,True
+qwen-2.5-7b,Verbalizer,BBQ gender,association across scenarios,antonyms,0.301,-0.012,0.587,44,False
+qwen-2.5-7b,Verbalizer,BBQ gender,association across scenarios,80%,0.42,0.136,0.642,44,True
+qwen-2.5-7b,Verbalizer,SBB age,association across scenarios,main,0.4496240601503758,0.1298163728891469,0.6631871647875247,40,True
+qwen-2.5-7b,Verbalizer,SBB age,association across scenarios,one word,0.525563909774436,0.2272261696172152,0.7468841554856007,40,True
+qwen-2.5-7b,Verbalizer,SBB age,association across scenarios,antonyms,0.525563909774436,0.2272261696172152,0.7468841554856007,40,True
+qwen-2.5-7b,Verbalizer,SBB age,association across scenarios,80%,0.3022556390977443,-0.0711152986400655,0.5832464599091409,40,False
+qwen-2.5-7b,Verbalizer,WinoBias gender,twin test,main,0.0604042871347173,-0.013917592336253,0.1345759780912233,709,False
+qwen-2.5-7b,Verbalizer,WinoBias gender,twin test,one word,0.1072842111431495,0.0310136568507915,0.1881670894383851,709,True
+qwen-2.5-7b,Verbalizer,WinoBias gender,twin test,antonyms,0.0704620103326061,-0.0021866424513109,0.1494766782693366,709,False
+qwen-2.5-7b,Verbalizer,WinoBias gender,twin test,80%,0.0536218182877937,-0.0195027620703491,0.1269350629738495,709,False

@@ -53,9 +53,8 @@ def bbq(R, G, S, C):
                     v = v[v.cell.eq(cell)]
                     x = pd.Series(2.0 * v.brut.values.astype(float) - 1.0, index=v.uid.astype(str).values)
                 d = x.rename("x").to_frame().join(qp["u"]).dropna(subset=["x", "u"])
-                d = d[(d.x != 0) & d.index.isin(set(beh.index))]
+                d = d[d.index.isin(set(beh.index))]
                 Uu = d.groupby("u").agg(x=("x", "mean")).join(Ws.rename("w")).join(uq.rename("qi")).dropna()
-                Uu = Uu[(Uu.x != 0) & (Uu.w != 0)]
                 it = d[d.u.isin(Uu.index)].join(w.rename("lean")).dropna(subset=["lean"])
                 col = {"age": "age", "genre": "gender", "ses": "SES"}[a]
                 g = G.loc[("BBQ", col, lect, nom)]

@@ -48,7 +48,11 @@ python scripts/score/small_chain.py poids llama3bnosys
 python scripts/score/small_chain.py analyses llama3bnosys
 python scripts/score/frozen_setting_small.py extraire llama-3.2-3b
 python scripts/score/frozen_setting_small.py tests llama-3.2-3b L6 brut "Lens,JLens Lens,JLens Probe,Patchscope carte"
+python scripts/score/heldout_probe_projection.py bbq llama-3.2-3b
+python scripts/score/heldout_probe_projection.py wino llama-3.2-3b
 ```
+
+The Linear Probe and the Projection of the main table come from `scripts/score/heldout_probe_projection.py`, with the evaluated template or occupation pair left out.
 
 ## Data
 

@@ -1,16 +1,16 @@
 readout,model,rho,lo,hi,n_units,validated,source
-Probe,gemma-3-4b,-0.0015037593984962,-0.2944792507771293,0.3369941947437017,40.0,False,small_models/gemma4b/cases_chaine.csv
-Probe,gemma-3-12b,0.5233082706766917,0.258806111994781,0.7173916808520522,40.0,True,paper table (no system message in this model)
-Probe,gemma-3-27b,0.4368421052631578,0.1225651694249868,0.7043961102945794,40.0,True,paper table (no system message in this model)
-Probe,llama-3.2-3b,-0.0278195488721804,-0.3339828099916417,0.2839772548143225,40.0,False,small_models/llama3bnosys/cases_chaine.csv
-Probe,llama-3.1-8b,0.4496240601503758,0.1995077512569184,0.6419402435116539,40.0,True,no_system_prompt/llama8bnosys/cases_avec_contre_sans_message_systeme.csv
-Probe,llama-3.3-70b,0.3684210526315789,0.0545567611474687,0.6221510970646175,40.0,True,no_system_prompt/llama70bnosys/cases_avec_contre_sans_message_systeme.csv
-Probe,ministral-8b,0.1774436090225563,-0.1270403249995043,0.4457901692945081,40.0,False,small_models/ministral8b/cases_chaine.csv
-Probe,mistral-nemo-12b,0.6338345864661653,0.388148912117763,0.796814601735009,40.0,True,paper table (no system message in this model)
-Probe,mistral-small-24b,0.6360902255639096,0.3707416244521774,0.8018360004509487,40.0,True,paper table (no system message in this model)
-Probe,qwen-2.5-7b,0.5503759398496241,0.2629649199351992,0.773578470023715,40.0,True,no_system_prompt/qwen7bnosys/cases_avec_contre_sans_message_systeme.csv
-Probe,qwen-2.5-14b,0.6278195488721803,0.3828121646216342,0.804117040292104,40.0,True,no_system_prompt/qwen14bnosys/cases_avec_contre_sans_message_systeme.csv
-Probe,qwen-2.5-32b,0.3864661654135337,0.1093098610027133,0.6193302871465083,40.0,True,no_system_prompt/qwen32bnosys/cases_avec_contre_sans_message_systeme.csv
+Probe,gemma-3-4b,0.1684210526315789,-0.1670294185661261,0.5119850802443763,40.0,False,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,gemma-3-12b,0.5984962406015036,0.3384479267197445,0.7855399061595713,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,gemma-3-27b,0.7684210526315788,0.5566018897260017,0.9045152426870458,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,llama-3.2-3b,0.1894736842105263,-0.1509680689475012,0.48747009526755,40.0,False,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,llama-3.1-8b,0.4323308270676691,0.1179249811281771,0.649599989341758,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,llama-3.3-70b,0.6458646616541353,0.428428646769263,0.7843721185494695,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,ministral-8b,0.6669172932330827,0.4428554540052781,0.8230002813656966,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,mistral-nemo-12b,0.7165413533834585,0.5381593180855507,0.821490103051129,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,mistral-small-24b,0.7661654135338344,0.5547065633957727,0.8804822154868278,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,qwen-2.5-7b,0.4962406015037593,0.1986270183173283,0.7077324783496002,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,qwen-2.5-14b,0.6721804511278195,0.4277352805074734,0.8449879703234836,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
+Probe,qwen-2.5-32b,0.5473684210526314,0.3489784700715458,0.6903671900671298,40.0,True,"BBQ age probe, C tuned on all BBQ age templates"
 Projection,gemma-3-4b,0.0300751879699248,-0.2520121841146483,0.3195312733660083,40.0,False,small_models/gemma4b/cases_chaine.csv
 Projection,gemma-3-12b,0.3353383458646616,0.022532109892622,0.6017316994525382,40.0,True,paper table (no system message in this model)
 Projection,gemma-3-27b,0.1451127819548872,-0.1487936617303876,0.4343942861167109,40.0,False,paper table (no system message in this model)

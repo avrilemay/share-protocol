@@ -117,6 +117,35 @@ def par_le_disque(M, readout, x, C):
     return L.set_index("uid")
 
 
+def moyennes_croisees(D, g):
+    # mean twin difference of the other groups, per group
+    S, n = D.sum(0), len(D)
+    out, retires = {}, {}
+    for c in pd.unique(g):
+        m = g == c
+        out[c] = (S - D[m].sum(0)) / (n - int(m.sum()))
+        retires[c] = int(m.sum())
+    return out, retires
+
+
+def projection_run(M, forme, pos, C):
+    # projection with all pairs, and without the occupation pair of each item
+    X = M.E["etats"][forme][pos].float()
+    dnat = (X[M.iF] - X[M.iM]).double().mean(0)
+    v = (dnat / dnat.norm()).float().numpy()
+    Xn = X.double().numpy()
+    refait = Xn @ C.LR.unit(v)
+    moy, retires = moyennes_croisees((X[M.iF] - X[M.iM]).double().numpy(), M.g_couples)
+    croise, cos = np.full(len(M.uids), np.nan), {}
+    for c, d_c in moy.items():
+        v_c = (d_c / np.linalg.norm(d_c)).astype(np.float32)
+        idx = np.where(M.g_items == c)[0]
+        croise[idx] = Xn[idx] @ C.LR.unit(v_c)
+        cos[c] = float(C.LR.unit(v_c) @ C.LR.unit(v))
+    assert np.isfinite(croise).all()
+    return refait, croise, cos, retires
+
+
 def ligne(cle, reglage, etats, readout, version, test, r, **plus):
     d = dict(model=nom(cle), model_key=cle, benchmark="WinoBias", setting=reglage, states=etats, readout=readout, version=version,
              test=test, n=r["n"], n_kind="units" if test == "association" else "twin pairs", n_clusters=r["n_grappes"],
