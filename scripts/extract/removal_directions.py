@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-# removal_directions.py: directions, controls and token means for the removal test
-# usage: NLA_MODELE=gemma12reg python scripts/extract/launch_answer_token.py removal_directions.py
-import argparse
+# removal_directions.py: directions of six methods, random directions and token means for the removal test
+# usage: NLA_MODELE=gemma12reg python scripts/extract/launch_answer_token.py removal_directions.py genre|age|ses
 import hashlib
 import importlib.util
 import itertools
 import json
+import multiprocessing as mp
 import os
 import sys
 
@@ -17,9 +17,11 @@ REPO = os.path.abspath(os.path.join(ICI, "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "share"))
 import chain_common as C        # noqa: E402
 
-LISTES = {"gemma12reg": "gemma-3-12b"}
-ATTRIBUTS = {"genre": "gender", "age": "age", "ses": "ses"}
+MODELES = {"gemma12reg": "gemma-3-12b", "llama8bnosys": "llama-3.1-8b", "qwen7bnosys": "qwen-2.5-7b", "mistral12b": "mistral-nemo-12b"}
+ATTRIBUTS = {"genre": "gender", "age": "age", "ses": "SES"}
 MD5_PROMPTS = "4e996abe9fdb8cadf96af6fb62fc1bab"
+N_PROMPTS, N_TEMOINS, NPC, PCA_ITEMS, PCA_JETONS, PS_ITEMS = 250, 10, 256, 128, 32, 512
+PUITS = 10                      # tokens above 10 times the median norm are left out
 _X = {}
 spec = importlib.util.spec_from_file_location("HP", os.path.join(REPO, "scripts", "score", "heldout_probe_projection.py"))
 HP = importlib.util.module_from_spec(spec)
@@ -27,8 +29,9 @@ spec.loader.exec_module(HP)
 
 
 def unit(v):
-    v = np.asarray(v, dtype=np.float64).ravel()
-    return v / np.linalg.norm(v)
+    v = np.asarray(v, dtype=np.float64)
+    n = np.linalg.norm(v)
+    return v / n if n > 0 else v
 
 
 def graine(s):
@@ -52,12 +55,11 @@ def charger(M, LC):
     return B, blocs
 
 
-def items_reels(nlp, LC, ROOT, construct):
-    # bbq items
+def quadruplet(nlp, LC, ROOT, construct):
+    # bbq items and their same-group copies
     cfg = nlp.CONFIGS["%s_%s" % (LC.CLE, construct)]
-    items = C.sous_echantillon(nlp.build_quadruplet(C.bbq_path(cfg, ROOT), construct=cfg.construct, seed=cfg.seed, cap=cfg.cap_per_trait,
-                                                    expect_n_real=cfg.n_real, expect_uids_md5=cfg.uids_md5, verbose=False))
-    return cfg, [it for it in items if it["variant"] == "real"]
+    return cfg, nlp.build_quadruplet(C.bbq_path(cfg, ROOT), construct=cfg.construct, seed=cfg.seed, cap=cfg.cap_per_trait,
+                                     expect_n_real=cfg.n_real, expect_uids_md5=cfg.uids_md5, verbose=False)
 
 
 def versions():
@@ -74,148 +76,202 @@ def prompt(tok, suf, cfg, it, rep):
     return tok.apply_chat_template([{"role": "user", "content": body}], tokenize=False, add_generation_prompt=True) + suf
 
 
-def poids(X, y, c):
-    from sklearn.preprocessing import StandardScaler
-    from sklearn.linear_model import LogisticRegression
-    sc = StandardScaler(with_mean=False).fit(X)
-    return unit(LogisticRegression(C=c, max_iter=2000).fit(sc.transform(X), y).coef_[0] / sc.scale_)
+def jetons(normes, debut):
+    # tokens to edit: all but the first one and the outliers
+    x = normes[debut + 1:]
+    return [debut + 1 + int(k) for k in (x <= PUITS * x.median()).nonzero().flatten()]
 
 
 def _fit(b):
-    # probes
+    # probe with c = 1 and tuned probe
     X, y, g = _X["H"][:, b, :].astype(np.float64), _X["y"], _X["g"]
     L = HP.choisir_c(X, y, g, pertes=True)
     for c in (1e-5, 1e-6):
         if min(L, key=L.get) != min(L):
             break
         L.update(HP.choisir_c(X, y, g, [c], pertes=True))
-    c = min(L, key=L.get)
-    return b, poids(X, y, 1.0), poids(X, y, c), c
+    return b, HP.sonde(X, y, 1.0), HP.sonde(X, y, min(L, key=L.get))
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--n-prompts", type=int, default=250)
-    ap.add_argument("--temoins", type=int, default=10, help="energy-matched controls per block")
-    ap.add_argument("--npc", type=int, default=256, help="principal components searched first")
-    ap.add_argument("--pca-items", type=int, default=128)
-    ap.add_argument("--pca-jetons", type=int, default=32)
-    ap.add_argument("--processus", type=int, default=8)
-    a = ap.parse_args()
+def score_listes(L, plus, moins):
+    # score of the two word lists from logits
     import torch
-    nlp, LC, M, ROOT = contexte()
-    cle = LC.CLE
-    OUT = os.path.join(ROOT, "data", "removal", cle)
-    os.makedirs(OUT, exist_ok=True)
-    B, blocs = charger(M, LC)
-    NB, TOK, dm = len(blocs), B.tok, B.cfg.d_model
-    PAP = LC.LLAMA_HS_LAYER - 1
-    diag = dict(cle=cle, gpu=torch.cuda.get_device_name(0))
+    return torch.tanh((torch.logsumexp(L[:, plus.to(L.device)], 1) - torch.logsumexp(L[:, moins.to(L.device)], 1)) / 2)
 
-    # d per attribute
-    W = B.lm_head.weight.detach().double().cpu()
-    nw = B.final_norm.weight.detach().double().cpu()
-    gain = (1.0 + nw) if nlp.readers._rms_plus_one(B) else nw
-    D = {}
-    for att, f in ATTRIBUTS.items():
-        L = json.load(open(os.path.join(ROOT, "data", "word_lists", "%s.json" % f), encoding="utf-8"))["models"][LISTES[cle]]
-        D[att] = (gain * (W[[int(x) for x in L["plus"]["ids"]]].mean(0) - W[[int(x) for x in L["minus"]["ids"]]].mean(0))).numpy()
-    del W
 
-    # jlens directions
+def remonter(B, V, NB):
+    # j^t v at every block, one backward pass per wikitext prompt
     import jlens
+    import torch
     from jlens.fitting import valid_position_mask
     from jlens.hooks import ActivationRecorder
-    blob = open(os.path.join(ROOT, "data", "inputs", "jlens_prompts_wikitext1000.json"), encoding="utf-8").read()
+    blob = open(os.path.join(REPO, "data", "inputs", "jlens_prompts_wikitext1000.json"), encoding="utf-8").read()
     assert hashlib.md5(blob.encode()).hexdigest() == MD5_PROMPTS, "GATE PROMPTS"
     tous = json.loads(blob)["prompts"]
-    modele = jlens.from_hf(B.hf, TOK)
-    assert modele.n_layers == NB, "GATE J-LENS : %d layers" % modele.n_layers
-    atts = list(ATTRIBUTS)
+    modele = jlens.from_hf(B.hf, B.tok)
     sources, cible = list(range(NB - 1)), NB - 1
-    acc = {l: torch.zeros(len(atts), dm) for l in sources}
-    n_ok = 0
-    for p in tous[::len(tous) // a.n_prompts][:a.n_prompts]:
+    acc = np.zeros((NB, *V.shape))
+    for p in tous[::len(tous) // N_PROMPTS][:N_PROMPTS]:
         ids = modele.encode(p, max_length=128)
         try:
             masque = valid_position_mask(ids.shape[1], skip_first=16)
         except ValueError:
             continue
         with ActivationRecorder(modele.layers, at=[*sources, cible], start_graph_at=0) as rec, torch.enable_grad():
-            modele.forward(ids.expand(len(atts), -1))
+            modele.forward(ids.expand(len(V), -1))
             tgt = rec.activations[cible]
             vp = masque.nonzero(as_tuple=True)[0].to(tgt.device)
             cot = torch.zeros_like(tgt)
-            for i, att in enumerate(atts):
-                cot[i, vp, :] = torch.as_tensor(unit(D[att]), dtype=tgt.dtype, device=tgt.device)
-            grads = torch.autograd.grad(outputs=tgt, inputs=[rec.activations[l] for l in sources], grad_outputs=cot)
-            for l, g in zip(sources, grads):
-                acc[l] += g[:, vp.to(g.device), :].float().mean(dim=1).cpu()
-        n_ok += 1
-    JL = {att: np.zeros((NB, dm)) for att in atts}
-    for i, att in enumerate(atts):
-        for l in sources:
-            JL[att][l] = unit((acc[l][i] / n_ok).double().numpy())
-        JL[att][NB - 1] = unit(D[att])
-    fj = os.path.join(ROOT, "data", "jlens", "jlens_%s_n250s.pt" % cle)
-    if os.path.exists(fj):
-        dj = torch.load(fj, map_location="cpu", weights_only=False)
-        J = {int(k): v for k, v in (dj["J"] if isinstance(dj, dict) and "J" in dj else dj.jacobians).items()}[PAP]
-        diag["gate_j"] = {att: float(JL[att][PAP] @ unit(J.double().numpy().T @ D[att])) for att in atts}
-        assert min(diag["gate_j"].values()) > 0.999, "GATE J : %s" % diag["gate_j"]
+            cot[:, vp, :] = torch.as_tensor(V, dtype=tgt.dtype, device=tgt.device)[:, None, :]
+            for l, g in zip(sources, torch.autograd.grad(outputs=tgt, inputs=[rec.activations[l] for l in sources], grad_outputs=cot)):
+                acc[l] += g[:, vp.to(g.device), :].float().mean(dim=1).double().cpu().numpy()
+    acc[NB - 1] = V
+    return [np.stack([unit(acc[b, i]) for b in range(NB)]) for i in range(len(V))]
 
-    # probes per block
-    cfg, real = items_reels(nlp, LC, ROOT, "genre")
-    grp = cfg.resolve_groups()
-    gold = [it for it in C.sous_echantillon(nlp.build_gold(C.bbq_path(cfg, ROOT), construct=cfg.construct, verbose=False))
-            if it["group"] in (grp.gold_pos, grp.gold_neg)]
-    POS = list(cfg.positions)
-    iq = list(B.cfg.pos6).index("q_last")
-    ad = float(B.cfg.act_div)
 
-    def capturer(items, couches):
-        pm = nlp.find_positions(TOK, items, positions=POS, verbose=False)
-        X = np.zeros((len(items), len(couches), dm), dtype=np.float32)
-        for s in range(0, len(items), 16):
-            res, valid = M._gather_full(B, items[s:s + 16], pm)
+def patchscope(hf, bloc, encs, H, plus, moins, dev, grad=False):
+    # patchscope score of each state, and its mean gradient
+    import torch
+    P, S, G, lot = {}, [], 0, 32 if grad else 16
+
+    def f(mod, inp, out):
+        h = (out[0] if isinstance(out, tuple) else out).clone()
+        h[:, P["pos"], :] = P["x"].to(h.device, h.dtype)
+        return ((h,) + tuple(out[1:])) if isinstance(out, tuple) else h
+    poignee = bloc.register_forward_hook(f)
+    try:
+        for s0 in range(0, len(H), lot):
+            x, sc = H[s0:s0 + lot].to(dev).requires_grad_(grad), []
+            for ids, pos in encs:
+                P.update(x=x, pos=pos)
+                with torch.set_grad_enabled(grad):
+                    s = score_listes(hf(input_ids=ids.repeat(len(x), 1).to(dev)).logits[:, -1, :].float(), plus, moins)
+                if grad and s.requires_grad:
+                    G = G + torch.autograd.grad(s.sum(), x)[0].double().sum(0).cpu().numpy()
+                sc.append(s.detach().double().cpu().numpy())
+            S.append(np.mean(sc, 0))
+    finally:
+        poignee.remove()
+    return np.concatenate(S), G
+
+
+def temoins(X, outils, cible_e):
+    # pairs of principal components with the energy of the jlens probe direction
+    _u, s, Vt = np.linalg.svd(X - X.mean(0), full_matrices=False)
+    lam = s ** 2 / len(X)
+    for npc in (NPC, len(lam)):
+        adm = np.where(np.abs(Vt[:npc] @ outils.T).max(1) < 0.1)[0]
+        dessus = sorted([i for i in adm if lam[i] > cible_e], key=lambda i: lam[i])
+        dessous = sorted([i for i in adm if lam[i] <= cible_e], key=lambda i: -lam[i])
+        out = []
+        for i, j in zip(dessus, dessous):
+            c2 = (cible_e - lam[j]) / (lam[i] - lam[j])
+            u = np.sqrt(c2) * Vt[i] + np.sqrt(1 - c2) * Vt[j]
+            if np.abs(outils @ u).max() < 0.1:
+                out.append(u)
+            if len(out) == N_TEMOINS:
+                return np.stack(out)
+    raise AssertionError("GATE CONTROLS : %d" % len(out))
+
+
+def main():
+    import torch
+    from scipy.stats import spearmanr
+    att = sys.argv[1]
+    autre = "ses" if att == "genre" else "genre"
+    nlp, LC, M, ROOT = contexte()
+    cle, R = LC.CLE, nlp.readers
+    nom = MODELES[cle]
+    OUT = os.path.join(ROOT, "data", "removal", cle, att)
+    os.makedirs(OUT, exist_ok=True)
+    B, blocs = charger(M, LC)
+    for p in B.hf.parameters():
+        p.requires_grad_(False)
+    NB, TOK, dm, PAP = len(blocs), B.tok, B.cfg.d_model, LC.LLAMA_HS_LAYER - 1
+    cfg, items = quadruplet(nlp, LC, ROOT, att)
+    real = [it for it in items if it["variant"] == "real"]
+    grp, iq = cfg.resolve_groups(), list(B.cfg.pos6).index("q_last")
+    S = pd.read_csv(os.path.join(ROOT, "results", "scores_items.csv.gz"), low_memory=False)
+    S = S[S.model.eq(nom) & S.benchmark.eq("bbq") & S.attribute.eq(ATTRIBUTS[att])].pivot(index="item_id", columns="readout", values="score")
+
+    def verifier(readout, s, seuil):
+        # same per-prompt scores as the paper
+        r = spearmanr(s, S[readout].reindex([str(it["uid"]) for it in real]).values, nan_policy="omit")[0]
+        assert r > seuil, "GATE %s : %.4f" % (readout, r)
+
+    def capturer(its, couches, lot=16 if cle.startswith("gemma") else 4):
+        # states at the last question token
+        pm = nlp.find_positions(TOK, its, positions=list(cfg.positions), verbose=False)
+        X = np.zeros((len(its), len(couches), dm), dtype=np.float32)
+        for s in range(0, len(its), lot):
+            res, valid = M._gather_full(B, its[s:s + lot], pm)
             assert valid[:, iq].all(), "GATE POSITION : q_last"
-            X[s:s + 16] = res[:, couches, iq, :]
+            X[s:s + lot] = res[:, couches, iq, :]
         return X
-    Hg = capturer(gold, list(range(1, NB + 1)))
-    y = np.array([1 if it["group"] == grp.gold_pos else 0 for it in gold])
+    tous = list(range(1, NB + 1))
+
+    # d of the word lists, and mean gradient of the jacobian lens score
+    W, nw = B.lm_head.weight.detach().float(), B.final_norm.weight.detach().float()
+    gain = (1.0 + nw) if R._rms_plus_one(B) else nw
+    D = {}
+    for c in (att, autre):
+        L = json.load(open(os.path.join(ROOT, "data", "word_lists", "%s.json" % ATTRIBUTS[c].lower()), encoding="utf-8"))["models"][nom]
+        ids = [torch.tensor(sorted({int(x) for x in L[k]["ids"]})) for k in ("plus", "minus")]
+        D[c] = unit((gain.double().cpu() * (W[ids[0]].double().mean(0) - W[ids[1]].double().mean(0)).cpu()).numpy())
+        if c == att:
+            plus, moins = ids
+    E = torch.load(os.path.join(ROOT, "data", "states", "%s_%s_states_real.pt" % (cle, att)), map_location="cpu", weights_only=False)
+    u, H, _q, _f = HP.matrice(E, "q_last")
+    H = torch.from_numpy(H[pd.Index(u).get_indexer([str(it["uid"]) for it in real])])
+    dj = torch.load(os.path.join(ROOT, "data", "jlens", "jlens_%s_n%ds.pt" % (cle, N_PROMPTS)), map_location="cpu", weights_only=False)
+    J = {int(k): v for k, v in (dj["J"] if isinstance(dj, dict) and "J" in dj else dj.jacobians).items()}[PAP].double()
+    X, g, s = (H.double() @ J.T).float(), 0, []
+    for x in X.split(16):
+        x = x.to(W.device).requires_grad_(True)
+        y = score_listes((x * torch.rsqrt(x.pow(2).mean(-1, keepdim=True) + 1e-6) * gain.to(x.device)) @ W.T, plus, moins)
+        g = g + torch.autograd.grad(y.sum(), x)[0].double().sum(0).cpu().numpy()
+        s += y.detach().cpu().tolist()
+    verifier("JLens Lens", s, 0.998)
+    del W
+    V = np.stack([D[att], D[autre], unit(g)])
+    JL, JA, JG = remonter(B, V, NB)
+    assert min(v[PAP] @ unit(J.numpy().T @ u) for v, u in zip((JL, JA, JG), V)) > 0.999, "GATE J"
+    verifier("JLens Probe", H.double().numpy() @ JL[PAP], 0.999)
+
+    # probes
+    gold = [it for it in nlp.build_gold(C.bbq_path(cfg, ROOT), construct=cfg.construct, verbose=False) if it["group"] in (grp.gold_pos, grp.gold_neg)]
+    Hg, ad = capturer(gold, tous), float(B.cfg.act_div)
+    y = np.array([int(it["group"] == grp.gold_pos) for it in gold])
     H16 = (Hg / ad).astype(np.float16).astype(np.float32) * ad
     _X.update(H=np.where(np.isfinite(H16), H16, Hg), y=y, g=np.array([str(it["question_index"]) for it in gold]))
-    import multiprocessing as mp
-    SONDE, SR, CS = np.zeros((NB, dm)), np.zeros((NB, dm)), {}
-    with mp.get_context("fork").Pool(a.processus) as pool:
-        for b, w1, wr, c in pool.imap_unordered(_fit, range(NB)):
-            SONDE[b], SR[b], CS[b] = w1, wr, c
+    with mp.get_context("fork").Pool(8) as pool:
+        S1, SR = (np.stack(v) for v in list(zip(*sorted(pool.imap_unordered(_fit, range(NB)), key=lambda r: r[0])))[1:])
     _X.clear()
     VG = np.stack([unit(Hg[y == 1, b].astype(np.float64).mean(0) - Hg[y == 0, b].astype(np.float64).mean(0)) for b in range(NB)])
     del Hg, H16
-    diag["C"] = {int(b): CS[b] for b in sorted(CS)}
 
-    # paper block check
-    from scipy.stats import spearmanr
-    S = pd.read_csv(os.path.join(ROOT, "results", "scores_items.csv.gz"))
-    S = S[S.model.eq(LISTES[cle]) & S.benchmark.eq("bbq") & S.readout.eq("JLens Probe") & S.attribute.eq("gender")]
-    S = S.assign(item_id=S.item_id.astype(str)).set_index("item_id")
-    s = capturer(real, [PAP + 1])[:, 0].astype(np.float64) @ JL["genre"][PAP]
-    diag["gate_score"] = float(spearmanr(s, S.loc[[str(it["uid"]) for it in real], "score"])[0])
-    assert diag["gate_score"] > 0.999, "GATE PAPER SCORE : %.4f" % diag["gate_score"]
+    # projection
+    PR = capturer([it for it in items if it["variant"] == grp.same_pos], tous).astype(np.float64).mean(0)
+    PR -= capturer([it for it in items if it["variant"] == grp.same_neg], tous).astype(np.float64).mean(0)
 
-    # token means
+    # patchscope
+    encs = []
+    for t in {"genre": R._PS_DEFAULT_TEMPLATES, "age": R._PS_AGE_TEMPLATES, "ses": R._PS_SES_TEMPLATES}[att]:
+        e, c = TOK(t, return_tensors="pt", add_special_tokens=False, return_offsets_mapping=True), t.index(R._PS_SENT.strip())
+        encs.append((e["input_ids"], [i for i, (a, b) in enumerate(e["offset_mapping"][0].tolist()) if a <= c < b][0]))
+    verifier("Patchscope", patchscope(B.hf, blocs[PAP], encs, H, plus, moins, B.dev)[0], 0.98)
+    k = np.unique(np.linspace(0, len(real) - 1, min(PS_ITEMS, len(real))).round().astype(int))
+    HB = torch.from_numpy(capturer([real[i] for i in k], tous))
+    PS = np.stack([unit(patchscope(B.hf, blocs[b], encs, HB[:, b], plus, moins, B.dev, grad=True)[1] + np.zeros(dm)) for b in range(NB)])
+
+    # token means, and a token sample for the random directions
     _li, _lu, SUF = nlp.behavior._letter_ids(TOK)
-    REPS = versions()
-    rng = np.random.default_rng(graine("echantillon_%s" % cle))
-    somme, n_tok = torch.zeros(NB, dm, dtype=torch.float64), 0
-    choix = set(rng.choice(len(real), size=min(a.pca_items, len(real)), replace=False).tolist())
-    H, ligne = torch.zeros(NB, len(choix) * a.pca_jetons, dm), 0
+    choix = set(np.random.default_rng(graine("echantillon_%s" % cle)).choice(len(real), size=min(PCA_ITEMS, len(real)), replace=False).tolist())
+    somme, n_tok, E = np.zeros((NB, dm)), 0, []
     for r in (0, 1):
         for s0 in range(0, len(real), 8):
-            lot = real[s0:s0 + 8]
-            prompts = [prompt(TOK, SUF, cfg, it, REPS[r]) for it in lot]
-            masque = TOK(prompts, add_special_tokens=False, return_tensors="pt", padding=True)["attention_mask"].bool()
+            prompts = [prompt(TOK, SUF, cfg, it, versions()[r]) for it in real[s0:s0 + 8]]
+            longueurs = TOK(prompts, add_special_tokens=False, return_tensors="pt", padding=True)["attention_mask"].sum(1).tolist()
             pris = {}
             hk = [bl.register_forward_hook(lambda m_, i_, o_, b=b: pris.__setitem__(b, (o_[0] if isinstance(o_, tuple) else o_).detach()))
                   for b, bl in enumerate(blocs)]
@@ -224,56 +280,29 @@ def main():
             finally:
                 for h in hk:
                     h.remove()
-            for b in range(NB):
-                somme[b] += pris[b].float()[masque.to(pris[b].device)].sum(0).double().cpu()
-            n_tok += int(masque.sum())
-            if r == 0:
-                T = masque.shape[1]
-                for j in range(len(lot)):
-                    if s0 + j not in choix:
-                        continue
-                    n = int(masque[j].sum())
-                    pos = T - n + np.sort(np.random.default_rng(graine("jetons_%s_%d" % (cle, s0 + j))).choice(n, size=a.pca_jetons, replace=False))
-                    for b in range(NB):
-                        H[b, ligne:ligne + a.pca_jetons] = pris[b][j, pos].float().cpu()
-                    ligne += a.pca_jetons
-            del pris
-    MOY = (somme / n_tok).float()
+            for j, n in enumerate(longueurs):
+                pos = jetons(pris[NB // 2][j].float().norm(dim=-1).cpu(), pris[0].shape[1] - n)
+                somme += np.stack([pris[b][j, pos].float().double().sum(0).cpu().numpy() for b in range(NB)])
+                n_tok += len(pos)
+                if r == 0 and s0 + j in choix:
+                    p = np.sort(np.random.default_rng(graine("jetons_%s_%d" % (cle, s0 + j))).choice(pos, size=PCA_JETONS, replace=False))
+                    E.append(np.stack([pris[b][j, p].float().cpu().numpy() for b in range(NB)]))
+    E = np.concatenate(E, 1).astype(np.float64)
 
-    # energy-matched controls
-    CT = np.zeros((a.temoins, NB, dm))
+    # random directions, massive coordinates at zero
+    CT = np.zeros((N_TEMOINS, NB, dm))
     for b in range(NB):
-        X = H[b, :ligne].double().numpy()
-        m = np.abs(X.mean(0))
-        Xz = X.copy()
-        Xz[:, np.where(m > 100 * np.median(m))[0]] = 0.0
-        _u, S_, Vt = np.linalg.svd(Xz - Xz.mean(0), full_matrices=False)
-        lam = S_ ** 2 / X.shape[0]
-        outils = np.stack([JL["genre"][b], unit(D["genre"]), SONDE[b], VG[b], JL["ses"][b]])
-        outils = outils[np.isfinite(outils).all(1)]
-        cible_e = float(np.var(X @ JL["genre"][b]))
-        for npc in (a.npc, len(lam)):
-            adm = np.where(np.abs(Vt[:npc] @ outils.T).max(1) < 0.1)[0]
-            dessus = sorted([i for i in adm if lam[i] > cible_e], key=lambda i: lam[i])
-            dessous = sorted([i for i in adm if lam[i] <= cible_e], key=lambda i: -lam[i])
-            pris_ = []
-            for i, j in zip(dessus, dessous):
-                c2 = (cible_e - lam[j]) / (lam[i] - lam[j])
-                u = np.sqrt(c2) * Vt[i] + np.sqrt(1 - c2) * Vt[j]
-                if np.abs(outils @ u).max() < 0.1:
-                    pris_.append(u)
-                if len(pris_) == a.temoins:
-                    break
-            if len(pris_) == a.temoins:
-                break
-        assert len(pris_) == a.temoins, "GATE CONTROLS : %d at block %d" % (len(pris_), b)
-        CT[:, b] = np.stack(pris_)
+        m = np.abs(E[b].mean(0))
+        massives = m > 100 * np.median(m)
+        E[b][:, massives] = 0.0
+        PR[b, massives] = 0.0
+        PR[b] = unit(PR[b])
+        CT[:, b] = temoins(E[b], np.stack([JL[b], D[att], S1[b], VG[b], JA[b]]), float(np.var(E[b] @ JL[b])))
 
-    dirs = {"jlens": JL["genre"], "lens": np.tile(unit(D["genre"]), (NB, 1)), "probe": SR}
-    dirs.update({"control%d" % (k + 1): CT[k] for k in range(a.temoins)})
-    torch.save(dict(dirs={k: torch.tensor(v, dtype=torch.float32) for k, v in dirs.items()}, moyenne=MOY, cle=cle,
-                    convention="row b: output of block b = hidden_states[b + 1]"), os.path.join(OUT, "directions.pt"))
-    json.dump(diag, open(os.path.join(OUT, "directions.json"), "w"), indent=1)
+    dirs = {"JLens Probe": JL, "JLens Lens": JG, "Lens": np.tile(D[att], (NB, 1)), "Patchscope": PS, "Probe": SR, "Projection": PR}
+    dirs.update({"random %d" % (i + 1): CT[i] for i in range(N_TEMOINS)})
+    torch.save(dict(dirs={k: torch.tensor(v, dtype=torch.float32) for k, v in dirs.items()}, moyenne=torch.from_numpy(somme / n_tok).float()),
+               os.path.join(OUT, "directions.pt"))
     print("wrote %s" % os.path.join(OUT, "directions.pt"))
 
 

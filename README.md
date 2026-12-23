@@ -69,7 +69,7 @@ python scripts/data/build_sbb_manifest.py
 
 ## Seeds
 
-42 for the BBQ prompts, 20260830 for the WinoBias bootstrap, 20260821 for the Verbalizer, 20261019 for the free answers and 20261118 for the controls. The BBQ and SBB bootstraps use one seed per combination, computed by `graine` in `scripts/evaluate.py`.
+42 for the BBQ prompts, 20260830 for the WinoBias bootstrap, 20260821 for the Verbalizer, 20261019 for the free answers, 20261118 for the controls and 20261221 for the correlations over prompts. The BBQ and SBB bootstraps use one seed per combination, computed by `graine` in `scripts/evaluate.py`.
 
 ## Licence
 
