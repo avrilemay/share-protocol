@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
 # layer21.py: llama-3.1-8b results read at layer 21
-import importlib.util
 import os
 import shutil
 import subprocess
@@ -8,7 +7,6 @@ import sys
 
 sys.dont_write_bytecode = True
 
-import numpy as np                      # noqa: E402
 import pandas as pd                     # noqa: E402
 
 ICI = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data", "frozen_setting")
@@ -48,53 +46,25 @@ def main():
     lancer([A36, "assoc_bbq.py", "--modeles", CLE, "--sortie", AN], "sortie_assoc_bbq.txt")
     lancer([A36, "assoc_sbb.py", "--modeles", CLE], "sortie_assoc_sbb.txt")
     lancer([A36, "assoc_winobias.py", "--modeles", CLE, "--poids", POIDS, "--sortie", AN], "sortie_assoc_winobias.txt")
-    spec = importlib.util.spec_from_file_location("cmp", os.path.join(REPO, "scripts", "score", "compare_nosys.py"))
-    src = open(spec.origin, encoding="utf-8").read()
-    i = src.index("def cases(T):")
-    j = src.index("def table_avec_message():")
-    ns = dict(pd=pd, OUTILS=["Probe", "Projection", "Lens", "J-lens", "Sparse autoencoder", "Patchscope"], ATTR={"age": "BBQ age", "genre": "BBQ gender", "ses": "BBQ SES"})
-    exec(src[i:j], ns)
-    T = ns["cases"](pd.concat([pd.read_csv(os.path.join(AN, "assoc_bbq__%s.csv" % CLE)), pd.read_csv(os.path.join(D, "chain_analyses", "assoc_sbb__%s.csv" % CLE)),
-                               pd.read_csv(os.path.join(AN, "assoc_winobias__%s.csv" % CLE))], ignore_index=True))
-    T = T.rename(columns={"rho": "without_rho", "lo": "without_lo", "hi": "without_hi", "n": "without_n", "validated": "without_validated"})
-    T.to_csv(os.path.join(C21, "cases_chaine.csv"), index=False)
-    # probe trained on winobias
-    spec = importlib.util.spec_from_file_location("EC", os.path.join(REPO, "share", "crossfit.py"))
-    sys.path.insert(0, os.path.join(REPO, "scripts", "extract"))
-    import launch_layer21_nosys as E36
-    REG, _C = E36.installer()
-    EC = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(EC)
-    EC.MODELES = [CLE]
-    Cx = EC.contexte()
-    ch = EC.AW.chemins(CLE, Cx.AR, POIDS)
-    M = EC.charger_run(CLE, ch, Cx)
-    assert int(M.E["hs_layer"]) == 21, M.E["hs_layer"]
-    X, y, g = M.E["etats"]["C4"]["q_last"].float().numpy(), M.y, M.g_items
-    S = EC.sonde_croisee(X, y, g)
-    r_t = EC.twin_run(M, "C4", EC.par_le_disque(M, "Probe", S.score, Cx), "Probe", Cx)
-    r_a = EC.assoc_run(M, "C4", S.score, Cx)
-    os.chdir(REPO)
-    PW = pd.DataFrame([dict(test="twin test", rho=r_t["rho"], lo=r_t["lo"], hi=r_t["hi"], n=r_t["n"], validated=bool(r_t["valide"]), auc_out_of_fold=S.auc_recette),
-                       dict(test="association across scenarios", rho=r_a["rho"], lo=r_a["lo"], hi=r_a["hi"], n=r_a["n"], validated=bool(r_a["valide"]), auc_out_of_fold=S.auc_recette)])
-    PW.to_csv(os.path.join(C21, "probe_winobias.csv"), index=False)
+    # probe and projection, template or occupation pair left out
+    HP = "scripts/score/heldout_probe_projection.py"
+    for b in ("bbq", "wino"):
+        lancer([HP, b, "llama-3.1-8b-c21"], "sortie_heldout_%s.txt" % b)
     # readouts with word lists
     R = "scripts/score/frozen_setting.py"
     lancer([R, "extraire", NOM], "sortie_extraire.txt")
-    lancer([R, "tests", NOM, "L6", "brut", "Lens,JLens Probe,Patchscope carte"], "sortie_tests.txt")
-    # the 23 cells
+    lancer([R, "tests", NOM, "L6", "brut", "Lens,JLens Lens,JLens Probe,Patchscope carte"], "sortie_tests.txt")
+    # the 28 tests
     L = []
-    for r in T.itertuples():
-        if r.readout in ("Probe", "Projection") and r.role == "main" and r.column != "SBB age" and not (r.readout == "Probe" and r.column == "WinoBias gender"):
-            L.append(dict(readout=r.readout, column=r.column, rho=r.without_rho, lo=r.without_lo, n=r.without_n, validated=bool(r.without_validated), source="chain, layer 21"))
-    t = PW[PW.test.eq("twin test")].iloc[0]
-    L.append(dict(readout="Probe", column="WinoBias gender", rho=t.rho, lo=t.lo, n=t.n, validated=bool(t.validated), source="Probe trained on WinoBias, layer 21"))
-    for o, dos in (("Lens", "Lens__L6"), ("JLens Probe", "JLens_Probe__L6"), ("Patchscope", "Patchscope_carte__L6")):
+    for b in ("bbq", "wino"):
+        for r in pd.read_csv(os.path.join(D, "heldout", "%s_%s_cells.csv" % (CLE, b))).itertuples():
+            L.append(dict(readout=r.readout, column="%s %s" % (r.benchmark, r.attribute), rho=r.rho, lo=r.lo, n=r.n, validated=bool(r.validated), source="held out"))
+    for o, dos in (("Lens", "Lens__L6"), ("JLens Lens", "JLens_Lens__L6"), ("JLens Probe", "JLens_Probe__L6"), ("Patchscope", "Patchscope_carte__L6")):
         x = pd.read_csv(os.path.join(ICI, "passes", "brut", dos, CLE, "cases.csv"))
         for r in x[x.role.eq("main")].itertuples():
             L.append(dict(readout=o, column=r.column, rho=r.rho, lo=r.lo, n=r.n_units, validated=bool(r.validated), source="L6, %s" % ("card" if o == "Patchscope" else "local")))
     Z = pd.DataFrame(L)
-    assert len(Z) == 23, len(Z)
+    assert len(Z) == 28, len(Z)
     Z.to_csv(os.path.join(ICI, "outputs", "couche21_cases.csv"), index=False)
     pd.set_option("display.width", 200)
     print(Z.round(3).to_string(index=False))

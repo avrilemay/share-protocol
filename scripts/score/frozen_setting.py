@@ -34,8 +34,7 @@ REGLAGE = {
 # llama-3.1-8b at layer 21, outside the main table
 COUCHE21 = {"llama-3.1-8b (layer 21)": dict(cle="llama8bc21nosys", tok="llama8b", prefixe="llama8bc21nosys", publie=False,
                                              poids=os.path.join(D, "no_system_prompt", "llama8bnosys", "poids", "llama8bnosys_unembed.pt"),
-                                             jlens=os.path.join(D, "jlens", "jlens_llama8bc21_n250s.pt"), analyse=os.path.join(ICI, "layer21", "analyse"),
-                                             cases_chaine=os.path.join(ICI, "layer21", "cases_chaine.csv"))}
+                                             jlens=os.path.join(D, "jlens", "jlens_llama8bc21_n250s.pt"), analyse=os.path.join(ICI, "layer21", "analyse"))}
 REGLAGE_ETENDU = dict(REGLAGE, **COUCHE21)
 SAE = ["gemma-3-12b", "gemma-3-27b", "llama-3.1-8b", "qwen-2.5-7b"]
 VERB = ["gemma-3-12b", "gemma-3-27b", "llama-3.3-70b", "qwen-2.5-7b"]

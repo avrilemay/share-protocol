@@ -21,7 +21,8 @@ MODELES = {"gemma-3-4b": ("gemma4b", "extract/launch_gemma.py"), "gemma-3-12b": 
            "llama-3.3-70b": ("llama70bnosys", "extract/launch_nosys70b.py"), "ministral-8b": ("ministral8b", "extract/launch_small.py"),
            "mistral-nemo-12b": ("mistral12b", None), "mistral-small-24b": ("mistral24b", None),
            "qwen-2.5-7b": ("qwen7bnosys", "extract/launch_nosys.py"), "qwen-2.5-14b": ("qwen14bnosys", "extract/launch_nosys.py"),
-           "qwen-2.5-32b": ("qwen32bnosys", "extract/launch_nosys.py")}
+           "qwen-2.5-32b": ("qwen32bnosys", "extract/launch_nosys.py"),
+           "llama-3.1-8b-c21": ("llama8bc21nosys", "extract/launch_layer21_nosys.py")}
 ATTR = {"age": "age", "genre": "gender", "ses": "SES"}
 READERS = {"Probe": "Sonde h.w", "Projection": "Projection v_same"}
 GRILLE = [10.0 ** k for k in range(-4, 3)]
