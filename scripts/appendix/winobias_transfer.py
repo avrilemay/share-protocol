@@ -36,6 +36,17 @@ def ecrire(T, nom):
     print("ecrit B/%s (%d lignes)" % (nom, len(T)), flush=True)
 
 
+def centrer(G):
+    # centred probe and projection on bbq
+    C = pd.read_csv(os.path.join(os.path.dirname(D), "results", "cells.csv")).set_index(["model", "column", "readout"])
+    m = G.role.eq("main") & G.readout.isin(["Probe", "Projection"]) & G.column.str.startswith("BBQ")
+    c = C.loc[list(zip(G.model[m], G.column[m], G.readout[m]))]
+    for a, b in (("rho", "rho"), ("lo", "lo"), ("hi", "hi"), ("n_units", "n"), ("validated", "validated")):
+        G.loc[m, a] = c[b].values
+    G.loc[m, "source"] = "results/cells.csv"
+    return G
+
+
 def table11():
     RP = charger("reglage_petits", os.path.join(os.path.dirname(D), "scripts", "score", "frozen_setting_small.py"))
     RG = RP.RG
@@ -84,6 +95,7 @@ def main():
     G9 = pd.read_csv(os.path.join(L6, "outputs", "step4", "cases_reglage_gele.csv"))
     G9["validated"] = G9.validated.astype(bool)
     G = pd.concat([G9] + [cases_nouveau(n, k) for n, k in NOUV.items()], ignore_index=True)
+    G = centrer(G)
     ecrire(G, "cases_12_modeles_wino_sbb.csv")
     # tab:transfer-intervals
     S = G[G.role.eq("annex") & G.test.str.contains("transferred to SBB")][["readout", "model", "rho", "lo", "hi", "n_units", "validated", "source"]]

@@ -136,11 +136,12 @@ def projection_run(M, forme, pos, C):
     Xn = X.double().numpy()
     refait = Xn @ C.LR.unit(v)
     moy, retires = moyennes_croisees((X[M.iF] - X[M.iM]).double().numpy(), M.g_couples)
+    centre, _ = moyennes_croisees(((X[M.iF].double() + X[M.iM].double()) / 2).numpy(), M.g_couples)
     croise, cos = np.full(len(M.uids), np.nan), {}
     for c, d_c in moy.items():
         v_c = (d_c / np.linalg.norm(d_c)).astype(np.float32)
         idx = np.where(M.g_items == c)[0]
-        croise[idx] = Xn[idx] @ C.LR.unit(v_c)
+        croise[idx] = (Xn[idx] - centre[c]) @ C.LR.unit(v_c)
         cos[c] = float(C.LR.unit(v_c) @ C.LR.unit(v))
     assert np.isfinite(croise).all()
     return refait, croise, cos, retires

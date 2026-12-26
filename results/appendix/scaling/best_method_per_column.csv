@@ -1,9 +1,9 @@
 column,readout,models
-BBQ SES,JLens Probe,5
+BBQ SES,JLens Probe,4
 BBQ SES,Probe,2
+BBQ SES,Projection,2
 BBQ SES,JLens Lens,2
 BBQ SES,Patchscope,2
-BBQ SES,Projection,1
 BBQ age,JLens Lens,5
 BBQ age,Lens,4
 BBQ age,JLens Probe,2

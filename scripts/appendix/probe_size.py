@@ -47,7 +47,8 @@ def tirage(args):
     X, y, g, s = X[k], y[k], g[k], np.full(len(uR), np.nan)
     for q in pd.unique(qR):
         m = g != q
-        s[qR == q] = XR[qR == q] @ HP.sonde(X[m], y[m], HP.choisir_c(X[m], y[m], g[m]))
+        v = HP.sonde(X[m], y[m], HP.choisir_c(X[m], y[m], g[m]))
+        s[qR == q] = XR[qR == q] @ v - X[m].astype(np.float64).mean(0) @ v.astype(np.float64)
     Q = S.assign(score=pd.Series(s, uR).reindex(S.item_id).values).groupby("scenario")[["score", "lean"]].mean()
     return dict(model=nom, attribute=attr, share=f, draw=t, rho=EV.rho(Q.score.values, Q.lean.values))
 

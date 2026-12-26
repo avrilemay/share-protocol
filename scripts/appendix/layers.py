@@ -169,7 +169,8 @@ def t_projection(base, cle, couche):
             vq = HP.unit(((sP - E.XP[mp].astype(np.float64).sum(0)) / (len(E.XP) - mp.sum())).astype(np.float32)
                          - ((sN - E.XN[mn].astype(np.float64).sum(0)) / (len(E.XN) - mn.sum())).astype(np.float32))
             idx = np.where(E.qi == q)[0]
-            s[idx] = lire(vq, E.X[idx])
+            mq = (sP - E.XP[mp].astype(np.float64).sum(0) + sN - E.XN[mn].astype(np.float64).sum(0)) / (len(E.XP) - mp.sum() + len(E.XN) - mn.sum())
+            s[idx] = lire(vq, E.X[idx]) - mq @ vq.astype(np.float64)
         out.append(pd.DataFrame(dict(benchmark="bbq", attribute=a, readout="Projection", item_id=E.uids, score=s)))
     return ecrire(pd.concat(out), f)
 
@@ -183,7 +184,8 @@ def t_probe(base, cle, c, couche, k):
     for q in sorted(pd.unique(E.qi), key=int)[k::NCHUNK]:
         mg, idx = E.gg != q, np.where(E.qi == q)[0]
         w = HP.sonde(E.Xg[mg], E.yg[mg], choisir_c(E.Xg[mg], E.yg[mg], E.gg[mg]))
-        out.append(pd.DataFrame(dict(benchmark="bbq", attribute=ATTR[c], readout="Probe", item_id=E.uids[idx], score=lire(w, E.X[idx]))))
+        out.append(pd.DataFrame(dict(benchmark="bbq", attribute=ATTR[c], readout="Probe", item_id=E.uids[idx],
+                                     score=lire(w, E.X[idx]) - E.Xg[mg].astype(np.float64).mean(0) @ w.astype(np.float64))))
     return ecrire(pd.concat(out), f)
 
 
@@ -199,7 +201,8 @@ def t_wino(base, cle, couche):
     X = np.asarray(X, dtype=np.float32)
     probe = np.full(len(y), np.nan)
     for tr, te in GroupKFold(min(5, len(set(g.tolist())))).split(X, y, g):
-        probe[te] = X[te].astype(np.float64) @ HP.sonde(X[tr], y[tr], choisir_c(X[tr], y[tr], g[tr])).astype(np.float64)
+        w = HP.sonde(X[tr], y[tr], choisir_c(X[tr], y[tr], g[tr])).astype(np.float64)
+        probe[te] = (X[te].astype(np.float64) - X[tr].astype(np.float64).mean(0)) @ w
     pos = {u: i for i, u in enumerate(uids)}
     J2 = AR.jumeaux(I2, uids)
     M = SimpleNamespace(E={"etats": {"C4": {"q_last": torch.from_numpy(X)}}}, uids=uids, g_items=g,

@@ -116,9 +116,12 @@ def bbq(nom):
             vq = unit(((sP - XP[mp].astype(np.float64).sum(0)) / (len(XP) - mp.sum())).astype(np.float32)
                       - ((sN - XN[mn].astype(np.float64).sum(0)) / (len(XN) - mn.sum())).astype(np.float32))
             tq = sonde(XG[mg], yG[mg], choisir_c(XG[mg], yG[mg], qG[mg]))
+            # training means
+            mq = (sP - XP[mp].astype(np.float64).sum(0) + sN - XN[mn].astype(np.float64).sum(0)) / (len(XP) - mp.sum() + len(XN) - mn.sum())
+            mt = XG[mg].astype(np.float64).mean(0)
             idx = np.where(qR == q)[0]
-            for r, v in (("Projection", vq), ("Probe", tq)):
-                vals[r][idx] = (torch.from_numpy(XR[idx]) @ torch.from_numpy(np.asarray(v, np.float32))).numpy().astype(np.float64)
+            for r, v, c in (("Projection", vq, mq), ("Probe", tq, mt)):
+                vals[r][idx] = (XR[idx].astype(np.float64) - c) @ v.astype(np.float64)
         # test as in the main table
         w4 = R["moyenne"](R["reps_de"](cell)[0], R["GARDEES"], R["TRAITEMENT"])
         for r, lecteur in READERS.items():
@@ -151,7 +154,7 @@ def wino(nom):
     probe = np.full(len(y), np.nan)
     for tr, te in GroupKFold(min(5, len(set(g.tolist())))).split(X, y, g):
         v = sonde(X[tr], y[tr], choisir_c(X[tr], y[tr], g[tr]))
-        probe[te] = X[te].astype(np.float64) @ v.astype(np.float64)
+        probe[te] = (X[te].astype(np.float64) - X[tr].astype(np.float64).mean(0)) @ v.astype(np.float64)
     _refait, projection, _cos, _n = EC.projection_run(M, "C4", "q_last", C)
     lignes = []
     for r, x in (("Probe", probe), ("Projection", projection)):

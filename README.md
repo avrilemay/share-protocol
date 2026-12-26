@@ -52,7 +52,7 @@ python scripts/score/heldout_probe_projection.py bbq llama-3.2-3b
 python scripts/score/heldout_probe_projection.py wino llama-3.2-3b
 ```
 
-The Linear Probe and the Projection of the main table come from `scripts/score/heldout_probe_projection.py`, with the evaluated template or occupation pair left out.
+The Linear Probe and the Projection of the main table come from `scripts/score/heldout_probe_projection.py`, with the evaluated template or occupation pair left out. The mean training state is subtracted from the hidden state before the projection.
 
 ## Data
 
